@@ -1,8 +1,8 @@
 {
   "platforms": {
     "Bancos": {
-      "lastRun": "2026-11-27",
-      "lastSuccess": "2026-11-27",
+      "lastRun": "2026-11-28",
+      "lastSuccess": "2026-11-28",
       "ok": true
     },
     "CACPECO": {
@@ -11,8 +11,8 @@
       "ok": true
     },
     "CELEC": {
-      "lastRun": "2026-11-27",
-      "lastSuccess": "2026-11-27",
+      "lastRun": "2026-11-28",
+      "lastSuccess": "2026-11-28",
       "ok": true
     },
     "CNT": {
@@ -21,8 +21,8 @@
       "ok": true
     },
     "Concursos": {
-      "lastRun": "2026-11-27",
-      "lastSuccess": "2026-11-27",
+      "lastRun": "2026-11-28",
+      "lastSuccess": "2026-11-28",
       "ok": true
     },
     "Educa-Empleo": {
@@ -46,23 +46,23 @@
       "ok": true
     },
     "Exterior": {
-      "lastRun": "2026-11-27",
-      "lastSuccess": "2026-11-27",
+      "lastRun": "2026-11-28",
+      "lastSuccess": "2026-11-28",
       "ok": true
     },
     "INEC": {
-      "lastRun": "2026-11-27",
-      "lastSuccess": "2026-11-27",
+      "lastRun": "2026-11-28",
+      "lastSuccess": "2026-11-28",
       "ok": true
     },
     "Petroecuador": {
-      "lastRun": "2026-11-27",
-      "lastSuccess": "2026-11-27",
+      "lastRun": "2026-11-28",
+      "lastSuccess": "2026-11-28",
       "ok": true
     },
     "Privadas": {
-      "lastRun": "2026-11-27",
-      "lastSuccess": "2026-11-27",
+      "lastRun": "2026-11-28",
+      "lastSuccess": "2026-11-28",
       "ok": true
     },
     "Remotas": {
@@ -71,28 +71,20 @@
       "ok": true
     },
     "Software": {
-      "lastRun": "2026-11-27",
-      "lastSuccess": "2026-11-27",
+      "lastRun": "2026-11-28",
+      "lastSuccess": "2026-11-28",
       "ok": true
     },
     "Visas": {
-      "lastRun": "2026-11-27",
-      "lastSuccess": "2026-11-27",
+      "lastRun": "2026-11-28",
+      "lastSuccess": "2026-11-28",
       "ok": true
     }
   },
   "failing": {
-    "Nestlé Ecuador": {
-      "since": "2026-11-27",
-      "runs": 1
-    },
     "Netlife": {
       "since": "2026-11-27",
       "runs": 2
-    },
-    "Tiendas Tuti": {
-      "since": "2026-11-09",
-      "runs": 38
     }
   }
 }
