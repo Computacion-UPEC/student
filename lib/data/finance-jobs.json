@@ -904,18 +904,6 @@
       "firstSeen": "2026-11-28"
     },
     {
-      "id": "pichincha-1336150162",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "EXPERTO PLANIFICACION CIBERSEGURIDAD - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-24",
-      "url": "https://vacantes.pichincha.com/job/QUITO-EXPERTO-PLANIFICACION-CIBERSEGURIDAD-QUITO-QUIT-PROYECTOS/1336150162/",
-      "isIT": true,
-      "firstSeen": "2026-10-16"
-    },
-    {
       "id": "bancoloja-6b05beaa8294f6a68cc41f4f",
       "source": "bancoloja",
       "institution": "Banco de Loja",
@@ -1176,17 +1164,6 @@
       "city": "QUITO",
       "publishedAt": "2026-11-19",
       "url": "https://vacantes.pichincha.com/job/QUITO-EJECUTIVO-COMERCIAL-EMPRESAS-QUITO-QUIT-BANCA-EMPR/1338388362/",
-      "isIT": false,
-      "firstSeen": "2026-11-19"
-    },
-    {
-      "id": "pagueya-6a8cb3e303e50c44287b5acc",
-      "source": "pagueya",
-      "institution": "Pague Ya (Grupo Pichincha)",
-      "title": "ESPECIALISTA PROYECTOS",
-      "city": "Quito",
-      "publishedAt": null,
-      "url": "https://pagueya.hiringroom.com/jobs/get_vacancy/6a8cb3e303e50c44287b5acc",
       "isIT": false,
       "firstSeen": "2026-11-19"
     },
@@ -2283,6 +2260,19 @@
       "closedOn": "2026-11-27"
     },
     {
+      "id": "pichincha-1336150162",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "EXPERTO PLANIFICACION CIBERSEGURIDAD - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-24",
+      "url": "https://vacantes.pichincha.com/job/QUITO-EXPERTO-PLANIFICACION-CIBERSEGURIDAD-QUITO-QUIT-PROYECTOS/1336150162/",
+      "isIT": true,
+      "firstSeen": "2026-10-16",
+      "closedOn": "2026-11-29"
+    },
+    {
       "id": "pichincha-1338508962",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -2343,6 +2333,18 @@
       "isIT": false,
       "firstSeen": "2026-11-20",
       "closedOn": "2026-11-25"
+    },
+    {
+      "id": "pagueya-6a8cb3e303e50c44287b5acc",
+      "source": "pagueya",
+      "institution": "Pague Ya (Grupo Pichincha)",
+      "title": "ESPECIALISTA PROYECTOS",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://pagueya.hiringroom.com/jobs/get_vacancy/6a8cb3e303e50c44287b5acc",
+      "isIT": false,
+      "firstSeen": "2026-11-19",
+      "closedOn": "2026-11-29"
     },
     {
       "id": "pichincha-1338406762",

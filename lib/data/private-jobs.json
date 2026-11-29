@@ -898,7 +898,7 @@
       "company": "Tigo (ex Movistar)",
       "title": "Especialista de Producto Cloud B2B",
       "city": "Ubicaciones: 2",
-      "publishedAt": "2026-11-24",
+      "publishedAt": "2026-11-23",
       "url": "https://tigo.wd103.myworkdayjobs.com/tigocareers/job/Quito/Especialista-de-Producto-Cloud-B2B_R135884",
       "isIT": true,
       "firstSeen": "2026-11-24"
@@ -1078,17 +1078,6 @@
       "url": "https://jobdetails.nestle.com/job/Quito-Analista-de-Ventas-17-03-4574/1459038433/",
       "isIT": false,
       "firstSeen": "2026-11-19"
-    },
-    {
-      "id": "arca-1452424300",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "TECNICO DE EQUIPO DE VENTA|CEDI GUAYAQUIL",
-      "city": null,
-      "publishedAt": "2026-11-19",
-      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-TECNICO-DE-EQUIPO-DE-VENTACEDI-GUAYAQUIL-Dip-Guay/1452424300/",
-      "isIT": false,
-      "firstSeen": "2026-11-20"
     },
     {
       "id": "arca-1452388600",
@@ -5820,6 +5809,18 @@
       "isIT": false,
       "firstSeen": "2026-11-20",
       "closedOn": "2026-11-27"
+    },
+    {
+      "id": "arca-1452424300",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "TECNICO DE EQUIPO DE VENTA|CEDI GUAYAQUIL",
+      "city": null,
+      "publishedAt": "2026-11-19",
+      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-TECNICO-DE-EQUIPO-DE-VENTACEDI-GUAYAQUIL-Dip-Guay/1452424300/",
+      "isIT": false,
+      "firstSeen": "2026-11-20",
+      "closedOn": "2026-11-29"
     },
     {
       "id": "pronaca-26871",

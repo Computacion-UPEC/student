@@ -1,8 +1,8 @@
 {
   "platforms": {
     "Bancos": {
-      "lastRun": "2026-11-28",
-      "lastSuccess": "2026-11-28",
+      "lastRun": "2026-11-29",
+      "lastSuccess": "2026-11-29",
       "ok": true
     },
     "CACPECO": {
@@ -11,8 +11,8 @@
       "ok": true
     },
     "CELEC": {
-      "lastRun": "2026-11-28",
-      "lastSuccess": "2026-11-28",
+      "lastRun": "2026-11-29",
+      "lastSuccess": "2026-11-29",
       "ok": true
     },
     "CNT": {
@@ -21,9 +21,9 @@
       "ok": true
     },
     "Concursos": {
-      "lastRun": "2026-11-28",
-      "lastSuccess": "2026-11-28",
-      "ok": false
+      "lastRun": "2026-11-29",
+      "lastSuccess": "2026-11-29",
+      "ok": true
     },
     "Educa-Empleo": {
       "lastRun": "2026-11-28",
@@ -46,23 +46,23 @@
       "ok": true
     },
     "Exterior": {
-      "lastRun": "2026-11-28",
-      "lastSuccess": "2026-11-28",
+      "lastRun": "2026-11-29",
+      "lastSuccess": "2026-11-29",
       "ok": true
     },
     "INEC": {
-      "lastRun": "2026-11-28",
-      "lastSuccess": "2026-11-28",
+      "lastRun": "2026-11-29",
+      "lastSuccess": "2026-11-29",
       "ok": true
     },
     "Petroecuador": {
-      "lastRun": "2026-11-28",
-      "lastSuccess": "2026-11-28",
+      "lastRun": "2026-11-29",
+      "lastSuccess": "2026-11-29",
       "ok": true
     },
     "Privadas": {
-      "lastRun": "2026-11-28",
-      "lastSuccess": "2026-11-28",
+      "lastRun": "2026-11-29",
+      "lastSuccess": "2026-11-29",
       "ok": true
     },
     "Remotas": {
@@ -71,13 +71,13 @@
       "ok": true
     },
     "Software": {
-      "lastRun": "2026-11-28",
-      "lastSuccess": "2026-11-28",
+      "lastRun": "2026-11-29",
+      "lastSuccess": "2026-11-29",
       "ok": true
     },
     "Visas": {
-      "lastRun": "2026-11-28",
-      "lastSuccess": "2026-11-28",
+      "lastRun": "2026-11-29",
+      "lastSuccess": "2026-11-29",
       "ok": true
     }
   },
