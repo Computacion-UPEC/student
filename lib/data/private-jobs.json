@@ -898,7 +898,7 @@
       "company": "Tigo (ex Movistar)",
       "title": "Especialista de Producto Cloud B2B",
       "city": "Ubicaciones: 2",
-      "publishedAt": "2026-11-23",
+      "publishedAt": "2026-11-24",
       "url": "https://tigo.wd103.myworkdayjobs.com/tigocareers/job/Quito/Especialista-de-Producto-Cloud-B2B_R135884",
       "isIT": true,
       "firstSeen": "2026-11-24"
@@ -3491,6 +3491,17 @@
       "city": "Cuenca",
       "publishedAt": null,
       "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Pasante-Comercial-Cuenca/1375017857/",
+      "isIT": false,
+      "firstSeen": "2026-10-22"
+    },
+    {
+      "id": "holcim-1371162257",
+      "source": "holcim",
+      "company": "Holcim Ecuador",
+      "title": "Técnico/a de Mantenimiento Eléctrico - Guayaquil",
+      "city": "Guayaquil",
+      "publishedAt": null,
+      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Guayaquil-T%C3%A9cnicoa-de-Mantenimiento-El%C3%A9ctrico-Guayaquil-G-90902/1371162257/",
       "isIT": false,
       "firstSeen": "2026-10-22"
     },
@@ -9409,18 +9420,6 @@
       "isIT": false,
       "firstSeen": "2026-10-22",
       "closedOn": "2026-10-29"
-    },
-    {
-      "id": "holcim-1371162257",
-      "source": "holcim",
-      "company": "Holcim Ecuador",
-      "title": "Técnico/a de Mantenimiento Eléctrico - Guayaquil",
-      "city": "Guayaquil",
-      "publishedAt": null,
-      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Guayaquil-T%C3%A9cnicoa-de-Mantenimiento-El%C3%A9ctrico-Guayaquil-G-90902/1371162257/",
-      "isIT": false,
-      "firstSeen": "2026-10-22",
-      "closedOn": "2026-10-28"
     },
     {
       "id": "farmaenlace-1337372562",
