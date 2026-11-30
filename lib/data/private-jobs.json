@@ -288,17 +288,6 @@
       "firstSeen": "2026-11-28"
     },
     {
-      "id": "farmaenlace-1338547962",
-      "source": "farmaenlace",
-      "company": "Farmaenlace",
-      "title": "PASANTE",
-      "city": "Distrito",
-      "publishedAt": null,
-      "url": "https://trabajaconnosotros.farmaenlace.com/job/Distrito-Metropolitano-De-Quit-PASANTE-PICH/1338547962/",
-      "isIT": false,
-      "firstSeen": "2026-11-26"
-    },
-    {
       "id": "arca-1454015200",
       "source": "arca",
       "company": "Arca Continental",
@@ -607,17 +596,6 @@
       "firstSeen": "2026-11-25"
     },
     {
-      "id": "farmaenlace-1338531662",
-      "source": "farmaenlace",
-      "company": "Farmaenlace",
-      "title": "ASESOR OPERATIVO JUNIOR",
-      "city": "Riobamba",
-      "publishedAt": null,
-      "url": "https://trabajaconnosotros.farmaenlace.com/job/Riobamba-ASESOR-OPERATIVO-JUNIOR-CHIM/1338531662/",
-      "isIT": false,
-      "firstSeen": "2026-11-25"
-    },
-    {
       "id": "gpf-6b06ed46c1e20976149b02b1",
       "source": "gpf",
       "company": "FEMSA Salud (GPF)",
@@ -783,17 +761,6 @@
       "firstSeen": "2026-11-24"
     },
     {
-      "id": "farmaenlace-1338480062",
-      "source": "farmaenlace",
-      "company": "Farmaenlace",
-      "title": "ASISTENTE ADMINISTRATIVO GERENCIA DE SISTEMAS",
-      "city": "Ibarra",
-      "publishedAt": null,
-      "url": "https://trabajaconnosotros.farmaenlace.com/job/Ibarra-ASISTENTE-ADMINISTRATIVO-GERENCIA-DE-SISTEMAS-IMBA/1338480062/",
-      "isIT": false,
-      "firstSeen": "2026-11-24"
-    },
-    {
       "id": "novacero-6b05ec216bff669a7309f74e",
       "source": "novacero",
       "company": "Novacero",
@@ -898,7 +865,7 @@
       "company": "Tigo (ex Movistar)",
       "title": "Especialista de Producto Cloud B2B",
       "city": "Ubicaciones: 2",
-      "publishedAt": "2026-11-23",
+      "publishedAt": "2026-11-24",
       "url": "https://tigo.wd103.myworkdayjobs.com/tigocareers/job/Quito/Especialista-de-Producto-Cloud-B2B_R135884",
       "isIT": true,
       "firstSeen": "2026-11-24"
@@ -5727,6 +5694,18 @@
       "closedOn": "2026-11-27"
     },
     {
+      "id": "farmaenlace-1338547962",
+      "source": "farmaenlace",
+      "company": "Farmaenlace",
+      "title": "PASANTE",
+      "city": "Distrito",
+      "publishedAt": null,
+      "url": "https://trabajaconnosotros.farmaenlace.com/job/Distrito-Metropolitano-De-Quit-PASANTE-PICH/1338547962/",
+      "isIT": false,
+      "firstSeen": "2026-11-26",
+      "closedOn": "2026-11-30"
+    },
+    {
       "id": "tigo-R136056",
       "source": "tigo",
       "company": "Tigo (ex Movistar)",
@@ -5739,6 +5718,18 @@
       "closedOn": "2026-11-26"
     },
     {
+      "id": "farmaenlace-1338531662",
+      "source": "farmaenlace",
+      "company": "Farmaenlace",
+      "title": "ASESOR OPERATIVO JUNIOR",
+      "city": "Riobamba",
+      "publishedAt": null,
+      "url": "https://trabajaconnosotros.farmaenlace.com/job/Riobamba-ASESOR-OPERATIVO-JUNIOR-CHIM/1338531662/",
+      "isIT": false,
+      "firstSeen": "2026-11-25",
+      "closedOn": "2026-11-30"
+    },
+    {
       "id": "novacero-6b06e4ebd9a41cc49e2c9d70",
       "source": "novacero",
       "company": "Novacero",
@@ -5749,6 +5740,18 @@
       "isIT": false,
       "firstSeen": "2026-11-25",
       "closedOn": "2026-11-26"
+    },
+    {
+      "id": "farmaenlace-1338480062",
+      "source": "farmaenlace",
+      "company": "Farmaenlace",
+      "title": "ASISTENTE ADMINISTRATIVO GERENCIA DE SISTEMAS",
+      "city": "Ibarra",
+      "publishedAt": null,
+      "url": "https://trabajaconnosotros.farmaenlace.com/job/Ibarra-ASISTENTE-ADMINISTRATIVO-GERENCIA-DE-SISTEMAS-IMBA/1338480062/",
+      "isIT": false,
+      "firstSeen": "2026-11-24",
+      "closedOn": "2026-11-30"
     },
     {
       "id": "claro-1776",
