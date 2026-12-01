@@ -8,7 +8,7 @@ The numbers and source names live in [`src/data.ts`](src/data.ts). The screensho
 
 ## Render
 
-Rendering runs on GitHub Actions ([`promo-video.yml`](../.github/workflows/promo-video.yml)) whenever a pull request changes `video/`, or by hand from the Actions tab. Download the `promo-video` artifact to get `promo.mp4` and five preview frames.
+Rendering runs on GitHub Actions ([`promo-video.yml`](../.github/workflows/promo-video.yml)) whenever a pull request changes `video/`, or by hand from the Actions tab. Download the `promo-video` artifact to get `promo.mp4` and one preview frame per scene.
 
 To work on it locally:
 

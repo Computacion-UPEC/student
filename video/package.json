@@ -5,7 +5,7 @@
   "scripts": {
     "studio": "remotion studio",
     "render": "remotion render Promo out/promo.mp4",
-    "stills": "remotion still Promo out/frame-060.png --frame=60 && remotion still Promo out/frame-360.png --frame=360 && remotion still Promo out/frame-520.png --frame=520 && remotion still Promo out/frame-800.png --frame=800 && remotion still Promo out/frame-1150.png --frame=1150",
+    "stills": "remotion still Promo out/frame-0100.png --frame=100 && remotion still Promo out/frame-0240.png --frame=240 && remotion still Promo out/frame-0370.png --frame=370 && remotion still Promo out/frame-0520.png --frame=520 && remotion still Promo out/frame-0660.png --frame=660 && remotion still Promo out/frame-0800.png --frame=800 && remotion still Promo out/frame-0950.png --frame=950 && remotion still Promo out/frame-1120.png --frame=1120",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
