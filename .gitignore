@@ -16,3 +16,6 @@ node_modules/
 
 # Registro local de la tarea programada de CNT
 scripts/cnt/tarea-windows.log
+
+# Remotion promo video renders
+video/out/
