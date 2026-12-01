@@ -1,0 +1,23 @@
+{
+  "name": "oportunidades-promo-video",
+  "private": true,
+  "description": "Promo video for the Oportunidades job bank, built with Remotion",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render Promo out/promo.mp4",
+    "stills": "remotion still Promo out/frame-060.png --frame=60 && remotion still Promo out/frame-360.png --frame=360 && remotion still Promo out/frame-520.png --frame=520 && remotion still Promo out/frame-800.png --frame=800 && remotion still Promo out/frame-1150.png --frame=1150",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "@remotion/google-fonts": "4.0.548",
+    "@remotion/transitions": "4.0.548",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.548"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.8",
+    "typescript": "5.8.3"
+  }
+}
