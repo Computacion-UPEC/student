@@ -72,18 +72,6 @@
       "firstSeen": "2026-12-01"
     },
     {
-      "id": "pichincha-1338664362",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "ESPECIALISTA DESARROLLO SOCIO-ECONOMICO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-30",
-      "url": "https://vacantes.pichincha.com/job/QUITO-ESPECIALISTA-DESARROLLO-SOCIO-ECONOMICO-QUIT-SOSTENIBIL/1338664362/",
-      "isIT": false,
-      "firstSeen": "2026-12-01"
-    },
-    {
       "id": "pichincha-1338656862",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -150,17 +138,6 @@
       "city": "Santa Cruz",
       "publishedAt": null,
       "url": "https://coop23dejulio.hiringroom.com/jobs/get_vacancy/6b06f88d5cadfeada4f31715",
-      "isIT": false,
-      "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "23-de-julio-6aecf9c12729d4e15605159b",
-      "source": "23-de-julio",
-      "institution": "Cooperativa 23 de Julio",
-      "title": "CAJERO CAYAMBE (TEMPORAL)",
-      "city": "Cayambe",
-      "publishedAt": null,
-      "url": "https://coop23dejulio.hiringroom.com/jobs/get_vacancy/6aecf9c12729d4e15605159b",
       "isIT": false,
       "firstSeen": "2026-11-28"
     },
@@ -671,28 +648,6 @@
       "firstSeen": "2026-11-28"
     },
     {
-      "id": "bgr-6ac6631bc7c340479fd703ea",
-      "source": "bgr",
-      "institution": "Banco General Rumiñahui",
-      "title": "Analista de Abastecimientos Senior",
-      "city": "Quito",
-      "publishedAt": null,
-      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6ac6631bc7c340479fd703ea",
-      "isIT": false,
-      "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "bgr-6ab542594192ed43a1ac1fdc",
-      "source": "bgr",
-      "institution": "Banco General Rumiñahui",
-      "title": "Especialista de Servicios Provistos por Proveedores (Continuidad del Negocio)",
-      "city": "Quito",
-      "publishedAt": null,
-      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6ab542594192ed43a1ac1fdc",
-      "isIT": false,
-      "firstSeen": "2026-11-28"
-    },
-    {
       "id": "bgr-6a90a2380ab14b07d9b17201",
       "source": "bgr",
       "institution": "Banco General Rumiñahui",
@@ -724,18 +679,6 @@
       "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6a10873dd8088c65dbee74cc",
       "isIT": false,
       "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "pichincha-1337849062",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "EXPERTO FUNCIONAL DE CREDITO (AVALUOS Y GARANTIAS)",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-27",
-      "url": "https://vacantes.pichincha.com/job/QUITO-EXPERTO-FUNCIONAL-DE-CREDITO-%28AVALUOS-Y-GARANTIAS%29-QUIT-CELULA-ADM/1337849062/",
-      "isIT": false,
-      "firstSeen": "2026-10-29"
     },
     {
       "id": "pichincha-1338605662",
@@ -843,18 +786,6 @@
       "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3401",
       "isIT": false,
       "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "pichincha-1337777462",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "PASANTE DE PROCESOS - TRIBU CANALES",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-25",
-      "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-DE-PROCESOS-TRIBU-CANALES-QUIT-TRIBU-CANA/1337777462/",
-      "isIT": false,
-      "firstSeen": "2026-10-28"
     },
     {
       "id": "pichincha-1335668362",
@@ -1300,18 +1231,6 @@
       "firstSeen": "2026-10-16"
     },
     {
-      "id": "pichincha-1337043062",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "OFICIAL COMERCIAL COMPRA DE CARTERA - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-17",
-      "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-COMERCIAL-COMPRA-DE-CARTERA-QUITO-QUIT-NEGOCIOS-E/1337043062/",
-      "isIT": false,
-      "firstSeen": "2026-10-16"
-    },
-    {
       "id": "pichincha-1338322062",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -1370,42 +1289,6 @@
       "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3387",
       "isIT": false,
       "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "pichincha-1337501462",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "TRABAJADOR SOCIAL - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-14",
-      "url": "https://vacantes.pichincha.com/job/QUITO-TRABAJADOR-SOCIAL-QUITO-QUIT-BIENESTAR/1337501462/",
-      "isIT": false,
-      "firstSeen": "2026-10-16"
-    },
-    {
-      "id": "pichincha-1337283362",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "ASISTENTE SERVICIOS COMPARTIDOS RRHH - EVENTUAL (UIO)",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-13",
-      "url": "https://vacantes.pichincha.com/job/QUITO-ASISTENTE-SERVICIOS-COMPARTIDOS-RRHH-EVENTUAL-%28UIO%29-QUIT-SERVICIOS/1337283362/",
-      "isIT": false,
-      "firstSeen": "2026-10-16"
-    },
-    {
-      "id": "pichincha-1336821262",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "ESPECIALISTA REQUERIMIENTOS ORGANISMOS DE CONTROL",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-13",
-      "url": "https://vacantes.pichincha.com/job/QUITO-ESPECIALISTA-REQUERIMIENTOS-ORGANISMOS-DE-CONTROL-QUIT-SERVICIO-A/1336821262/",
-      "isIT": false,
-      "firstSeen": "2026-11-13"
     },
     {
       "id": "bancoguayaquil-3382",
@@ -1514,18 +1397,6 @@
       "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-TECNOLOGIA-SISTEMAS-E-INFRAESTRUCTURA-QUIT-TRIBU-PLAT/1338125162/",
       "isIT": true,
       "firstSeen": "2026-11-10"
-    },
-    {
-      "id": "pichincha-1338081262",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "EJECUTIVO NEGOCIOS MICROFINANZAS GRUPAL C - AG. TUMBACO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-07",
-      "url": "https://vacantes.pichincha.com/job/QUITO-EJECUTIVO-NEGOCIOS-MICROFINANZAS-GRUPAL-C-AG_-TUMBACO-QUIT-ZONA-QUITO/1338081262/",
-      "isIT": false,
-      "firstSeen": "2026-11-07"
     },
     {
       "id": "bancoguayaquil-3366",
@@ -2199,6 +2070,55 @@
       "firstSeen": "2026-11-02"
     },
     {
+      "id": "pichincha-1338664362",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ESPECIALISTA DESARROLLO SOCIO-ECONOMICO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-30",
+      "url": "https://vacantes.pichincha.com/job/QUITO-ESPECIALISTA-DESARROLLO-SOCIO-ECONOMICO-QUIT-SOSTENIBIL/1338664362/",
+      "isIT": false,
+      "firstSeen": "2026-12-01",
+      "closedOn": "2026-12-01"
+    },
+    {
+      "id": "23-de-julio-6aecf9c12729d4e15605159b",
+      "source": "23-de-julio",
+      "institution": "Cooperativa 23 de Julio",
+      "title": "CAJERO CAYAMBE (TEMPORAL)",
+      "city": "Cayambe",
+      "publishedAt": null,
+      "url": "https://coop23dejulio.hiringroom.com/jobs/get_vacancy/6aecf9c12729d4e15605159b",
+      "isIT": false,
+      "firstSeen": "2026-11-28",
+      "closedOn": "2026-12-01"
+    },
+    {
+      "id": "bgr-6ac6631bc7c340479fd703ea",
+      "source": "bgr",
+      "institution": "Banco General Rumiñahui",
+      "title": "Analista de Abastecimientos Senior",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6ac6631bc7c340479fd703ea",
+      "isIT": false,
+      "firstSeen": "2026-11-28",
+      "closedOn": "2026-12-01"
+    },
+    {
+      "id": "bgr-6ab542594192ed43a1ac1fdc",
+      "source": "bgr",
+      "institution": "Banco General Rumiñahui",
+      "title": "Especialista de Servicios Provistos por Proveedores (Continuidad del Negocio)",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6ab542594192ed43a1ac1fdc",
+      "isIT": false,
+      "firstSeen": "2026-11-28",
+      "closedOn": "2026-12-01"
+    },
+    {
       "id": "bolivariano-6ae20dcec1d32ce7028e4ba4",
       "source": "bolivariano",
       "institution": "Banco Bolivariano",
@@ -2220,6 +2140,19 @@
       "url": "https://bancobolivariano.hiringroom.com/jobs/get_vacancy/6ad14603f9d63c9e74011825",
       "isIT": false,
       "firstSeen": "2026-11-28",
+      "closedOn": "2026-12-01"
+    },
+    {
+      "id": "pichincha-1337849062",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "EXPERTO FUNCIONAL DE CREDITO (AVALUOS Y GARANTIAS)",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-27",
+      "url": "https://vacantes.pichincha.com/job/QUITO-EXPERTO-FUNCIONAL-DE-CREDITO-%28AVALUOS-Y-GARANTIAS%29-QUIT-CELULA-ADM/1337849062/",
+      "isIT": false,
+      "firstSeen": "2026-10-29",
       "closedOn": "2026-12-01"
     },
     {
@@ -2246,6 +2179,19 @@
       "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/2957",
       "isIT": true,
       "firstSeen": "2026-11-28",
+      "closedOn": "2026-12-01"
+    },
+    {
+      "id": "pichincha-1337777462",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "PASANTE DE PROCESOS - TRIBU CANALES",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-25",
+      "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-DE-PROCESOS-TRIBU-CANALES-QUIT-TRIBU-CANA/1337777462/",
+      "isIT": false,
+      "firstSeen": "2026-10-28",
       "closedOn": "2026-12-01"
     },
     {
@@ -2452,6 +2398,19 @@
       "closedOn": "2026-11-21"
     },
     {
+      "id": "pichincha-1337043062",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL COMERCIAL COMPRA DE CARTERA - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-17",
+      "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-COMERCIAL-COMPRA-DE-CARTERA-QUITO-QUIT-NEGOCIOS-E/1337043062/",
+      "isIT": false,
+      "firstSeen": "2026-10-16",
+      "closedOn": "2026-12-01"
+    },
+    {
       "id": "pichincha-1338322362",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -2567,6 +2526,45 @@
       "isIT": false,
       "firstSeen": "2026-11-16",
       "closedOn": "2026-11-19"
+    },
+    {
+      "id": "pichincha-1337501462",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "TRABAJADOR SOCIAL - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-14",
+      "url": "https://vacantes.pichincha.com/job/QUITO-TRABAJADOR-SOCIAL-QUITO-QUIT-BIENESTAR/1337501462/",
+      "isIT": false,
+      "firstSeen": "2026-10-16",
+      "closedOn": "2026-12-01"
+    },
+    {
+      "id": "pichincha-1337283362",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ASISTENTE SERVICIOS COMPARTIDOS RRHH - EVENTUAL (UIO)",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-13",
+      "url": "https://vacantes.pichincha.com/job/QUITO-ASISTENTE-SERVICIOS-COMPARTIDOS-RRHH-EVENTUAL-%28UIO%29-QUIT-SERVICIOS/1337283362/",
+      "isIT": false,
+      "firstSeen": "2026-10-16",
+      "closedOn": "2026-12-01"
+    },
+    {
+      "id": "pichincha-1336821262",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ESPECIALISTA REQUERIMIENTOS ORGANISMOS DE CONTROL",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-13",
+      "url": "https://vacantes.pichincha.com/job/QUITO-ESPECIALISTA-REQUERIMIENTOS-ORGANISMOS-DE-CONTROL-QUIT-SERVICIO-A/1336821262/",
+      "isIT": false,
+      "firstSeen": "2026-11-13",
+      "closedOn": "2026-12-01"
     },
     {
       "id": "bancoguayaquil-3385",
@@ -2848,6 +2846,19 @@
       "isIT": false,
       "firstSeen": "2026-10-16",
       "closedOn": "2026-11-28"
+    },
+    {
+      "id": "pichincha-1338081262",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "EJECUTIVO NEGOCIOS MICROFINANZAS GRUPAL C - AG. TUMBACO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-07",
+      "url": "https://vacantes.pichincha.com/job/QUITO-EJECUTIVO-NEGOCIOS-MICROFINANZAS-GRUPAL-C-AG_-TUMBACO-QUIT-ZONA-QUITO/1338081262/",
+      "isIT": false,
+      "firstSeen": "2026-11-07",
+      "closedOn": "2026-12-01"
     },
     {
       "id": "pichincha-1338081362",
