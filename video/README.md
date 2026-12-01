@@ -19,3 +19,7 @@ npm run render   # writes out/promo.mp4
 ```
 
 Scene lengths follow the weekly editing rules from [trend-pattern-report](https://github.com/COMPUMAX-EC/trend-pattern-report): the first cut comes before 4.6 s, then there is a cut about every 5 s.
+
+## Published copy
+
+[`redes/oportunidades-promo.mp4`](redes/oportunidades-promo.mp4) is the rendered cut used for social posts. Instagram downloads Reels from a public URL, so it is kept in the repo.
