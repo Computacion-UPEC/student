@@ -37,9 +37,10 @@ function Background({ tone = "green" }: { tone?: "green" | "cream" }) {
   const frame = useCurrentFrame()
   const dots = tone === "green" ? "rgba(255,255,255,0.07)" : "rgba(29,91,56,0.08)"
   return <AbsoluteFill style={{
-    background: tone === "green" ? `linear-gradient(160deg, ${GREEN} 0%, ${DARK} 100%)` : CREAM,
-    backgroundImage: `radial-gradient(${dots} 3px, transparent 3px)`,
-    backgroundSize: "48px 48px",
+    backgroundColor: tone === "green" ? DARK : CREAM,
+    // Dot grid on top of the gradient; one backgroundImage so neither overrides the other
+    backgroundImage: `radial-gradient(${dots} 3px, transparent 3px)${tone === "green" ? `, linear-gradient(160deg, ${GREEN} 0%, ${DARK} 100%)` : ""}`,
+    backgroundSize: tone === "green" ? "48px 48px, 100% 100%" : "48px 48px",
     backgroundPosition: `0 ${frame * 0.8}px`,
   }} />
 }
@@ -136,7 +137,7 @@ function Sources() {
     <div style={{ display: "flex", flexWrap: "wrap", gap: 22 }}>
       {sourceNames.map((name, index) => <Chip key={name} delay={14 + index * 4}>{name}</Chip>)}
     </div>
-    <Rise delay={70}><div style={{ ...textStyle, fontSize: 42, color: DARK }}>Robots built by students run on GitHub Actions and refresh the listings every day.</div></Rise>
+    <Rise delay={70}><div style={{ ...textStyle, fontSize: 42, color: DARK }}>Open-source scrapers on GitHub Actions refresh the listings every day.</div></Rise>
   </Scene>
 }
 
@@ -150,7 +151,7 @@ function CallToAction() {
   const pulse = 1 + Math.sin(frame / 8) * 0.025
   return <Scene>
     <Rise><div style={{ ...titleStyle, fontSize: 118, color: "white" }}>Find your next IT job. <span style={{ color: GOLD }}>Free.</span></div></Rise>
-    <Rise delay={10}><div style={{ transform: `scale(${pulse})`, transformOrigin: "left center", display: "inline-block", padding: "30px 40px", borderRadius: 28, background: GOLD, color: DARK, ...textStyle, fontWeight: 600, fontSize: 44 }}>{SITE_URL}</div></Rise>
+    <Rise delay={10}><div style={{ transform: `scale(${pulse})`, transformOrigin: "left center", display: "inline-block", whiteSpace: "nowrap", padding: "28px 36px", borderRadius: 28, background: GOLD, color: DARK, ...textStyle, fontWeight: 600, fontSize: 40 }}>{SITE_URL}</div></Rise>
     <Rise delay={22}><div style={{ ...textStyle, fontSize: 42, color: "rgba(255,255,255,0.85)", lineHeight: 1.4 }}>Know a job board we're missing? Add it with a pull request:<br /><span style={{ color: "white", fontWeight: 600 }}>{REPO}</span></div></Rise>
     <Rise delay={34}><div style={{ ...textStyle, fontSize: 30, color: "rgba(255,255,255,0.6)" }}>Figures as of {AS_OF} · COMC & IEEE Student Branch · UPEC</div></Rise>
   </Scene>
