@@ -112,17 +112,6 @@
       "firstSeen": "2026-10-16"
     },
     {
-      "id": "devsu-B9A869A544",
-      "company": "Devsu",
-      "title": "Líder de Proyectos TI - Sector Financiero/Bancario",
-      "city": "Quito",
-      "remote": false,
-      "publishedAt": "2026-09-21",
-      "url": "https://apply.workable.com/j/B9A869A544",
-      "isIT": true,
-      "firstSeen": "2026-10-16"
-    },
-    {
       "id": "devsu-44BDCDDA17",
       "company": "Devsu",
       "title": "Arquitecto de Soluciones - Líder Técnico de Desarrollo",
@@ -240,17 +229,6 @@
       "remote": false,
       "publishedAt": "2026-05-15",
       "url": "https://apply.workable.com/j/D2123B6E55",
-      "isIT": true,
-      "firstSeen": "2026-10-16"
-    },
-    {
-      "id": "devsu-ACB0142C2C",
-      "company": "Devsu",
-      "title": "Arquitecto de Datos - Sector Financiero/Bancario",
-      "city": "Quito",
-      "remote": false,
-      "publishedAt": "2026-04-10",
-      "url": "https://apply.workable.com/j/ACB0142C2C",
       "isIT": true,
       "firstSeen": "2026-10-16"
     },
@@ -374,6 +352,18 @@
       "closedOn": "2026-10-20"
     },
     {
+      "id": "devsu-B9A869A544",
+      "company": "Devsu",
+      "title": "Líder de Proyectos TI - Sector Financiero/Bancario",
+      "city": "Quito",
+      "remote": false,
+      "publishedAt": "2026-09-21",
+      "url": "https://apply.workable.com/j/B9A869A544",
+      "isIT": true,
+      "firstSeen": "2026-10-16",
+      "closedOn": "2026-12-01"
+    },
+    {
       "id": "stackbuilders-CC267177A8",
       "company": "Stack Builders",
       "title": "Ecuador - DevOps Engineer",
@@ -396,6 +386,18 @@
       "isIT": false,
       "firstSeen": "2026-10-16",
       "closedOn": "2026-11-12"
+    },
+    {
+      "id": "devsu-ACB0142C2C",
+      "company": "Devsu",
+      "title": "Arquitecto de Datos - Sector Financiero/Bancario",
+      "city": "Quito",
+      "remote": false,
+      "publishedAt": "2026-04-10",
+      "url": "https://apply.workable.com/j/ACB0142C2C",
+      "isIT": true,
+      "firstSeen": "2026-10-16",
+      "closedOn": "2026-12-01"
     }
   ]
 }

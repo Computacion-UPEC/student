@@ -2,6 +2,116 @@
   "collectedSince": "2026-10-22",
   "jobs": [
     {
+      "id": "novacero-6b0d9c92d37cbcc8fad004cf",
+      "source": "novacero",
+      "company": "Novacero",
+      "title": "Asesor Técnico Comercial - Quito",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://novaceroseleccion.hiringroom.com/jobs/get_vacancy/6b0d9c92d37cbcc8fad004cf",
+      "isIT": false,
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "difare-pasante-de-diseno",
+      "source": "difare",
+      "company": "Difare",
+      "title": "PASANTE DE DISEÑO",
+      "city": "GUAYAQUIL",
+      "publishedAt": null,
+      "url": "https://difare.evaluar.com/trabajo/pasante-de-diseno/",
+      "isIT": false,
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "pronaca-27208",
+      "source": "pronaca",
+      "company": "Pronaca",
+      "title": "ASIST. PROCESOS (NA) (20016727)",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27208",
+      "isIT": false,
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "arca-1416828800",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "JEFE DE SEGURIDAD INDUSTRIAL | PLANTA GUAYAQUIL",
+      "city": null,
+      "publishedAt": "2026-11-30",
+      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-JEFE-DE-SEGURIDAD-INDUSTRIAL-PLANTA-GUAYAQUIL-60000/1416828800/",
+      "isIT": false,
+      "firstSeen": "2026-10-22"
+    },
+    {
+      "id": "arca-1454530900",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "VENDEDOR JUNIOR | SANTO DOMINGO",
+      "city": null,
+      "publishedAt": "2026-11-30",
+      "url": "https://careers.arcacontal.com/job/VENDEDOR-JUNIOR-SANTO-DOMINGO/1454530900/",
+      "isIT": false,
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "arca-1454528200",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "VENDEDOR JUNIOR | SANTO DOMINGO",
+      "city": null,
+      "publishedAt": "2026-11-30",
+      "url": "https://careers.arcacontal.com/job/VENDEDOR-JUNIOR-SANTO-DOMINGO/1454528200/",
+      "isIT": false,
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "arca-1454505200",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "Coordinador Equipo de Frio (9870)",
+      "city": null,
+      "publishedAt": "2026-11-30",
+      "url": "https://careers.arcacontal.com/job/PIC-Quito-Coordinador-Equipo-de-Frio-%289870%29-1/1454505200/",
+      "isIT": false,
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "arca-1454535400",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "ASISTENTE DE RECLUTAMIENTO Y SELECCIÓN | QUITO CALDERÓN",
+      "city": null,
+      "publishedAt": "2026-11-30",
+      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-ASISTENTE-DE-RECLUTAMIENTO-Y-SELECCI%C3%93N-QUITO-CALDER%C3%93N-00000/1454535400/",
+      "isIT": false,
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "arca-1454466600",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "SUPERVISOR DE VENTAS | CEDI VALLE",
+      "city": null,
+      "publishedAt": "2026-11-30",
+      "url": "https://careers.arcacontal.com/job/PIC-Quito-SUPERVISOR-DE-VENTAS-CEDI-VALLE-Dip-Quit/1454466600/",
+      "isIT": false,
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "claro-1851",
+      "source": "claro",
+      "company": "Claro Ecuador",
+      "title": "SUPERVISOR DE CRÉDITO",
+      "city": null,
+      "publishedAt": "2026-11-30",
+      "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1851",
+      "isIT": false,
+      "firstSeen": "2026-12-01"
+    },
+    {
       "id": "arca-1435618500",
       "source": "arca",
       "company": "Arca Continental",
@@ -299,17 +409,6 @@
       "firstSeen": "2026-11-26"
     },
     {
-      "id": "arca-1454050600",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "SUPERVISOR DE VENTAS | CEDI VALLE",
-      "city": null,
-      "publishedAt": "2026-11-26",
-      "url": "https://careers.arcacontal.com/job/PIC-Quito-SUPERVISOR-DE-VENTAS-CEDI-VALLE-Dip-Quit/1454050600/",
-      "isIT": false,
-      "firstSeen": "2026-11-26"
-    },
-    {
       "id": "farmaenlace-1338561162",
       "source": "farmaenlace",
       "company": "Farmaenlace",
@@ -585,17 +684,6 @@
       "firstSeen": "2026-11-25"
     },
     {
-      "id": "arca-1453935700",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "JEFE DE VENTAS | ESMERALDAS",
-      "city": null,
-      "publishedAt": "2026-11-25",
-      "url": "https://careers.arcacontal.com/job/ESM-Esmeraldas-JEFE-DE-VENTAS-ESMERALDAS-Dip-Esme/1453935700/",
-      "isIT": false,
-      "firstSeen": "2026-11-25"
-    },
-    {
       "id": "gpf-6b06ed46c1e20976149b02b1",
       "source": "gpf",
       "company": "FEMSA Salud (GPF)",
@@ -614,17 +702,6 @@
       "city": "Latacunga",
       "publishedAt": null,
       "url": "https://novaceroseleccion.hiringroom.com/jobs/get_vacancy/6b06e36e02f8dbcb789713d7",
-      "isIT": false,
-      "firstSeen": "2026-11-25"
-    },
-    {
-      "id": "claro-1846",
-      "source": "claro",
-      "company": "Claro Ecuador",
-      "title": "JEFE CENTRO DE ATENCIÓN AL CLIENTE",
-      "city": null,
-      "publishedAt": "2026-11-25",
-      "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1846",
       "isIT": false,
       "firstSeen": "2026-11-25"
     },
@@ -893,17 +970,6 @@
       "firstSeen": "2026-11-24"
     },
     {
-      "id": "claro-1615",
-      "source": "claro",
-      "company": "Claro Ecuador",
-      "title": "ANALISTA DE COMUNICACIÓN Y MEDIOS",
-      "city": null,
-      "publishedAt": "2026-11-23",
-      "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1615",
-      "isIT": false,
-      "firstSeen": "2026-11-24"
-    },
-    {
       "id": "claro-1683",
       "source": "claro",
       "company": "Claro Ecuador",
@@ -990,17 +1056,6 @@
       "url": "https://jobdetails.nestle.com/job/Guayaquil-Jefea-de-Seguridad%2C-Salud-y-Medio-Ambiente-%28SHE%29-17-03-4574/1459448733/",
       "isIT": false,
       "firstSeen": "2026-11-21"
-    },
-    {
-      "id": "nestle-1458653133",
-      "source": "nestle",
-      "company": "Nestlé Ecuador",
-      "title": "Pasante Supply Agricola",
-      "city": "Guayaquil",
-      "publishedAt": "2026-11-19",
-      "url": "https://jobdetails.nestle.com/job/Guayaquil-Pasante-Supply-Agricola-17-03-4574/1458653133/",
-      "isIT": false,
-      "firstSeen": "2026-11-19"
     },
     {
       "id": "arca-1452369100",
@@ -1729,17 +1784,6 @@
       "firstSeen": "2026-11-10"
     },
     {
-      "id": "difare-asesor-comercial-aplicaciones",
-      "source": "difare",
-      "company": "Difare",
-      "title": "ASESOR COMERCIAL -APLICACIONES",
-      "city": "GUAYAQUIL",
-      "publishedAt": null,
-      "url": "https://difare.evaluar.com/trabajo/asesor-comercial-aplicaciones/",
-      "isIT": false,
-      "firstSeen": "2026-11-10"
-    },
-    {
       "id": "arca-1419793800",
       "source": "arca",
       "company": "Arca Continental",
@@ -2332,17 +2376,6 @@
       "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=26861",
       "isIT": false,
       "firstSeen": "2026-11-02"
-    },
-    {
-      "id": "arca-1416828800",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "JEFE DE SEGURIDAD INDUSTRIAL | PLANTA GUAYAQUIL",
-      "city": null,
-      "publishedAt": "2026-11-01",
-      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-JEFE-DE-SEGURIDAD-INDUSTRIAL-PLANTA-GUAYAQUIL-60000/1416828800/",
-      "isIT": false,
-      "firstSeen": "2026-10-22"
     },
     {
       "id": "elrosado-12483",
@@ -3052,17 +3085,6 @@
       "firstSeen": "2026-10-22"
     },
     {
-      "id": "novacero-6abb0f3a00906d1943de37d9",
-      "source": "novacero",
-      "company": "Novacero",
-      "title": "ASESOR TÉCNICO COMERCIAL ( PROYECTOS DE CONTRUCCIÓN)",
-      "city": "Quito",
-      "publishedAt": null,
-      "url": "https://novaceroseleccion.hiringroom.com/jobs/get_vacancy/6abb0f3a00906d1943de37d9",
-      "isIT": false,
-      "firstSeen": "2026-10-22"
-    },
-    {
       "id": "novacero-6ab6d1c8b79b8b2ec0961c26",
       "source": "novacero",
       "company": "Novacero",
@@ -3458,6 +3480,17 @@
       "city": "Guayaquil",
       "publishedAt": null,
       "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Guayaquil-T%C3%A9cnicoa-de-Mantenimiento-El%C3%A9ctrico-Guayaquil-G-90902/1371162257/",
+      "isIT": false,
+      "firstSeen": "2026-10-22"
+    },
+    {
+      "id": "difare-evaluacion-auxiliar-de-farmacias-manabi-5",
+      "source": "difare",
+      "company": "Difare",
+      "title": "EVALUACIÓN AUXILIAR DE FARMACIAS MANABI",
+      "city": "MANABI",
+      "publishedAt": null,
+      "url": "https://difare.evaluar.com/trabajo/evaluacion-auxiliar-de-farmacias-manabi-5/",
       "isIT": false,
       "firstSeen": "2026-10-22"
     },
@@ -5694,6 +5727,18 @@
       "closedOn": "2026-11-27"
     },
     {
+      "id": "arca-1454050600",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "SUPERVISOR DE VENTAS | CEDI VALLE",
+      "city": null,
+      "publishedAt": "2026-11-26",
+      "url": "https://careers.arcacontal.com/job/PIC-Quito-SUPERVISOR-DE-VENTAS-CEDI-VALLE-Dip-Quit/1454050600/",
+      "isIT": false,
+      "firstSeen": "2026-11-26",
+      "closedOn": "2026-12-01"
+    },
+    {
       "id": "farmaenlace-1338547962",
       "source": "farmaenlace",
       "company": "Farmaenlace",
@@ -5716,6 +5761,30 @@
       "isIT": false,
       "firstSeen": "2026-11-25",
       "closedOn": "2026-11-26"
+    },
+    {
+      "id": "arca-1453935700",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "JEFE DE VENTAS | ESMERALDAS",
+      "city": null,
+      "publishedAt": "2026-11-25",
+      "url": "https://careers.arcacontal.com/job/ESM-Esmeraldas-JEFE-DE-VENTAS-ESMERALDAS-Dip-Esme/1453935700/",
+      "isIT": false,
+      "firstSeen": "2026-11-25",
+      "closedOn": "2026-12-01"
+    },
+    {
+      "id": "claro-1846",
+      "source": "claro",
+      "company": "Claro Ecuador",
+      "title": "JEFE CENTRO DE ATENCIÓN AL CLIENTE",
+      "city": null,
+      "publishedAt": "2026-11-25",
+      "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1846",
+      "isIT": false,
+      "firstSeen": "2026-11-25",
+      "closedOn": "2026-12-01"
     },
     {
       "id": "farmaenlace-1338531662",
@@ -5752,6 +5821,18 @@
       "isIT": false,
       "firstSeen": "2026-11-24",
       "closedOn": "2026-11-30"
+    },
+    {
+      "id": "claro-1615",
+      "source": "claro",
+      "company": "Claro Ecuador",
+      "title": "ANALISTA DE COMUNICACIÓN Y MEDIOS",
+      "city": null,
+      "publishedAt": "2026-11-23",
+      "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1615",
+      "isIT": false,
+      "firstSeen": "2026-11-24",
+      "closedOn": "2026-12-01"
     },
     {
       "id": "claro-1776",
@@ -5812,6 +5893,18 @@
       "isIT": false,
       "firstSeen": "2026-11-20",
       "closedOn": "2026-11-27"
+    },
+    {
+      "id": "nestle-1458653133",
+      "source": "nestle",
+      "company": "Nestlé Ecuador",
+      "title": "Pasante Supply Agricola",
+      "city": "Guayaquil",
+      "publishedAt": "2026-11-19",
+      "url": "https://jobdetails.nestle.com/job/Guayaquil-Pasante-Supply-Agricola-17-03-4574/1458653133/",
+      "isIT": false,
+      "firstSeen": "2026-11-19",
+      "closedOn": "2026-12-01"
     },
     {
       "id": "arca-1452424300",
@@ -6568,6 +6661,18 @@
       "isIT": false,
       "firstSeen": "2026-11-03",
       "closedOn": "2026-11-11"
+    },
+    {
+      "id": "difare-asesor-comercial-aplicaciones",
+      "source": "difare",
+      "company": "Difare",
+      "title": "ASESOR COMERCIAL -APLICACIONES",
+      "city": "GUAYAQUIL",
+      "publishedAt": null,
+      "url": "https://difare.evaluar.com/trabajo/asesor-comercial-aplicaciones/",
+      "isIT": false,
+      "firstSeen": "2026-11-10",
+      "closedOn": "2026-12-01"
     },
     {
       "id": "arca-1449418500",
@@ -8430,6 +8535,18 @@
       "closedOn": "2026-10-24"
     },
     {
+      "id": "novacero-6abb0f3a00906d1943de37d9",
+      "source": "novacero",
+      "company": "Novacero",
+      "title": "ASESOR TÉCNICO COMERCIAL ( PROYECTOS DE CONTRUCCIÓN)",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://novaceroseleccion.hiringroom.com/jobs/get_vacancy/6abb0f3a00906d1943de37d9",
+      "isIT": false,
+      "firstSeen": "2026-10-22",
+      "closedOn": "2026-12-01"
+    },
+    {
       "id": "holcim-1372996257",
       "source": "holcim",
       "company": "Holcim Ecuador",
@@ -9004,18 +9121,6 @@
       "isIT": false,
       "firstSeen": "2026-10-22",
       "closedOn": "2026-11-24"
-    },
-    {
-      "id": "difare-evaluacion-auxiliar-de-farmacias-manabi-5",
-      "source": "difare",
-      "company": "Difare",
-      "title": "EVALUACIÓN AUXILIAR DE FARMACIAS MANABI",
-      "city": "MANABI",
-      "publishedAt": null,
-      "url": "https://difare.evaluar.com/trabajo/evaluacion-auxiliar-de-farmacias-manabi-5/",
-      "isIT": false,
-      "firstSeen": "2026-10-22",
-      "closedOn": "2026-11-21"
     },
     {
       "id": "difare-pasante-de-calidad-guayaquil",

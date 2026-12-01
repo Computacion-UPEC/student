@@ -2,6 +2,17 @@
   "collectedSince": "2026-11-05",
   "jobs": [
     {
+      "id": "greenhouse-stripe-8429801",
+      "company": "Stripe",
+      "title": "Integration Reliability Engineer, Payment Intelligence",
+      "location": "Toronto",
+      "route": "patrocinio",
+      "canadaLmia": 17,
+      "publishedAt": "2026-11-30",
+      "url": "https://stripe.com/jobs/search?gh_jid=8429801",
+      "firstSeen": "2026-12-01"
+    },
+    {
       "id": "greenhouse-affirm-8199163003",
       "company": "Affirm",
       "title": "Senior Software Engineer, Backend (Trust Infra)",
@@ -1070,17 +1081,6 @@
       "canadaLmia": 5,
       "publishedAt": "2026-07-21",
       "url": "https://job-boards.greenhouse.io/affirm/jobs/7806920003",
-      "firstSeen": "2026-11-05"
-    },
-    {
-      "id": "greenhouse-affirm-7727322003",
-      "company": "Affirm",
-      "title": "Software Engineer II, Backend (Test Infra)",
-      "location": "Remote Canada",
-      "route": "patrocinio",
-      "canadaLmia": 5,
-      "publishedAt": "2026-07-10",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/7727322003",
       "firstSeen": "2026-11-05"
     },
     {
@@ -2446,6 +2446,18 @@
       "url": "https://jobs.ashbyhq.com/supabase/b75ba81e-54cc-4393-a575-bc41776b0113",
       "firstSeen": "2026-11-05",
       "closedOn": "2026-11-24"
+    },
+    {
+      "id": "greenhouse-affirm-7727322003",
+      "company": "Affirm",
+      "title": "Software Engineer II, Backend (Test Infra)",
+      "location": "Remote Canada",
+      "route": "patrocinio",
+      "canadaLmia": 5,
+      "publishedAt": "2026-07-10",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7727322003",
+      "firstSeen": "2026-11-05",
+      "closedOn": "2026-12-01"
     },
     {
       "id": "greenhouse-stripe-7557899",

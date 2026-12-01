@@ -4567,8 +4567,6 @@
       "contracts": [],
       "mainField": null,
       "links": {
-        "facebook": "https://www.facebook.com/profile.php?id=100083181257972",
-        "instagram": "https://www.instagram.com/dinstelec",
         "about": "Dinstelec Ingeniería en Telecomunicación, Eléctrica y Construcción"
       }
     },
@@ -4831,7 +4829,14 @@
       "awardedAmount": 0,
       "bids": 1,
       "contracts": [],
-      "mainField": null
+      "mainField": null,
+      "links": {
+        "facebook": "https://www.facebook.com/ferromedica?locale=es_LA",
+        "instagram": "https://www.instagram.com/ferromedica_ec?igsh=MTk1NjNuMWFnYWZ3aQ%3D%3D",
+        "tiktok": "https://www.tiktok.com/@ferromedica.ec?_t=8r5cMqSkvSA&_r=1",
+        "whatsapp": "https://api.whatsapp.com/send?phone=593983310020&text=Hola%20me%20interesa%20un%20servicio",
+        "about": "59 años de experiencia nos hacen líderes en el mercado de dispositivos médico y mobiliario hospitalario"
+      }
     },
     {
       "ruc": "1793209001001",
