@@ -2,10 +2,18 @@
   "source": "https://www.celec.gob.ec",
   "calls": [
     {
+      "unit": "CELEC SUR",
+      "role": "ESPECIALISTA ADM 1 – ENFERMERO",
+      "eligibility": "Sin requisitos legibles - revisar",
+      "publishedAt": "2026-12-02",
+      "closesAt": "2026-12-03",
+      "url": "https://www.celec.gob.ec/celecsur/wp-content/uploads/2026/12/13.-CONVOCATORIA-ESPECIALISTA-ADM-1-â-ENFERMERO.pdf"
+    },
+    {
       "unit": "Electroguayas",
       "role": "CONVOCATORIA PROCESO DE SELECCIÓN SIMPLE ELECTROGUAYAS",
       "eligibility": "Sin requisitos legibles - revisar",
-      "publishedAt": "2026-12-01",
+      "publishedAt": "2026-12-02",
       "closesAt": null,
       "url": "https://www.celec.gob.ec/electroguayas/noticias/convocatoria-proceso-de-seleccion-simple-electroguayas/"
     },

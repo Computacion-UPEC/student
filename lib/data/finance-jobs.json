@@ -25,6 +25,18 @@
       "firstSeen": "2026-12-02"
     },
     {
+      "id": "bancoguayaquil-3411",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "GESTOR BANCO DEL BARRIO-SUCURSAL LOJA-BANCO DEL BARRIO-BG",
+      "city": null,
+      "province": "Loja",
+      "publishedAt": "2026-12-02",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3411",
+      "isIT": false,
+      "firstSeen": "2026-12-02"
+    },
+    {
       "id": "pichincha-1337457362",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -673,17 +685,6 @@
       "firstSeen": "2026-11-28"
     },
     {
-      "id": "bgr-6ad2aebec5dbb7dff81e63cb",
-      "source": "bgr",
-      "institution": "Banco General Rumiñahui",
-      "title": "Consultor de Comunicación Interna Senior",
-      "city": "Quito",
-      "publishedAt": null,
-      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6ad2aebec5dbb7dff81e63cb",
-      "isIT": false,
-      "firstSeen": "2026-11-28"
-    },
-    {
       "id": "bgr-6a90a2380ab14b07d9b17201",
       "source": "bgr",
       "institution": "Banco General Rumiñahui",
@@ -1139,12 +1140,12 @@
       "id": "pichincha-1338406762",
       "source": "pichincha",
       "institution": "Banco Pichincha",
-      "title": "TRAINEE A y G ( TESORERIA)",
+      "title": "Trainee Tesorería y Analítica de Datos",
       "province": "PICHINCHA",
       "city": "QUITO",
       "publishedAt": "2026-11-19",
-      "url": "https://vacantes.pichincha.com/job/QUITO-TRAINEE-A-y-G-%28-TESORERIA%29-QUIT-ANALISIS-Y/1338406762/",
-      "isIT": false,
+      "url": "https://vacantes.pichincha.com/job/QUITO-Trainee-Tesorer%C3%ADa-y-Anal%C3%ADtica-de-Datos-QUIT-ANALISIS-Y/1338406762/",
+      "isIT": true,
       "firstSeen": "2026-11-20"
     },
     {
@@ -1411,28 +1412,16 @@
       "firstSeen": "2026-11-28"
     },
     {
-      "id": "pichincha-1336376562",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "EXPERTO SERVICIOS EMPRESARIALES - RECAUDACIONES",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-05",
-      "url": "https://vacantes.pichincha.com/job/QUITO-EXPERTO-SERVICIOS-EMPRESARIALES-RECAUDACIONES-QUIT-CELULA-REC/1336376562/",
+      "id": "bancoguayaquil-3368",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "ASESOR COMERCIAL-AGENCIA AZOGUEZ",
+      "city": null,
+      "province": "Cañar",
+      "publishedAt": "2026-11-06",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3368",
       "isIT": false,
-      "firstSeen": "2026-10-16"
-    },
-    {
-      "id": "pichincha-1337265062",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "EXPERTO DESARROLLO ESTRATEGIA NEGOCIO - EMPRESAS",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-05",
-      "url": "https://vacantes.pichincha.com/job/QUITO-EXPERTO-DESARROLLO-ESTRATEGIA-NEGOCIO-EMPRESAS-QUIT-SEGMENTO-E/1337265062/",
-      "isIT": false,
-      "firstSeen": "2026-10-16"
+      "firstSeen": "2026-11-28"
     },
     {
       "id": "pichincha-1338020062",
@@ -2106,6 +2095,18 @@
       "isIT": false,
       "firstSeen": "2026-12-01",
       "closedOn": "2026-12-01"
+    },
+    {
+      "id": "bgr-6ad2aebec5dbb7dff81e63cb",
+      "source": "bgr",
+      "institution": "Banco General Rumiñahui",
+      "title": "Consultor de Comunicación Interna Senior",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6ad2aebec5dbb7dff81e63cb",
+      "isIT": false,
+      "firstSeen": "2026-11-28",
+      "closedOn": "2026-12-02"
     },
     {
       "id": "23-de-julio-6aeb50207d6ea4b36e82bc22",
@@ -3002,19 +3003,6 @@
       "closedOn": "2026-12-01"
     },
     {
-      "id": "bancoguayaquil-3368",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "ASESOR COMERCIAL-AGENCIA AZOGUEZ",
-      "city": null,
-      "province": "Cañar",
-      "publishedAt": "2026-11-06",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3368",
-      "isIT": false,
-      "firstSeen": "2026-11-28",
-      "closedOn": "2026-12-01"
-    },
-    {
       "id": "pichincha-1338071762",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -3124,6 +3112,32 @@
       "isIT": false,
       "firstSeen": "2026-11-07",
       "closedOn": "2026-11-09"
+    },
+    {
+      "id": "pichincha-1336376562",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "EXPERTO SERVICIOS EMPRESARIALES - RECAUDACIONES",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-05",
+      "url": "https://vacantes.pichincha.com/job/QUITO-EXPERTO-SERVICIOS-EMPRESARIALES-RECAUDACIONES-QUIT-CELULA-REC/1336376562/",
+      "isIT": false,
+      "firstSeen": "2026-10-16",
+      "closedOn": "2026-12-02"
+    },
+    {
+      "id": "pichincha-1337265062",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "EXPERTO DESARROLLO ESTRATEGIA NEGOCIO - EMPRESAS",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-05",
+      "url": "https://vacantes.pichincha.com/job/QUITO-EXPERTO-DESARROLLO-ESTRATEGIA-NEGOCIO-EMPRESAS-QUIT-SEGMENTO-E/1337265062/",
+      "isIT": false,
+      "firstSeen": "2026-10-16",
+      "closedOn": "2026-12-02"
     },
     {
       "id": "bancoguayaquil-3363",

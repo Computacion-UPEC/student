@@ -2,6 +2,17 @@
   "collectedSince": "2026-11-05",
   "jobs": [
     {
+      "id": "greenhouse-affirm-8208590003",
+      "company": "Affirm",
+      "title": "Staff Software Engineer, Frontend (Marketing and Privacy Engineering)",
+      "location": "Remote Canada",
+      "route": "patrocinio",
+      "canadaLmia": 5,
+      "publishedAt": "2026-12-02",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8208590003",
+      "firstSeen": "2026-12-02"
+    },
+    {
       "id": "greenhouse-affirm-8207835003",
       "company": "Affirm",
       "title": "Software Engineer II, Fullstack (Zero to One Labs)",
@@ -190,17 +201,6 @@
       "canadaLmia": 5,
       "publishedAt": "2026-11-17",
       "url": "https://job-boards.greenhouse.io/affirm/jobs/8181193003",
-      "firstSeen": "2026-11-17"
-    },
-    {
-      "id": "greenhouse-affirm-8203805003",
-      "company": "Affirm",
-      "title": "Staff Partner Engineer",
-      "location": "Remote Canada",
-      "route": "patrocinio",
-      "canadaLmia": 5,
-      "publishedAt": "2026-11-17",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8203805003",
       "firstSeen": "2026-11-17"
     },
     {
@@ -1080,16 +1080,6 @@
       "route": "remoto",
       "publishedAt": "2026-07-28",
       "url": "https://jobs.ashbyhq.com/supabase/11beb619-0c25-4b11-9818-3f18e278c65b",
-      "firstSeen": "2026-11-05"
-    },
-    {
-      "id": "ashby-supabase-f6035bf8-4f44-4425-9944-d5509a3c8652",
-      "company": "Supabase",
-      "title": "Release Engineer",
-      "location": "Remote, Global",
-      "route": "remoto",
-      "publishedAt": "2026-07-27",
-      "url": "https://jobs.ashbyhq.com/supabase/f6035bf8-4f44-4425-9944-d5509a3c8652",
       "firstSeen": "2026-11-05"
     },
     {
@@ -2125,6 +2115,18 @@
       "closedOn": "2026-11-27"
     },
     {
+      "id": "greenhouse-affirm-8203805003",
+      "company": "Affirm",
+      "title": "Staff Partner Engineer",
+      "location": "Remote Canada",
+      "route": "patrocinio",
+      "canadaLmia": 5,
+      "publishedAt": "2026-11-17",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8203805003",
+      "firstSeen": "2026-11-17",
+      "closedOn": "2026-12-02"
+    },
+    {
       "id": "greenhouse-affirm-8196114003",
       "company": "Affirm",
       "title": "Software Engineer II, Backend",
@@ -2442,6 +2444,17 @@
       "url": "https://jobs.ashbyhq.com/supabase/59083a14-b2b6-4dd8-8037-739aa1ad1e22",
       "firstSeen": "2026-11-05",
       "closedOn": "2026-11-10"
+    },
+    {
+      "id": "ashby-supabase-f6035bf8-4f44-4425-9944-d5509a3c8652",
+      "company": "Supabase",
+      "title": "Release Engineer",
+      "location": "Remote, Global",
+      "route": "remoto",
+      "publishedAt": "2026-07-27",
+      "url": "https://jobs.ashbyhq.com/supabase/f6035bf8-4f44-4425-9944-d5509a3c8652",
+      "firstSeen": "2026-11-05",
+      "closedOn": "2026-12-02"
     },
     {
       "id": "greenhouse-affirm-7796530003",

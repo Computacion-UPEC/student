@@ -2,6 +2,17 @@
   "collectedSince": "2026-10-16",
   "jobs": [
     {
+      "id": "devsu-ACB0142C2C",
+      "company": "Devsu",
+      "title": "Arquitecto de Datos - Sector Financiero/Bancario",
+      "city": "Quito",
+      "remote": false,
+      "publishedAt": "2026-12-02",
+      "url": "https://apply.workable.com/j/ACB0142C2C",
+      "isIT": true,
+      "firstSeen": "2026-10-16"
+    },
+    {
       "id": "devsu-E2DF095E86",
       "company": "Devsu",
       "title": "Senior Desarrollador Java (Spring) - Sector Financiero/Bancario",
@@ -386,18 +397,6 @@
       "isIT": false,
       "firstSeen": "2026-10-16",
       "closedOn": "2026-11-12"
-    },
-    {
-      "id": "devsu-ACB0142C2C",
-      "company": "Devsu",
-      "title": "Arquitecto de Datos - Sector Financiero/Bancario",
-      "city": "Quito",
-      "remote": false,
-      "publishedAt": "2026-04-10",
-      "url": "https://apply.workable.com/j/ACB0142C2C",
-      "isIT": true,
-      "firstSeen": "2026-10-16",
-      "closedOn": "2026-12-01"
     }
   ]
 }
