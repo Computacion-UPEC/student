@@ -2,6 +2,15 @@
   "source": "https://empleo.cnt.gob.ec/",
   "jobs": [
     {
+      "id": "cnt-ps-2026-014-analista-de-gestion-financiera-quito",
+      "title": "ANALISTA DE GESTIÓN FINANCIERA - QUITO",
+      "url": "https://empleo.cnt.gob.ec/concursos/cnt-ps-2026-014-analista-de-gestion-financiera-quito",
+      "publishedOn": "2026-12-02",
+      "closesOn": "2026-12-03",
+      "isIT": false,
+      "firstSeen": "2026-12-02"
+    },
+    {
       "id": "cnt-ps-2026-013-analista-de-procedimientos-judiciales",
       "title": "ANALISTA DE PROCEDIMIENTOS JUDICIALES- TEMPORAL",
       "url": "https://empleo.cnt.gob.ec/concursos/cnt-ps-2026-013-analista-de-procedimientos-judiciales",
