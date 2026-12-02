@@ -2,6 +2,37 @@
   "collectedSince": "2026-11-05",
   "jobs": [
     {
+      "id": "greenhouse-affirm-8207835003",
+      "company": "Affirm",
+      "title": "Software Engineer II, Fullstack (Zero to One Labs)",
+      "location": "Remote Canada",
+      "route": "patrocinio",
+      "canadaLmia": 5,
+      "publishedAt": "2026-12-01",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8207835003",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "greenhouse-twilio-8405803",
+      "company": "Twilio",
+      "title": "Software Development Engineer 3",
+      "location": "Remote - US",
+      "route": "remoto",
+      "publishedAt": "2026-12-01",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8405803",
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "ashby-supabase-d0d03493-8266-4cbc-ae78-cef4195e171d",
+      "company": "Supabase",
+      "title": "Software Engineer - Pipelines",
+      "location": "Remote, Global",
+      "route": "remoto",
+      "publishedAt": "2026-12-01",
+      "url": "https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d",
+      "firstSeen": "2026-12-02"
+    },
+    {
       "id": "greenhouse-stripe-8429801",
       "company": "Stripe",
       "title": "Integration Reliability Engineer, Payment Intelligence",
@@ -379,7 +410,7 @@
     {
       "id": "greenhouse-affirm-8040273003",
       "company": "Affirm",
-      "title": "Staff Software Engineer, Fullstack (Card Experiences)",
+      "title": "Staff Software Engineer, Mobile (Card Experiences)",
       "location": "Remote Canada",
       "route": "patrocinio",
       "canadaLmia": 5,

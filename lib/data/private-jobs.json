@@ -46,6 +46,39 @@
       "firstSeen": "2026-12-02"
     },
     {
+      "id": "holcim-1378984257",
+      "source": "holcim",
+      "company": "Holcim Ecuador",
+      "title": "Base de Talento - Futuras Vacantes de Pasante",
+      "city": "Quito • Quito",
+      "publishedAt": null,
+      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Base-de-Talento-Futuras-Vacantes-de-Pasante/1378984257/",
+      "isIT": false,
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "farmaenlace-1338679862",
+      "source": "farmaenlace",
+      "company": "Farmaenlace",
+      "title": "ASISTENTE DE NEGOCIACION CONSUMO",
+      "city": "Distrito",
+      "publishedAt": null,
+      "url": "https://trabajaconnosotros.farmaenlace.com/job/Distrito-Metropolitano-De-Quit-ASISTENTE-DE-NEGOCIACION-CONSUMO-PICH/1338679862/",
+      "isIT": false,
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "farmaenlace-1338682862",
+      "source": "farmaenlace",
+      "company": "Farmaenlace",
+      "title": "EJECUTIVO DE CRÉDITO Y COBRANZAS",
+      "city": "Distrito",
+      "publishedAt": null,
+      "url": "https://trabajaconnosotros.farmaenlace.com/job/Distrito-Metropolitano-De-Quit-EJECUTIVO-DE-CR%C3%89DITO-Y-COBRANZAS-PICH/1338682862/",
+      "isIT": false,
+      "firstSeen": "2026-12-02"
+    },
+    {
       "id": "novacero-6b0d9c92d37cbcc8fad004cf",
       "source": "novacero",
       "company": "Novacero",
@@ -77,6 +110,83 @@
       "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27208",
       "isIT": false,
       "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "arca-1455017400",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "PREVENDEDOR ASESOR UNIVERSAL | GUAYAQUIL SUR",
+      "city": null,
+      "publishedAt": "2026-12-01",
+      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-ASESOR-UNIVERSAL-GUAYAQUIL-SUR/1455017400/",
+      "isIT": false,
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "arca-1454998600",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "PASANTE | SANTO DOMINGO",
+      "city": null,
+      "publishedAt": "2026-12-01",
+      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-PASANTE-SANTO-DOMINGO-00000/1454998600/",
+      "isIT": false,
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "arca-1454708200",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "VENDEDOR RELEVO | CEDI SALINAS",
+      "city": null,
+      "publishedAt": "2026-12-01",
+      "url": "https://careers.arcacontal.com/job/SEL-Salinas-VENDEDOR-RELEVO-CEDI-SALINAS-Dip-Sali/1454708200/",
+      "isIT": false,
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "arca-1454707300",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "AYUDANTE DE DESPACHO | CEDI BABAHOYO",
+      "city": null,
+      "publishedAt": "2026-12-01",
+      "url": "https://careers.arcacontal.com/job/RIO-Babahoyo-AYUDANTE-DE-DESPACHO-CEDI-BABAHOYO-Dip-Baba/1454707300/",
+      "isIT": false,
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "claro-1764",
+      "source": "claro",
+      "company": "Claro Ecuador",
+      "title": "ABOGADO",
+      "city": null,
+      "publishedAt": "2026-12-01",
+      "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1764",
+      "isIT": false,
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "claro-1853",
+      "source": "claro",
+      "company": "Claro Ecuador",
+      "title": "ANALISTA DE COMPRAS",
+      "city": null,
+      "publishedAt": "2026-12-01",
+      "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1853",
+      "isIT": false,
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "nestle-1462355233",
+      "source": "nestle",
+      "company": "Nestlé Ecuador",
+      "title": "Pasante Comercial",
+      "city": "Quito",
+      "publishedAt": "2026-12-01",
+      "url": "https://jobdetails.nestle.com/job/Quito-Pasante-Comercial-17-03-4574/1462355233/",
+      "isIT": false,
+      "firstSeen": "2026-12-02"
     },
     {
       "id": "arca-1416828800",
@@ -165,17 +275,6 @@
       "url": "https://careers.arcacontal.com/job/ENTRENADOR-COMERCIAL-CEDI-PORTOVIEJO/1435618500/",
       "isIT": false,
       "firstSeen": "2026-10-22"
-    },
-    {
-      "id": "arca-1446352400",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "AUDITOR DE CALIDAD HIGIENE| PLANTA GUAYAQUIL",
-      "city": null,
-      "publishedAt": "2026-11-28",
-      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-AUDITOR-DE-CALIDAD-HIGIENE-PLANTA-GUAYAQUIL-60000/1446352400/",
-      "isIT": false,
-      "firstSeen": "2026-10-30"
     },
     {
       "id": "arca-1435621600",
@@ -407,17 +506,6 @@
       "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27167",
       "isIT": false,
       "firstSeen": "2026-11-27"
-    },
-    {
-      "id": "claro-1850",
-      "source": "claro",
-      "company": "Claro Ecuador",
-      "title": "INGENIERO BACKOFFICE TRANSPORTE IP Y SEGURIDADES",
-      "city": null,
-      "publishedAt": "2026-11-27",
-      "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1850",
-      "isIT": false,
-      "firstSeen": "2026-11-28"
     },
     {
       "id": "nestle-1461522733",
@@ -717,17 +805,6 @@
       "firstSeen": "2026-11-25"
     },
     {
-      "id": "unilever-103782744384",
-      "source": "unilever",
-      "company": "Unilever",
-      "title": "HR Generalist",
-      "city": "Guayaquil, Provincia del Guayas",
-      "publishedAt": null,
-      "url": "https://careers.unilever.com/en/job/guayaquil/hr-generalist/34155/103782744384",
-      "isIT": false,
-      "firstSeen": "2026-11-25"
-    },
-    {
       "id": "claro-1848",
       "source": "claro",
       "company": "Claro Ecuador",
@@ -737,6 +814,17 @@
       "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1848",
       "isIT": false,
       "firstSeen": "2026-11-26"
+    },
+    {
+      "id": "arca-1453775600",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "VENDEDOR MAYORISTA | CEDI SALINAS",
+      "city": null,
+      "publishedAt": "2026-11-25",
+      "url": "https://careers.arcacontal.com/job/SEL-Salinas-VENDEDOR-MAYORISTA-CEDI-SALINAS-Dip-Sali/1453775600/",
+      "isIT": false,
+      "firstSeen": "2026-12-02"
     },
     {
       "id": "holcim-1378289257",
@@ -783,17 +871,6 @@
       "firstSeen": "2026-11-24"
     },
     {
-      "id": "claro-1820",
-      "source": "claro",
-      "company": "Claro Ecuador",
-      "title": "INGENIERO DE MEJORA CONTINUA Y TRANSFORMACION DIGITAL",
-      "city": null,
-      "publishedAt": "2026-11-24",
-      "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1820",
-      "isIT": false,
-      "firstSeen": "2026-11-05"
-    },
-    {
       "id": "arca-1453447300",
       "source": "arca",
       "company": "Arca Continental",
@@ -812,17 +889,6 @@
       "city": null,
       "publishedAt": "2026-11-24",
       "url": "https://careers.arcacontal.com/job/ESTIBADOR-CEDI-LA-LIBERTAD/1453578600/",
-      "isIT": false,
-      "firstSeen": "2026-11-24"
-    },
-    {
-      "id": "farmaenlace-1338479762",
-      "source": "farmaenlace",
-      "company": "Farmaenlace",
-      "title": "PASANTE",
-      "city": "Distrito",
-      "publishedAt": null,
-      "url": "https://trabajaconnosotros.farmaenlace.com/job/Distrito-Metropolitano-De-Quit-PASANTE-PICH/1338479762/",
       "isIT": false,
       "firstSeen": "2026-11-24"
     },
@@ -1001,17 +1067,6 @@
       "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-ASESOR-MEDICO-PLANTA-GUAYAQUIL-60000/1422820300/",
       "isIT": false,
       "firstSeen": "2026-10-22"
-    },
-    {
-      "id": "nestle-1459448733",
-      "source": "nestle",
-      "company": "Nestlé Ecuador",
-      "title": "Jefe/a de Seguridad, Salud y Medio Ambiente (SHE)",
-      "city": "Guayaquil",
-      "publishedAt": "2026-11-20",
-      "url": "https://jobdetails.nestle.com/job/Guayaquil-Jefea-de-Seguridad%2C-Salud-y-Medio-Ambiente-%28SHE%29-17-03-4574/1459448733/",
-      "isIT": false,
-      "firstSeen": "2026-11-21"
     },
     {
       "id": "arca-1452388600",
@@ -1333,17 +1388,6 @@
       "firstSeen": "2026-11-14"
     },
     {
-      "id": "pronaca-26983",
-      "source": "pronaca",
-      "company": "Pronaca",
-      "title": "JEFE TRADE MK. (COM) (20011604)",
-      "city": null,
-      "publishedAt": null,
-      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=26983",
-      "isIT": false,
-      "firstSeen": "2026-11-13"
-    },
-    {
       "id": "arca-1450560000",
       "source": "arca",
       "company": "Arca Continental",
@@ -1362,17 +1406,6 @@
       "city": "Guayaquil",
       "publishedAt": null,
       "url": "https://novaceroseleccion.hiringroom.com/jobs/get_vacancy/6af4d5c56973bc90e1c6b049",
-      "isIT": false,
-      "firstSeen": "2026-11-12"
-    },
-    {
-      "id": "difare-asistente-de-operaciones-guayaquil",
-      "source": "difare",
-      "company": "Difare",
-      "title": "ASISTENTE DE OPERACIONES GUAYAQUIL",
-      "city": "GUAYAQUIL",
-      "publishedAt": null,
-      "url": "https://difare.evaluar.com/trabajo/asistente-de-operaciones-guayaquil/",
       "isIT": false,
       "firstSeen": "2026-11-12"
     },
@@ -1430,17 +1463,6 @@
       "url": "https://puntonet.teamtailor.com/jobs/8723878-especialista-de-producto-b2c-quito",
       "isIT": false,
       "firstSeen": "2026-11-13"
-    },
-    {
-      "id": "difare-subgerente-de-promocion-medica-2",
-      "source": "difare",
-      "company": "Difare",
-      "title": "SUBGERENTE DE PROMOCIÓN MÉDICA",
-      "city": "PICHINCHA",
-      "publishedAt": null,
-      "url": "https://difare.evaluar.com/trabajo/subgerente-de-promocion-medica-2/",
-      "isIT": false,
-      "firstSeen": "2026-11-11"
     },
     {
       "id": "netlife-ejecutivo-de-ventas-puerta-a-puerta-guayaquil-guayaquil",
@@ -1531,6 +1553,17 @@
       "firstSeen": "2026-11-10"
     },
     {
+      "id": "arca-1449474400",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "AYUDANTE DE DESPACHO | CEDI QUITO NORTE",
+      "city": null,
+      "publishedAt": "2026-11-10",
+      "url": "https://careers.arcacontal.com/job/PIC-Quito-AYUDANTE-DE-DESPACHO-CEDI-QUITO-NORTE-Dip-Quit/1449474400/",
+      "isIT": false,
+      "firstSeen": "2026-11-10"
+    },
+    {
       "id": "arca-1419793800",
       "source": "arca",
       "company": "Arca Continental",
@@ -1571,6 +1604,17 @@
       "city": "Quito",
       "publishedAt": "2026-11-09",
       "url": "https://puntonet.teamtailor.com/jobs/8693617-especialista-de-supply-chain-quito",
+      "isIT": false,
+      "firstSeen": "2026-11-09"
+    },
+    {
+      "id": "arca-1448882600",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "VENDEDOR UNIVERSAL | CEDI QUITO NORTE",
+      "city": null,
+      "publishedAt": "2026-11-09",
+      "url": "https://careers.arcacontal.com/job/PIC-Quito-VENDEDOR-UNIVERSAL-CEDI-QUITO-NORTE-Dip-Quit/1448882600/",
       "isIT": false,
       "firstSeen": "2026-11-09"
     },
@@ -1674,6 +1718,17 @@
       "firstSeen": "2026-11-07"
     },
     {
+      "id": "pronaca-26617",
+      "source": "pronaca",
+      "company": "Pronaca",
+      "title": "PASANTE TALENTO Y CULTURA",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=26617",
+      "isIT": false,
+      "firstSeen": "2026-11-06"
+    },
+    {
       "id": "difare-auxiliar-de-punto-de-venta-2026-sierra",
       "source": "difare",
       "company": "Difare",
@@ -1727,17 +1782,6 @@
       "url": "https://talentroom.ec/talent-public/portal/netlife/external/vacantes",
       "isIT": false,
       "firstSeen": "2026-11-05"
-    },
-    {
-      "id": "arca-1427282000",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "TECNICO MECANICO | PLANTA GUAYAQUIL",
-      "city": null,
-      "publishedAt": "2026-11-04",
-      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-TECNICO-MECANICO-PLANTA-GUAYAQUIL-60000/1427282000/",
-      "isIT": false,
-      "firstSeen": "2026-10-22"
     },
     {
       "id": "gpf-6aeb96a121b5ee96a236331b",
@@ -2144,17 +2188,6 @@
       "city": "EC",
       "publishedAt": null,
       "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Base-de-talento-Ingenierosas-Civiles/1376073157/",
-      "isIT": false,
-      "firstSeen": "2026-10-28"
-    },
-    {
-      "id": "holcim-1376096057",
-      "source": "holcim",
-      "company": "Holcim Ecuador",
-      "title": "Operador/a de Mantenimiento - Manabí",
-      "city": "EC",
-      "publishedAt": null,
-      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Operadora-de-Mantenimiento-Manab%C3%AD/1376096057/",
       "isIT": false,
       "firstSeen": "2026-10-28"
     },
@@ -3633,17 +3666,6 @@
       "city": "Quito",
       "publishedAt": "2026-09-01",
       "url": "https://puntonet.teamtailor.com/jobs/8305718-especialista-de-networking-ti",
-      "isIT": true,
-      "firstSeen": "2026-11-03"
-    },
-    {
-      "id": "puntonet-8304597",
-      "source": "puntonet",
-      "company": "PuntoNet",
-      "title": "DATA BUSINESS ANALYST - QUITO",
-      "city": "Quito",
-      "publishedAt": "2026-09-01",
-      "url": "https://puntonet.teamtailor.com/jobs/8304597-data-business-analyst-quito",
       "isIT": true,
       "firstSeen": "2026-11-03"
     },
@@ -5428,6 +5450,30 @@
       "firstSeen": "2026-11-02"
     },
     {
+      "id": "arca-1446352400",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "AUDITOR DE CALIDAD HIGIENE| PLANTA GUAYAQUIL",
+      "city": null,
+      "publishedAt": "2026-11-28",
+      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-AUDITOR-DE-CALIDAD-HIGIENE-PLANTA-GUAYAQUIL-60000/1446352400/",
+      "isIT": false,
+      "firstSeen": "2026-10-30",
+      "closedOn": "2026-12-02"
+    },
+    {
+      "id": "claro-1850",
+      "source": "claro",
+      "company": "Claro Ecuador",
+      "title": "INGENIERO BACKOFFICE TRANSPORTE IP Y SEGURIDADES",
+      "city": null,
+      "publishedAt": "2026-11-27",
+      "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1850",
+      "isIT": false,
+      "firstSeen": "2026-11-28",
+      "closedOn": "2026-12-02"
+    },
+    {
       "id": "arca-1454134400",
       "source": "arca",
       "company": "Arca Continental",
@@ -5498,6 +5544,18 @@
       "isIT": false,
       "firstSeen": "2026-11-25",
       "closedOn": "2026-11-26"
+    },
+    {
+      "id": "unilever-103782744384",
+      "source": "unilever",
+      "company": "Unilever",
+      "title": "HR Generalist",
+      "city": "Guayaquil, Provincia del Guayas",
+      "publishedAt": null,
+      "url": "https://careers.unilever.com/en/job/guayaquil/hr-generalist/34155/103782744384",
+      "isIT": false,
+      "firstSeen": "2026-11-25",
+      "closedOn": "2026-12-02"
     },
     {
       "id": "arca-1444380700",
@@ -5582,6 +5640,30 @@
       "isIT": false,
       "firstSeen": "2026-11-25",
       "closedOn": "2026-11-26"
+    },
+    {
+      "id": "claro-1820",
+      "source": "claro",
+      "company": "Claro Ecuador",
+      "title": "INGENIERO DE MEJORA CONTINUA Y TRANSFORMACION DIGITAL",
+      "city": null,
+      "publishedAt": "2026-11-24",
+      "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1820",
+      "isIT": false,
+      "firstSeen": "2026-11-05",
+      "closedOn": "2026-12-02"
+    },
+    {
+      "id": "farmaenlace-1338479762",
+      "source": "farmaenlace",
+      "company": "Farmaenlace",
+      "title": "PASANTE",
+      "city": "Distrito",
+      "publishedAt": null,
+      "url": "https://trabajaconnosotros.farmaenlace.com/job/Distrito-Metropolitano-De-Quit-PASANTE-PICH/1338479762/",
+      "isIT": false,
+      "firstSeen": "2026-11-24",
+      "closedOn": "2026-12-02"
     },
     {
       "id": "arca-1442520200",
@@ -5678,6 +5760,18 @@
       "isIT": false,
       "firstSeen": "2026-11-24",
       "closedOn": "2026-11-25"
+    },
+    {
+      "id": "nestle-1459448733",
+      "source": "nestle",
+      "company": "Nestlé Ecuador",
+      "title": "Jefe/a de Seguridad, Salud y Medio Ambiente (SHE)",
+      "city": "Guayaquil",
+      "publishedAt": "2026-11-20",
+      "url": "https://jobdetails.nestle.com/job/Guayaquil-Jefea-de-Seguridad%2C-Salud-y-Medio-Ambiente-%28SHE%29-17-03-4574/1459448733/",
+      "isIT": false,
+      "firstSeen": "2026-11-21",
+      "closedOn": "2026-12-02"
     },
     {
       "id": "arca-1442781200",
@@ -6364,6 +6458,18 @@
       "closedOn": "2026-11-16"
     },
     {
+      "id": "pronaca-26983",
+      "source": "pronaca",
+      "company": "Pronaca",
+      "title": "JEFE TRADE MK. (COM) (20011604)",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=26983",
+      "isIT": false,
+      "firstSeen": "2026-11-13",
+      "closedOn": "2026-12-02"
+    },
+    {
       "id": "arca-1450592700",
       "source": "arca",
       "company": "Arca Continental",
@@ -6460,6 +6566,18 @@
       "closedOn": "2026-11-13"
     },
     {
+      "id": "difare-asistente-de-operaciones-guayaquil",
+      "source": "difare",
+      "company": "Difare",
+      "title": "ASISTENTE DE OPERACIONES GUAYAQUIL",
+      "city": "GUAYAQUIL",
+      "publishedAt": null,
+      "url": "https://difare.evaluar.com/trabajo/asistente-de-operaciones-guayaquil/",
+      "isIT": false,
+      "firstSeen": "2026-11-12",
+      "closedOn": "2026-12-02"
+    },
+    {
       "id": "arca-1450167800",
       "source": "arca",
       "company": "Arca Continental",
@@ -6554,6 +6672,18 @@
       "isIT": false,
       "firstSeen": "2026-11-12",
       "closedOn": "2026-11-12"
+    },
+    {
+      "id": "difare-subgerente-de-promocion-medica-2",
+      "source": "difare",
+      "company": "Difare",
+      "title": "SUBGERENTE DE PROMOCIÓN MÉDICA",
+      "city": "PICHINCHA",
+      "publishedAt": null,
+      "url": "https://difare.evaluar.com/trabajo/subgerente-de-promocion-medica-2/",
+      "isIT": false,
+      "firstSeen": "2026-11-11",
+      "closedOn": "2026-12-02"
     },
     {
       "id": "pronaca-26891",
@@ -6700,18 +6830,6 @@
       "closedOn": "2026-12-02"
     },
     {
-      "id": "arca-1449474400",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "AYUDANTE DE DESPACHO | CEDI QUITO NORTE",
-      "city": null,
-      "publishedAt": "2026-11-10",
-      "url": "https://careers.arcacontal.com/job/PIC-Quito-AYUDANTE-DE-DESPACHO-CEDI-QUITO-NORTE-Dip-Quit/1449474400/",
-      "isIT": false,
-      "firstSeen": "2026-11-10",
-      "closedOn": "2026-12-01"
-    },
-    {
       "id": "difare-asesor-comercial-aplicaciones",
       "source": "difare",
       "company": "Difare",
@@ -6851,18 +6969,6 @@
       "city": null,
       "publishedAt": "2026-11-09",
       "url": "https://careers.arcacontal.com/job/OPERADOR-DE-MONTACARGAS-CEDI-MACAS/1449026100/",
-      "isIT": false,
-      "firstSeen": "2026-11-09",
-      "closedOn": "2026-11-28"
-    },
-    {
-      "id": "arca-1448882600",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "VENDEDOR UNIVERSAL | CEDI QUITO NORTE",
-      "city": null,
-      "publishedAt": "2026-11-09",
-      "url": "https://careers.arcacontal.com/job/PIC-Quito-VENDEDOR-UNIVERSAL-CEDI-QUITO-NORTE-Dip-Quit/1448882600/",
       "isIT": false,
       "firstSeen": "2026-11-09",
       "closedOn": "2026-11-28"
@@ -7142,18 +7248,6 @@
       "isIT": false,
       "firstSeen": "2026-11-06",
       "closedOn": "2026-11-26"
-    },
-    {
-      "id": "pronaca-26617",
-      "source": "pronaca",
-      "company": "Pronaca",
-      "title": "PASANTE TALENTO Y CULTURA",
-      "city": null,
-      "publishedAt": null,
-      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=26617",
-      "isIT": false,
-      "firstSeen": "2026-11-06",
-      "closedOn": "2026-11-25"
     },
     {
       "id": "nestle-1435079033",
@@ -7442,6 +7536,18 @@
       "isIT": false,
       "firstSeen": "2026-11-04",
       "closedOn": "2026-11-05"
+    },
+    {
+      "id": "arca-1427282000",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "TECNICO MECANICO | PLANTA GUAYAQUIL",
+      "city": null,
+      "publishedAt": "2026-11-04",
+      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-TECNICO-MECANICO-PLANTA-GUAYAQUIL-60000/1427282000/",
+      "isIT": false,
+      "firstSeen": "2026-10-22",
+      "closedOn": "2026-12-02"
     },
     {
       "id": "arca-1447881200",
@@ -8234,6 +8340,18 @@
       "isIT": false,
       "firstSeen": "2026-11-03",
       "closedOn": "2026-11-04"
+    },
+    {
+      "id": "holcim-1376096057",
+      "source": "holcim",
+      "company": "Holcim Ecuador",
+      "title": "Operador/a de Mantenimiento - Manabí",
+      "city": "EC",
+      "publishedAt": null,
+      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Operadora-de-Mantenimiento-Manab%C3%AD/1376096057/",
+      "isIT": false,
+      "firstSeen": "2026-10-28",
+      "closedOn": "2026-12-02"
     },
     {
       "id": "nestle-1452322633",
@@ -10430,6 +10548,18 @@
       "isIT": false,
       "firstSeen": "2026-10-24",
       "closedOn": "2026-11-01"
+    },
+    {
+      "id": "puntonet-8304597",
+      "source": "puntonet",
+      "company": "PuntoNet",
+      "title": "DATA BUSINESS ANALYST - QUITO",
+      "city": "Quito",
+      "publishedAt": "2026-09-01",
+      "url": "https://puntonet.teamtailor.com/jobs/8304597-data-business-analyst-quito",
+      "isIT": true,
+      "firstSeen": "2026-11-03",
+      "closedOn": "2026-12-02"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "source": "https://www.celec.gob.ec",
-  "exportedAt": "2026-12-01",
+  "exportedAt": "2026-12-02",
   "jobs": [
     {
       "id": "celec-48e5318a17",
@@ -795,7 +795,7 @@
       "openings": "",
       "publishedAt": "2026-11-28",
       "closesAt": "2026-12-01",
-      "statusAtScrape": "Abierta",
+      "statusAtScrape": "Cerrada",
       "code": "",
       "url": "https://www.celec.gob.ec/termopichincha/uncategorized/convocatoria-para-el-proceso-de-seleccion-simple-un-varios-cargos-unidad-de-negocio-termopichincha/",
       "firstSeen": "2026-11-28"
@@ -1409,25 +1409,6 @@
       "firstSeen": "2026-10-16"
     },
     {
-      "id": "celec-1005e6a8f3",
-      "unit": "Hidroagoyán",
-      "role": "CELEC EP HIDROAGOYÁN INVITA A PARTICIPAR EN EL PROCESO DE SELECCIÓN SIMPLE – MÉDICO",
-      "fit": "Posible",
-      "isIT": false,
-      "fitDetail": "Posible (carrera afín / ingeniería)",
-      "minExperienceMonths": null,
-      "experience": "",
-      "education": "formación académica y los certificados laborales válidos que respalden su experiencia. Los documentos que contengan firma electrónica deberán remitirse de manera individual, en el archivo electrónico original, sin escanearlos ni unificarlos con otros documentos, a fin de permitir la validación de la firma correspondiente. Únicamente se considerarán",
-      "salary": "",
-      "openings": "",
-      "publishedAt": "2026-11-30",
-      "closesAt": "2026-12-01",
-      "statusAtScrape": "Abierta",
-      "code": "",
-      "url": "https://www.celec.gob.ec/hidroagoyan/bolsa-empleo/hidroagoyan-medico/",
-      "firstSeen": "2026-12-01"
-    },
-    {
       "id": "celec-63a7a84912",
       "unit": "Gensur",
       "role": "Convocatoria: Especialista de Tecnología de la Información y Comunicación /Especialista Adm 4",
@@ -1483,6 +1464,25 @@
       "code": "",
       "url": "https://www.celec.gob.ec/gensur/uncategorized/convocatoria-especialista-electronico-de-mantenimiento/",
       "firstSeen": "2026-10-16"
+    },
+    {
+      "id": "celec-1005e6a8f3",
+      "unit": "Hidroagoyán",
+      "role": "CELEC EP HIDROAGOYÁN INVITA A PARTICIPAR EN EL PROCESO DE SELECCIÓN SIMPLE – MÉDICO",
+      "fit": "Posible",
+      "isIT": false,
+      "fitDetail": "Posible (carrera afín / ingeniería)",
+      "minExperienceMonths": null,
+      "experience": "",
+      "education": "formación académica y los certificados laborales válidos que respalden su experiencia. Los documentos que contengan firma electrónica deberán remitirse de manera individual, en el archivo electrónico original, sin escanearlos ni unificarlos con otros documentos, a fin de permitir la validación de la firma correspondiente. Únicamente se considerarán",
+      "salary": "",
+      "openings": "",
+      "publishedAt": "2026-11-30",
+      "closesAt": "2026-12-01",
+      "statusAtScrape": "Abierta",
+      "code": "",
+      "url": "https://www.celec.gob.ec/hidroagoyan/bolsa-empleo/hidroagoyan-medico/",
+      "firstSeen": "2026-12-01"
     },
     {
       "id": "celec-293273862b",
