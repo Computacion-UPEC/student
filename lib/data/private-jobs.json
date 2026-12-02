@@ -2,6 +2,50 @@
   "collectedSince": "2026-10-22",
   "jobs": [
     {
+      "id": "netlife-pasante-adminitrativo-guayaquil-guayaquil",
+      "source": "netlife",
+      "company": "Netlife",
+      "title": "PASANTE ADMINITRATIVO - GUAYAQUIL",
+      "city": "Guayaquil",
+      "publishedAt": null,
+      "url": "https://talentroom.ec/talent-public/portal/netlife/external/vacantes",
+      "isIT": false,
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "netlife-gestor-a-de-talentos-quito",
+      "source": "netlife",
+      "company": "Netlife",
+      "title": "GESTOR/A DE TALENTOS",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://talentroom.ec/talent-public/portal/netlife/external/vacantes",
+      "isIT": false,
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "netlife-asesor-de-operación-y-experiencia-quito",
+      "source": "netlife",
+      "company": "Netlife",
+      "title": "ASESOR DE OPERACIÓN Y EXPERIENCIA",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://talentroom.ec/talent-public/portal/netlife/external/vacantes",
+      "isIT": false,
+      "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "netlife-especialista-de-producto-saas-quito",
+      "source": "netlife",
+      "company": "Netlife",
+      "title": "ESPECIALISTA DE PRODUCTO SAAS",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://talentroom.ec/talent-public/portal/netlife/external/vacantes",
+      "isIT": false,
+      "firstSeen": "2026-12-02"
+    },
+    {
       "id": "novacero-6b0d9c92d37cbcc8fad004cf",
       "source": "novacero",
       "company": "Novacero",
@@ -1476,17 +1520,6 @@
       "firstSeen": "2026-11-10"
     },
     {
-      "id": "netlife-especialista-de-nuevos-negocios-quito",
-      "source": "netlife",
-      "company": "Netlife",
-      "title": "ESPECIALISTA DE NUEVOS NEGOCIOS",
-      "city": "Quito",
-      "publishedAt": null,
-      "url": "https://talentroom.ec/talent-public/portal/netlife/external/vacantes",
-      "isIT": false,
-      "firstSeen": "2026-11-10"
-    },
-    {
       "id": "gpf-6af3554436de1da839c80a14",
       "source": "gpf",
       "company": "FEMSA Salud (GPF)",
@@ -1608,17 +1641,6 @@
       "firstSeen": "2026-11-06"
     },
     {
-      "id": "netlife-coordinador-regional-de-ventas-cuenca",
-      "source": "netlife",
-      "company": "Netlife",
-      "title": "COORDINADOR REGIONAL DE VENTAS",
-      "city": "Cuenca",
-      "publishedAt": null,
-      "url": "https://talentroom.ec/talent-public/portal/netlife/external/vacantes",
-      "isIT": false,
-      "firstSeen": "2026-11-06"
-    },
-    {
       "id": "netlife-ejecutivo-de-venta-bahia-de-caraquez-sucre",
       "source": "netlife",
       "company": "Netlife",
@@ -1650,17 +1672,6 @@
       "url": "https://puntonet.teamtailor.com/jobs/8684685-tecnico-de-instalacion-masiva-ambato",
       "isIT": false,
       "firstSeen": "2026-11-07"
-    },
-    {
-      "id": "netlife-analista-de-continuidad-del-negocio-quito",
-      "source": "netlife",
-      "company": "Netlife",
-      "title": "ANALISTA DE CONTINUIDAD DEL NEGOCIO",
-      "city": "Quito",
-      "publishedAt": null,
-      "url": "https://talentroom.ec/talent-public/portal/netlife/external/vacantes",
-      "isIT": false,
-      "firstSeen": "2026-11-06"
     },
     {
       "id": "difare-auxiliar-de-punto-de-venta-2026-sierra",
@@ -1696,17 +1707,6 @@
       "firstSeen": "2026-11-05"
     },
     {
-      "id": "netlife-asesor-de-operación-y-experiencia-digital-portoviejo-portoviejo",
-      "source": "netlife",
-      "company": "Netlife",
-      "title": "Asesor de Operación y Experiencia Digital - Portoviejo",
-      "city": "Portoviejo",
-      "publishedAt": null,
-      "url": "https://talentroom.ec/talent-public/portal/netlife/external/vacantes",
-      "isIT": false,
-      "firstSeen": "2026-11-05"
-    },
-    {
       "id": "netlife-pasante-de-soporte-técnico-guayaquil-guayaquil",
       "source": "netlife",
       "company": "Netlife",
@@ -1715,6 +1715,17 @@
       "publishedAt": null,
       "url": "https://talentroom.ec/talent-public/portal/netlife/external/vacantes",
       "isIT": true,
+      "firstSeen": "2026-11-05"
+    },
+    {
+      "id": "netlife-pasante-generación-de-contenido-guayaquil",
+      "source": "netlife",
+      "company": "Netlife",
+      "title": "Pasante Generación de Contenido",
+      "city": "Guayaquil",
+      "publishedAt": null,
+      "url": "https://talentroom.ec/talent-public/portal/netlife/external/vacantes",
+      "isIT": false,
       "firstSeen": "2026-11-05"
     },
     {
@@ -2031,6 +2042,17 @@
       "company": "Netlife",
       "title": "EJECUTIVO DE VENTA - AMBATO",
       "city": "Ambato",
+      "publishedAt": null,
+      "url": "https://talentroom.ec/talent-public/portal/netlife/external/vacantes",
+      "isIT": false,
+      "firstSeen": "2026-11-03"
+    },
+    {
+      "id": "netlife-ejecutivo-de-venta-esmeraldas-esmeraldas",
+      "source": "netlife",
+      "company": "Netlife",
+      "title": "EJECUTIVO DE VENTA - ESMERALDAS",
+      "city": "Esmeraldas",
       "publishedAt": null,
       "url": "https://talentroom.ec/talent-public/portal/netlife/external/vacantes",
       "isIT": false,
@@ -6666,6 +6688,18 @@
       "closedOn": "2026-11-11"
     },
     {
+      "id": "netlife-especialista-de-nuevos-negocios-quito",
+      "source": "netlife",
+      "company": "Netlife",
+      "title": "ESPECIALISTA DE NUEVOS NEGOCIOS",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://talentroom.ec/talent-public/portal/netlife/external/vacantes",
+      "isIT": false,
+      "firstSeen": "2026-11-10",
+      "closedOn": "2026-12-02"
+    },
+    {
       "id": "arca-1449474400",
       "source": "arca",
       "company": "Arca Continental",
@@ -7062,6 +7096,30 @@
       "closedOn": "2026-11-13"
     },
     {
+      "id": "netlife-coordinador-regional-de-ventas-cuenca",
+      "source": "netlife",
+      "company": "Netlife",
+      "title": "COORDINADOR REGIONAL DE VENTAS",
+      "city": "Cuenca",
+      "publishedAt": null,
+      "url": "https://talentroom.ec/talent-public/portal/netlife/external/vacantes",
+      "isIT": false,
+      "firstSeen": "2026-11-06",
+      "closedOn": "2026-12-02"
+    },
+    {
+      "id": "netlife-analista-de-continuidad-del-negocio-quito",
+      "source": "netlife",
+      "company": "Netlife",
+      "title": "ANALISTA DE CONTINUIDAD DEL NEGOCIO",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://talentroom.ec/talent-public/portal/netlife/external/vacantes",
+      "isIT": false,
+      "firstSeen": "2026-11-06",
+      "closedOn": "2026-12-02"
+    },
+    {
       "id": "difare-bodeguero-laboratorios-hg",
       "source": "difare",
       "company": "Difare",
@@ -7182,6 +7240,18 @@
       "closedOn": "2026-11-10"
     },
     {
+      "id": "netlife-asesor-de-operación-y-experiencia-digital-portoviejo-portoviejo",
+      "source": "netlife",
+      "company": "Netlife",
+      "title": "Asesor de Operación y Experiencia Digital - Portoviejo",
+      "city": "Portoviejo",
+      "publishedAt": null,
+      "url": "https://talentroom.ec/talent-public/portal/netlife/external/vacantes",
+      "isIT": false,
+      "firstSeen": "2026-11-05",
+      "closedOn": "2026-12-02"
+    },
+    {
       "id": "claro-1766",
       "source": "claro",
       "company": "Claro Ecuador",
@@ -7237,18 +7307,6 @@
       "city": null,
       "publishedAt": "2026-11-05",
       "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1829",
-      "isIT": false,
-      "firstSeen": "2026-11-05",
-      "closedOn": "2026-11-21"
-    },
-    {
-      "id": "netlife-pasante-generación-de-contenido-guayaquil",
-      "source": "netlife",
-      "company": "Netlife",
-      "title": "Pasante Generación de Contenido",
-      "city": "Guayaquil",
-      "publishedAt": null,
-      "url": "https://talentroom.ec/talent-public/portal/netlife/external/vacantes",
       "isIT": false,
       "firstSeen": "2026-11-05",
       "closedOn": "2026-11-21"
@@ -7535,18 +7593,6 @@
       "company": "Netlife",
       "title": "EJECUTIVO DE VENTA - MACHALA",
       "city": "Machala",
-      "publishedAt": null,
-      "url": "https://talentroom.ec/talent-public/portal/netlife/external/vacantes",
-      "isIT": false,
-      "firstSeen": "2026-11-03",
-      "closedOn": "2026-11-14"
-    },
-    {
-      "id": "netlife-ejecutivo-de-venta-esmeraldas-esmeraldas",
-      "source": "netlife",
-      "company": "Netlife",
-      "title": "EJECUTIVO DE VENTA - ESMERALDAS",
-      "city": "Esmeraldas",
       "publishedAt": null,
       "url": "https://talentroom.ec/talent-public/portal/netlife/external/vacantes",
       "isIT": false,

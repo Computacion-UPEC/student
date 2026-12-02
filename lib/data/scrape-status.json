@@ -16,8 +16,8 @@
       "ok": true
     },
     "CNT": {
-      "lastRun": "2026-11-28",
-      "lastSuccess": "2026-11-28",
+      "lastRun": "2026-12-02",
+      "lastSuccess": "2026-12-02",
       "ok": true
     },
     "Concursos": {
@@ -31,8 +31,8 @@
       "ok": true
     },
     "Educa-Empleo": {
-      "lastRun": "2026-11-28",
-      "lastSuccess": "2026-11-28",
+      "lastRun": "2026-12-02",
+      "lastSuccess": "2026-12-02",
       "ok": true
     },
     "El-Rosado": {
@@ -84,12 +84,6 @@
       "lastRun": "2026-12-01",
       "lastSuccess": "2026-12-01",
       "ok": true
-    }
-  },
-  "failing": {
-    "Netlife": {
-      "since": "2026-11-27",
-      "runs": 2
     }
   }
 }
