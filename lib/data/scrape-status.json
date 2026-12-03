@@ -89,7 +89,7 @@
   "failing": {
     "Tigo (ex Movistar)": {
       "since": "2026-12-02",
-      "runs": 3
+      "runs": 4
     }
   }
 }

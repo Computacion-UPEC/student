@@ -167,6 +167,94 @@
       "firstSeen": "2026-12-03"
     },
     {
+      "id": "claro-1823",
+      "source": "claro",
+      "company": "Claro Ecuador",
+      "title": "INGENIERO DE SEGURIDAD DE LA INFORMACIÓN",
+      "city": null,
+      "publishedAt": "2026-12-03",
+      "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1823",
+      "isIT": true,
+      "firstSeen": "2026-11-06"
+    },
+    {
+      "id": "arca-1455606400",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "PREVENDEDOR A. UNIVERSAL | CEDI BABAHOYO",
+      "city": null,
+      "publishedAt": "2026-12-03",
+      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-A_-UNIVERSAL-CEDI-BABAHOYO/1455606400/",
+      "isIT": false,
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "arca-1455620200",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "ESTIBADOR | CEDI CHONE",
+      "city": null,
+      "publishedAt": "2026-12-03",
+      "url": "https://careers.arcacontal.com/job/ESTIBADOR-CEDI-CHONE/1455620200/",
+      "isIT": false,
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "arca-1455629600",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "ESTIBADOR | CEDI PORTOVIEJO",
+      "city": null,
+      "publishedAt": "2026-12-03",
+      "url": "https://careers.arcacontal.com/job/ESTIBADOR-CEDI-PORTOVIEJO/1455629600/",
+      "isIT": false,
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "arca-1455761300",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "COORDINADOR ADMINISTRATIVO PLANTA | PLANTA SANTO DOMINGO",
+      "city": null,
+      "publishedAt": "2026-12-03",
+      "url": "https://careers.arcacontal.com/job/SDO-Santo-Domingo-COORDINADOR-ADMINISTRATIVO-PLANTA-PLANTA-SANTO-DOMINGO-230101/1455761300/",
+      "isIT": false,
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "pronaca-27258",
+      "source": "pronaca",
+      "company": "Pronaca",
+      "title": "ASIST. ALMACEN (COM) (20002108)",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27258",
+      "isIT": false,
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "pronaca-27246",
+      "source": "pronaca",
+      "company": "Pronaca",
+      "title": "PASANTE (20008950)",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27246",
+      "isIT": false,
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "puntonet-8839732",
+      "source": "puntonet",
+      "company": "PuntoNet",
+      "title": "Operador de Monitoreo Corporativo - Quito",
+      "city": "Quito",
+      "publishedAt": "2026-12-03",
+      "url": "https://puntonet.teamtailor.com/jobs/8839732-operador-de-monitoreo-corporativo-quito",
+      "isIT": false,
+      "firstSeen": "2026-12-03"
+    },
+    {
       "id": "netlife-pasante-adminitrativo-guayaquil-guayaquil",
       "source": "netlife",
       "company": "Netlife",
@@ -970,17 +1058,6 @@
       "firstSeen": "2026-11-26"
     },
     {
-      "id": "nestle-1461147833",
-      "source": "nestle",
-      "company": "Nestlé Ecuador",
-      "title": "Operador/a de Bodega Picking",
-      "city": "Guayaquil",
-      "publishedAt": "2026-11-26",
-      "url": "https://jobdetails.nestle.com/job/Guayaquil-Operadora-de-Bodega-Picking-17-03-4574/1461147833/",
-      "isIT": false,
-      "firstSeen": "2026-11-26"
-    },
-    {
       "id": "claro-1704",
       "source": "claro",
       "company": "Claro Ecuador",
@@ -1650,6 +1727,17 @@
       "url": "https://jobdetails.nestle.com/job/Guayaquil-General-Services-Worker-17-03-4574/1457700933/",
       "isIT": false,
       "firstSeen": "2026-11-18"
+    },
+    {
+      "id": "arca-1450891700",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "PREVENDEDOR A. UNIVERSAL | CEDI ESMERALDAS",
+      "city": null,
+      "publishedAt": "2026-11-16",
+      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-A_-UNIVERSAL-CEDI-ESMERALDAS/1450891700/",
+      "isIT": false,
+      "firstSeen": "2026-11-16"
     },
     {
       "id": "difare-analista-de-experiencia-al-cliente-manabi",
@@ -2430,6 +2518,17 @@
       "city": "CUENCA",
       "publishedAt": null,
       "url": "https://difare.evaluar.com/trabajo/analista-de-producto-abastecimiento-cuenca/",
+      "isIT": false,
+      "firstSeen": "2026-10-29"
+    },
+    {
+      "id": "holcim-1358229557",
+      "source": "holcim",
+      "company": "Holcim Ecuador",
+      "title": "Base de datos - Operadora de Equipo Pesado - Guayaquil",
+      "city": "EC",
+      "publishedAt": null,
+      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Base-de-datos-Operadora-de-Equipo-Pesado-Guayaquil/1358229557/",
       "isIT": false,
       "firstSeen": "2026-10-29"
     },
@@ -4392,17 +4491,6 @@
       "firstSeen": "2026-11-02"
     },
     {
-      "id": "claro-1483",
-      "source": "claro",
-      "company": "Claro Ecuador",
-      "title": "VENDEDOR PUERTA A PUERTA GUAYAQUIL",
-      "city": null,
-      "publishedAt": "2026-05-20",
-      "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1483",
-      "isIT": false,
-      "firstSeen": "2026-10-24"
-    },
-    {
       "id": "elrosado-12259",
       "source": "elrosado",
       "company": "Corporación El Rosado",
@@ -5810,6 +5898,18 @@
       "closedOn": "2026-11-27"
     },
     {
+      "id": "nestle-1461147833",
+      "source": "nestle",
+      "company": "Nestlé Ecuador",
+      "title": "Operador/a de Bodega Picking",
+      "city": "Guayaquil",
+      "publishedAt": "2026-11-26",
+      "url": "https://jobdetails.nestle.com/job/Guayaquil-Operadora-de-Bodega-Picking-17-03-4574/1461147833/",
+      "isIT": false,
+      "firstSeen": "2026-11-26",
+      "closedOn": "2026-12-03"
+    },
+    {
       "id": "arca-1454015200",
       "source": "arca",
       "company": "Arca Continental",
@@ -6600,18 +6700,6 @@
       "isIT": false,
       "firstSeen": "2026-11-16",
       "closedOn": "2026-11-17"
-    },
-    {
-      "id": "arca-1450891700",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "PREVENDEDOR A. UNIVERSAL | CEDI ESMERALDAS",
-      "city": null,
-      "publishedAt": "2026-11-16",
-      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-A_-UNIVERSAL-CEDI-ESMERALDAS/1450891700/",
-      "isIT": false,
-      "firstSeen": "2026-11-16",
-      "closedOn": "2026-12-01"
     },
     {
       "id": "arca-1450886200",
@@ -7646,18 +7734,6 @@
       "closedOn": "2026-11-10"
     },
     {
-      "id": "claro-1823",
-      "source": "claro",
-      "company": "Claro Ecuador",
-      "title": "INGENIERO DE SEGURIDAD DE LA INFORMACIÓN",
-      "city": null,
-      "publishedAt": "2026-11-06",
-      "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1823",
-      "isIT": true,
-      "firstSeen": "2026-11-06",
-      "closedOn": "2026-11-10"
-    },
-    {
       "id": "netlife-asesor-de-operación-y-experiencia-digital-portoviejo-portoviejo",
       "source": "netlife",
       "company": "Netlife",
@@ -8652,18 +8728,6 @@
       "isIT": false,
       "firstSeen": "2026-11-03",
       "closedOn": "2026-11-04"
-    },
-    {
-      "id": "holcim-1358229557",
-      "source": "holcim",
-      "company": "Holcim Ecuador",
-      "title": "Base de datos - Operadora de Equipo Pesado - Guayaquil",
-      "city": "EC",
-      "publishedAt": null,
-      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Base-de-datos-Operadora-de-Equipo-Pesado-Guayaquil/1358229557/",
-      "isIT": false,
-      "firstSeen": "2026-10-29",
-      "closedOn": "2026-11-01"
     },
     {
       "id": "nestle-1443045233",
@@ -10896,6 +10960,18 @@
       "isIT": true,
       "firstSeen": "2026-11-03",
       "closedOn": "2026-12-02"
+    },
+    {
+      "id": "claro-1483",
+      "source": "claro",
+      "company": "Claro Ecuador",
+      "title": "VENDEDOR PUERTA A PUERTA GUAYAQUIL",
+      "city": null,
+      "publishedAt": "2026-05-20",
+      "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1483",
+      "isIT": false,
+      "firstSeen": "2026-10-24",
+      "closedOn": "2026-12-03"
     }
   ]
 }

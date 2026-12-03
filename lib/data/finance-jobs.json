@@ -48,6 +48,101 @@
       "firstSeen": "2026-12-03"
     },
     {
+      "id": "pichincha-1338779662",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "EXPERTO MINERIA Y TRANSFORMACION PROCESOS",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-03",
+      "url": "https://vacantes.pichincha.com/job/QUITO-EXPERTO-MINERIA-Y-TRANSFORMACION-PROCESOS-QUIT-TRANSFORMA/1338779662/",
+      "isIT": false,
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "pichincha-1338782962",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "EJECUTIVO SERVICIOS TRANSACCIONALES - ESMERALDAS",
+      "province": "ESMERALDAS",
+      "city": "ESMERALDAS",
+      "publishedAt": "2026-12-03",
+      "url": "https://vacantes.pichincha.com/job/ESMERALDAS-EJECUTIVO-SERVICIOS-TRANSACCIONALES-ESMERALDAS-ESME-ZONA-ESMER/1338782962/",
+      "isIT": false,
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "pichincha-1338787462",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "TEAM COACH - EVENTUAL (UIO)",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-03",
+      "url": "https://vacantes.pichincha.com/job/QUITO-TEAM-COACH-EVENTUAL-%28UIO%29-QUIT-COE-LEAN-A/1338787462/",
+      "isIT": false,
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "pichincha-1338779762",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ADMINISTRADOR DE SERVICIOS DE SEGUROS",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-03",
+      "url": "https://vacantes.pichincha.com/job/QUITO-ADMINISTRADOR-DE-SERVICIOS-DE-SEGUROS-QUIT-OPERACIONE/1338779762/",
+      "isIT": false,
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "bancoguayaquil-3384",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "COMMERCIAL BUSINESS OFFICER-SUCURSAL MAYOR QUITO-BANCA EMPRESAS Y CADENA DE VALOR-BG",
+      "city": null,
+      "province": "Pichincha",
+      "publishedAt": "2026-12-03",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3384",
+      "isIT": false,
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "bancoguayaquil-3413",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-EDIFICIO MULTIPARQUEO BG-PRODUCTOS E INNOVACIÓN-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-03",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3413",
+      "isIT": false,
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "bancoguayaquil-3415",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-EDIFICIO MULTIPARQUEO BG-PRODUCTOS E INNOVACIÓN-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-03",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3415",
+      "isIT": false,
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "bgr-6b11cbc92b5b8004de7afa49",
+      "source": "bgr",
+      "institution": "Banco General Rumiñahui",
+      "title": "PASANTE ÁREA LEGAL",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6b11cbc92b5b8004de7afa49",
+      "isIT": false,
+      "firstSeen": "2026-12-03"
+    },
+    {
       "id": "pichincha-1337044862",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -636,28 +731,6 @@
       "firstSeen": "2026-11-28"
     },
     {
-      "id": "bgr-6aff1ea8ecc7376c01e48cf9",
-      "source": "bgr",
-      "institution": "Banco General Rumiñahui",
-      "title": "PASANTE DE NEGOCIOS - LOJA",
-      "city": "Latacunga",
-      "publishedAt": null,
-      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6aff1ea8ecc7376c01e48cf9",
-      "isIT": false,
-      "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "bgr-6afb6e1981e1dfa509277f4f",
-      "source": "bgr",
-      "institution": "Banco General Rumiñahui",
-      "title": "PASANTE DE NEGOCIOS - LATACUNGA",
-      "city": "Latacunga",
-      "publishedAt": null,
-      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6afb6e1981e1dfa509277f4f",
-      "isIT": false,
-      "firstSeen": "2026-11-28"
-    },
-    {
       "id": "bgr-6af4db1dafe7c2dfb4e90a64",
       "source": "bgr",
       "institution": "Banco General Rumiñahui",
@@ -975,6 +1048,18 @@
       "url": "https://coacsanfra.hiringroom.com/jobs/get_vacancy/6b0715e6e5ab9eee9e95731b",
       "isIT": false,
       "firstSeen": "2026-11-25"
+    },
+    {
+      "id": "bancoguayaquil-3398",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-EDIFICIO MULTIPARQUEO BG-PRODUCTOS E INNOVACIÓN-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-11-25",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3398",
+      "isIT": false,
+      "firstSeen": "2026-12-03"
     },
     {
       "id": "bancoloja-6b05beaa8294f6a68cc41f4f",
@@ -2033,6 +2118,18 @@
       "firstSeen": "2026-11-28"
     },
     {
+      "id": "pichincha-1335559362",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ARQUITECTO CIBERSEGURIDAD IA - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-09-09",
+      "url": "https://vacantes.pichincha.com/job/QUITO-ARQUITECTO-CIBERSEGURIDAD-IA-QUITO-QUIT-ARQUITECTU/1335559362/",
+      "isIT": true,
+      "firstSeen": "2026-12-03"
+    },
+    {
       "id": "bancoguayaquil-3191",
       "source": "bancoguayaquil",
       "institution": "Banco Guayaquil",
@@ -2151,6 +2248,30 @@
       "isIT": false,
       "firstSeen": "2026-12-01",
       "closedOn": "2026-12-01"
+    },
+    {
+      "id": "bgr-6aff1ea8ecc7376c01e48cf9",
+      "source": "bgr",
+      "institution": "Banco General Rumiñahui",
+      "title": "PASANTE DE NEGOCIOS - LOJA",
+      "city": "Latacunga",
+      "publishedAt": null,
+      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6aff1ea8ecc7376c01e48cf9",
+      "isIT": false,
+      "firstSeen": "2026-11-28",
+      "closedOn": "2026-12-03"
+    },
+    {
+      "id": "bgr-6afb6e1981e1dfa509277f4f",
+      "source": "bgr",
+      "institution": "Banco General Rumiñahui",
+      "title": "PASANTE DE NEGOCIOS - LATACUNGA",
+      "city": "Latacunga",
+      "publishedAt": null,
+      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6afb6e1981e1dfa509277f4f",
+      "isIT": false,
+      "firstSeen": "2026-11-28",
+      "closedOn": "2026-12-03"
     },
     {
       "id": "bgr-6ad2aebec5dbb7dff81e63cb",

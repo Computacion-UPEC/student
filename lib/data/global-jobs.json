@@ -901,17 +901,6 @@
       "firstSeen": "2026-11-05"
     },
     {
-      "id": "greenhouse-affirm-7979912003",
-      "company": "Affirm",
-      "title": "Analytics Lead, Full Stack (Collections & Recoveries)",
-      "location": "Remote Canada",
-      "route": "patrocinio",
-      "canadaLmia": 5,
-      "publishedAt": "2026-09-16",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/7979912003",
-      "firstSeen": "2026-11-05"
-    },
-    {
       "id": "greenhouse-affirm-7994555003",
       "company": "Affirm",
       "title": "Staff Security Engineer, Enterprise AI",
@@ -1049,6 +1038,17 @@
       "canadaLmia": 17,
       "publishedAt": "2026-08-06",
       "url": "https://stripe.com/jobs/search?gh_jid=8112043",
+      "firstSeen": "2026-11-05"
+    },
+    {
+      "id": "greenhouse-affirm-7785814003",
+      "company": "Affirm",
+      "title": "Senior Software Engineer, Backend (Batch Infra)",
+      "location": "Remote Canada",
+      "route": "patrocinio",
+      "canadaLmia": 5,
+      "publishedAt": "2026-08-05",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7785814003",
       "firstSeen": "2026-11-05"
     },
     {
@@ -2351,6 +2351,18 @@
       "closedOn": "2026-11-24"
     },
     {
+      "id": "greenhouse-affirm-7979912003",
+      "company": "Affirm",
+      "title": "Analytics Lead, Full Stack (Collections & Recoveries)",
+      "location": "Remote Canada",
+      "route": "patrocinio",
+      "canadaLmia": 5,
+      "publishedAt": "2026-09-16",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7979912003",
+      "firstSeen": "2026-11-05",
+      "closedOn": "2026-12-03"
+    },
+    {
       "id": "greenhouse-affirm-7989061003",
       "company": "Affirm",
       "title": "Senior Software Engineer, Backend (Consumer Data Platform)",
@@ -2431,18 +2443,6 @@
       "url": "https://job-boards.greenhouse.io/affirm/jobs/7822389003",
       "firstSeen": "2026-11-05",
       "closedOn": "2026-11-09"
-    },
-    {
-      "id": "greenhouse-affirm-7785814003",
-      "company": "Affirm",
-      "title": "Senior Software Engineer",
-      "location": "Remote Canada",
-      "route": "patrocinio",
-      "canadaLmia": 5,
-      "publishedAt": "2026-08-05",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/7785814003",
-      "firstSeen": "2026-11-05",
-      "closedOn": "2026-11-19"
     },
     {
       "id": "ashby-supabase-59083a14-b2b6-4dd8-8037-739aa1ad1e22",
