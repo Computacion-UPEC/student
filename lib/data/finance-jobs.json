@@ -2,6 +2,52 @@
   "collectedSince": "2026-10-16",
   "jobs": [
     {
+      "id": "pichincha-1337984062",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ADMINISTRADOR PORTAL WEB",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-03",
+      "url": "https://vacantes.pichincha.com/job/QUITO-ADMINISTRADOR-PORTAL-WEB-QUIT-CONTENIDO/1337984062/",
+      "isIT": false,
+      "firstSeen": "2026-11-04"
+    },
+    {
+      "id": "pichincha-1337457762",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "DATA STEWARD - QUITO (EVENTUAL)",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-03",
+      "url": "https://vacantes.pichincha.com/job/QUITO-DATA-STEWARD-QUITO-%28EVENTUAL%29-QUIT-GOBIERNO-D/1337457762/",
+      "isIT": true,
+      "firstSeen": "2026-10-16"
+    },
+    {
+      "id": "23-de-julio-6b1090139639f4c01a344098",
+      "source": "23-de-julio",
+      "institution": "Cooperativa 23 de Julio",
+      "title": "OFICIAL MULTIPRODUCTO SUR DE QUITO",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://coop23dejulio.hiringroom.com/jobs/get_vacancy/6b1090139639f4c01a344098",
+      "isIT": false,
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "bolivariano-6b107d96031ab5facf47b46f",
+      "source": "bolivariano",
+      "institution": "Banco Bolivariano",
+      "title": "Asistente Administración de Portafolio Administrativo",
+      "city": "Guayaquil",
+      "publishedAt": null,
+      "url": "https://bancobolivariano.hiringroom.com/jobs/get_vacancy/6b107d96031ab5facf47b46f",
+      "isIT": false,
+      "firstSeen": "2026-12-03"
+    },
+    {
       "id": "pichincha-1337044862",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -35,6 +81,54 @@
       "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3411",
       "isIT": false,
       "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "pichincha-1338758962",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "PASANTE ADMINISTRACION DE BIENES - ANALITICA DE DATOS",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-02",
+      "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-ADMINISTRACION-DE-BIENES-ANALITICA-DE-DATOS-QUIT-ADMINISTRA/1338758962/",
+      "isIT": true,
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "pichincha-1338759062",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "EXPERTO RIESGO TECNOLOGICO - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-02",
+      "url": "https://vacantes.pichincha.com/job/QUITO-EXPERTO-RIESGO-TECNOLOGICO-QUITO-QUIT-RIESGO-TEC/1338759062/",
+      "isIT": false,
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "pichincha-1338756962",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "EXPERTO MARCA BANCO PICHINCHA - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-02",
+      "url": "https://vacantes.pichincha.com/job/QUITO-EXPERTO-MARCA-BANCO-PICHINCHA-QUITO-QUIT-MARCA/1338756962/",
+      "isIT": false,
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "bancoguayaquil-3412",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-EDIFICIO MULTIPARQUEO BG-PRODUCTOS E INNOVACIÓN-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-02",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3412",
+      "isIT": false,
+      "firstSeen": "2026-12-03"
     },
     {
       "id": "pichincha-1337457362",
@@ -183,7 +277,7 @@
       "source": "sanfra",
       "institution": "Cooperativa San Francisco",
       "title": "GESTOR DE NEGOCIOS - AGENCIA TENA ZONA LORETO",
-      "city": "Riobamba",
+      "city": "Tena",
       "publishedAt": null,
       "url": "https://coacsanfra.hiringroom.com/jobs/get_vacancy/6b0a119c6a2cc728647c57da",
       "isIT": false,
@@ -718,6 +812,17 @@
       "firstSeen": "2026-11-28"
     },
     {
+      "id": "23-de-julio-6aeb50207d6ea4b36e82bc22",
+      "source": "23-de-julio",
+      "institution": "Cooperativa 23 de Julio",
+      "title": "OFICIAL MULTIPRODUCTO GUAYAQUIL",
+      "city": "Guayaquil",
+      "publishedAt": null,
+      "url": "https://coop23dejulio.hiringroom.com/jobs/get_vacancy/6aeb50207d6ea4b36e82bc22",
+      "isIT": false,
+      "firstSeen": "2026-11-28"
+    },
+    {
       "id": "pichincha-1338605662",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -825,18 +930,6 @@
       "firstSeen": "2026-10-26"
     },
     {
-      "id": "pichincha-1338526862",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "EJECUTIVO SERVICIOS INTEGRALES - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-25",
-      "url": "https://vacantes.pichincha.com/job/QUITO-EJECUTIVO-SERVICIOS-INTEGRALES-QUITO-QUIT-OPERACIONE/1338526862/",
-      "isIT": false,
-      "firstSeen": "2026-11-25"
-    },
-    {
       "id": "pichincha-1338528662",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -861,28 +954,27 @@
       "firstSeen": "2026-11-26"
     },
     {
-      "id": "bancoguayaquil-3395",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "PASANTE-MATRIZ-EDIFICIO PRINCIPAL-TESORERIA-BG",
-      "city": null,
-      "province": "Guayas",
+      "id": "pichincha-1335386162",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "DUENO DE PRODUCTO (IDENTIDADES) - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
       "publishedAt": "2026-11-25",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3395",
+      "url": "https://vacantes.pichincha.com/job/QUITO-DUENO-DE-PRODUCTO-%28IDENTIDADES%29-QUITO-QUIT-TRIBU-CIBE/1335386162/",
       "isIT": false,
-      "firstSeen": "2026-11-28"
+      "firstSeen": "2026-11-24"
     },
     {
-      "id": "bancoguayaquil-3396",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "GESTOR III-SUCURSAL LOJA-SEGMENTO MICRO Y PYME-BG",
-      "city": null,
-      "province": "Loja",
-      "publishedAt": "2026-11-25",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3396",
+      "id": "sanfra-6b0715e6e5ab9eee9e95731b",
+      "source": "sanfra",
+      "institution": "Cooperativa San Francisco",
+      "title": "GESTOR DE NEGOCIOS - AGENCIA RIOBAMBA",
+      "city": "Riobamba",
+      "publishedAt": null,
+      "url": "https://coacsanfra.hiringroom.com/jobs/get_vacancy/6b0715e6e5ab9eee9e95731b",
       "isIT": false,
-      "firstSeen": "2026-11-28"
+      "firstSeen": "2026-11-25"
     },
     {
       "id": "bancoloja-6b05beaa8294f6a68cc41f4f",
@@ -894,18 +986,6 @@
       "url": "https://bancoloja.hiringroom.com/jobs/get_vacancy/6b05beaa8294f6a68cc41f4f",
       "isIT": false,
       "firstSeen": "2026-11-24"
-    },
-    {
-      "id": "bancoguayaquil-3390",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "ASESOR COMERCIAL BACK UP - RIOBAMBA",
-      "city": null,
-      "province": "Chimborazo",
-      "publishedAt": "2026-11-24",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3390",
-      "isIT": false,
-      "firstSeen": "2026-11-28"
     },
     {
       "id": "bancoguayaquil-3391",
@@ -1087,18 +1167,6 @@
       "url": "https://vacantes.pichincha.com/job/QUITO-DUENO-DE-PRODUCTO-COMEX-QUIT-CELULA-COM/1335783562/",
       "isIT": false,
       "firstSeen": "2026-10-21"
-    },
-    {
-      "id": "pichincha-1335012062",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "GERENTE CREDITO MICROFINANZAS - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-19",
-      "url": "https://vacantes.pichincha.com/job/QUITO-GERENTE-CREDITO-MICROFINANZAS-QUITO-QUIT-CREDITO-MI/1335012062/",
-      "isIT": false,
-      "firstSeen": "2026-11-18"
     },
     {
       "id": "pichincha-1338389662",
@@ -1434,18 +1502,6 @@
       "url": "https://vacantes.pichincha.com/job/QUITO-AUDITOR-B-QUITO-QUIT-AUDITORIA/1338020062/",
       "isIT": false,
       "firstSeen": "2026-11-05"
-    },
-    {
-      "id": "pichincha-1337984062",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "ADMINISTRADOR PORTAL WEB",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-04",
-      "url": "https://vacantes.pichincha.com/job/QUITO-ADMINISTRADOR-PORTAL-WEB-QUIT-CONTENIDO/1337984062/",
-      "isIT": false,
-      "firstSeen": "2026-11-04"
     },
     {
       "id": "pagueya-6ae0c9e4a2045997eaee439c",
@@ -2109,18 +2165,6 @@
       "closedOn": "2026-12-02"
     },
     {
-      "id": "23-de-julio-6aeb50207d6ea4b36e82bc22",
-      "source": "23-de-julio",
-      "institution": "Cooperativa 23 de Julio",
-      "title": "OFICIAL MULTIPRODUCTO GUAYAQUIL",
-      "city": "Guayaquil",
-      "publishedAt": null,
-      "url": "https://coop23dejulio.hiringroom.com/jobs/get_vacancy/6aeb50207d6ea4b36e82bc22",
-      "isIT": false,
-      "firstSeen": "2026-11-28",
-      "closedOn": "2026-12-02"
-    },
-    {
       "id": "23-de-julio-6aecf9c12729d4e15605159b",
       "source": "23-de-julio",
       "institution": "Cooperativa 23 de Julio",
@@ -2233,29 +2277,43 @@
       "closedOn": "2026-12-01"
     },
     {
-      "id": "pichincha-1335386162",
+      "id": "pichincha-1338526862",
       "source": "pichincha",
       "institution": "Banco Pichincha",
-      "title": "DUENO DE PRODUCTO (IDENTIDADES) - QUITO",
+      "title": "EJECUTIVO SERVICIOS INTEGRALES - QUITO",
       "province": "PICHINCHA",
       "city": "QUITO",
       "publishedAt": "2026-11-25",
-      "url": "https://vacantes.pichincha.com/job/QUITO-DUENO-DE-PRODUCTO-%28IDENTIDADES%29-QUITO-QUIT-TRIBU-CIBE/1335386162/",
-      "isIT": false,
-      "firstSeen": "2026-11-24",
-      "closedOn": "2026-12-02"
-    },
-    {
-      "id": "sanfra-6b0715e6e5ab9eee9e95731b",
-      "source": "sanfra",
-      "institution": "Cooperativa San Francisco",
-      "title": "GESTOR DE NEGOCIOS - AGENCIA RIOBAMBA",
-      "city": "Riobamba",
-      "publishedAt": null,
-      "url": "https://coacsanfra.hiringroom.com/jobs/get_vacancy/6b0715e6e5ab9eee9e95731b",
+      "url": "https://vacantes.pichincha.com/job/QUITO-EJECUTIVO-SERVICIOS-INTEGRALES-QUITO-QUIT-OPERACIONE/1338526862/",
       "isIT": false,
       "firstSeen": "2026-11-25",
-      "closedOn": "2026-12-02"
+      "closedOn": "2026-12-03"
+    },
+    {
+      "id": "bancoguayaquil-3395",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-MATRIZ-EDIFICIO PRINCIPAL-TESORERIA-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-11-25",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3395",
+      "isIT": false,
+      "firstSeen": "2026-11-28",
+      "closedOn": "2026-12-03"
+    },
+    {
+      "id": "bancoguayaquil-3396",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "GESTOR III-SUCURSAL LOJA-SEGMENTO MICRO Y PYME-BG",
+      "city": null,
+      "province": "Loja",
+      "publishedAt": "2026-11-25",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3396",
+      "isIT": false,
+      "firstSeen": "2026-11-28",
+      "closedOn": "2026-12-03"
     },
     {
       "id": "pichincha-1337777462",
@@ -2282,6 +2340,19 @@
       "isIT": false,
       "firstSeen": "2026-11-24",
       "closedOn": "2026-11-27"
+    },
+    {
+      "id": "bancoguayaquil-3390",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "ASESOR COMERCIAL BACK UP - RIOBAMBA",
+      "city": null,
+      "province": "Chimborazo",
+      "publishedAt": "2026-11-24",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3390",
+      "isIT": false,
+      "firstSeen": "2026-11-28",
+      "closedOn": "2026-12-03"
     },
     {
       "id": "bancoguayaquil-3270",
@@ -2370,6 +2441,19 @@
       "isIT": false,
       "firstSeen": "2026-11-20",
       "closedOn": "2026-11-25"
+    },
+    {
+      "id": "pichincha-1335012062",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "GERENTE CREDITO MICROFINANZAS - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-19",
+      "url": "https://vacantes.pichincha.com/job/QUITO-GERENTE-CREDITO-MICROFINANZAS-QUITO-QUIT-CREDITO-MI/1335012062/",
+      "isIT": false,
+      "firstSeen": "2026-11-18",
+      "closedOn": "2026-12-03"
     },
     {
       "id": "pagueya-6a8cb3e303e50c44287b5acc",
@@ -4318,19 +4402,6 @@
       "isIT": true,
       "firstSeen": "2026-10-16",
       "closedOn": "2026-11-09"
-    },
-    {
-      "id": "pichincha-1337457762",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "DATA STEWARD - QUITO (EVENTUAL)",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-10-15",
-      "url": "https://vacantes.pichincha.com/job/QUITO-DATA-STEWARD-QUITO-%28EVENTUAL%29-QUIT-GOBIERNO-D/1337457762/",
-      "isIT": true,
-      "firstSeen": "2026-10-16",
-      "closedOn": "2026-10-31"
     },
     {
       "id": "pichincha-1337461862",

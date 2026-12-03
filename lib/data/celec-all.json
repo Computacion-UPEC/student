@@ -2,12 +2,28 @@
   "source": "https://www.celec.gob.ec",
   "calls": [
     {
+      "unit": "Termopichincha",
+      "role": "Convocatoria para el Proceso de Selección TPI.",
+      "eligibility": "No aplica",
+      "publishedAt": "2026-12-03",
+      "closesAt": null,
+      "url": "https://www.celec.gob.ec/termopichincha/uncategorized/convocatoria-para-el-proceso-de-seleccion-tpi/"
+    },
+    {
       "unit": "CELEC SUR",
       "role": "ESPECIALISTA ADM 1 – ENFERMERO",
       "eligibility": "Sin requisitos legibles - revisar",
       "publishedAt": "2026-12-02",
       "closesAt": "2026-12-03",
       "url": "https://www.celec.gob.ec/celecsur/wp-content/uploads/2026/12/13.-CONVOCATORIA-ESPECIALISTA-ADM-1-â-ENFERMERO.pdf"
+    },
+    {
+      "unit": "CELEC SUR",
+      "role": "ESPECIALISTA ADM 4 – ESPECIALISTA DE ADQUISICIONES",
+      "eligibility": "No aplica",
+      "publishedAt": "2026-12-02",
+      "closesAt": "2026-12-03",
+      "url": "https://www.celec.gob.ec/celecsur/wp-content/uploads/2026/12/8-CONVOCATORIA-ESPECIALISTA-DE-ADQUISICIONES2.pdf"
     },
     {
       "unit": "Electroguayas",

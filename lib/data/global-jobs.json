@@ -2,6 +2,16 @@
   "collectedSince": "2026-11-05",
   "jobs": [
     {
+      "id": "ashby-supabase-e734d69e-0fc4-4081-8c93-8de0f36f53bc",
+      "company": "Supabase",
+      "title": "Engineering Manager - Data API",
+      "location": "Remote, Global",
+      "route": "remoto",
+      "publishedAt": "2026-12-03",
+      "url": "https://jobs.ashbyhq.com/supabase/e734d69e-0fc4-4081-8c93-8de0f36f53bc",
+      "firstSeen": "2026-12-03"
+    },
+    {
       "id": "greenhouse-affirm-8208590003",
       "company": "Affirm",
       "title": "Staff Software Engineer, Frontend (Marketing and Privacy Engineering)",
