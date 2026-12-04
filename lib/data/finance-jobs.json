@@ -2,6 +2,66 @@
   "collectedSince": "2026-10-16",
   "jobs": [
     {
+      "id": "pichincha-1338020062",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "AUDITOR B - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-04",
+      "url": "https://vacantes.pichincha.com/job/QUITO-AUDITOR-B-QUITO-QUIT-AUDITORIA/1338020062/",
+      "isIT": false,
+      "firstSeen": "2026-11-05"
+    },
+    {
+      "id": "pichincha-1335559362",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ARQUITECTO CIBERSEGURIDAD IA - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-04",
+      "url": "https://vacantes.pichincha.com/job/QUITO-ARQUITECTO-CIBERSEGURIDAD-IA-QUITO-QUIT-ARQUITECTU/1335559362/",
+      "isIT": true,
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "pichincha-1337799462",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL COMERCIAL Y SERVICIOS AGENCIA VIRTUAL - GUAYAQUIL",
+      "province": "GUAYAS",
+      "city": "GUAYAQUIL",
+      "publishedAt": "2026-12-04",
+      "url": "https://vacantes.pichincha.com/job/GUAYAQUIL-OFICIAL-COMERCIAL-Y-SERVICIOS-AGENCIA-VIRTUAL-GUAYAQUIL-GUAY-OFICINA-VI/1337799462/",
+      "isIT": false,
+      "firstSeen": "2026-10-28"
+    },
+    {
+      "id": "pichincha-1337007962",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "TEAM COACH - EVENTUAL (COE DATOS )",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-04",
+      "url": "https://vacantes.pichincha.com/job/QUITO-TEAM-COACH-EVENTUAL-%28COE-DATOS-%29-QUIT-COE-LEAN-A/1337007962/",
+      "isIT": true,
+      "firstSeen": "2026-10-16"
+    },
+    {
+      "id": "pichincha-1338804162",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "COORDINADOR SERVICIOS OPERATIVOS",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-04",
+      "url": "https://vacantes.pichincha.com/job/QUITO-COORDINADOR-SERVICIOS-OPERATIVOS-QUIT-CONTROL-OP/1338804162/",
+      "isIT": false,
+      "firstSeen": "2026-12-04"
+    },
+    {
       "id": "pichincha-1337984062",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -116,18 +176,6 @@
       "province": "Guayas",
       "publishedAt": "2026-12-03",
       "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3413",
-      "isIT": false,
-      "firstSeen": "2026-12-03"
-    },
-    {
-      "id": "bancoguayaquil-3415",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "PASANTE-EDIFICIO MULTIPARQUEO BG-PRODUCTOS E INNOVACIÓN-BG",
-      "city": null,
-      "province": "Guayas",
-      "publishedAt": "2026-12-03",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3415",
       "isIT": false,
       "firstSeen": "2026-12-03"
     },
@@ -308,18 +356,6 @@
       "firstSeen": "2026-12-02"
     },
     {
-      "id": "pichincha-1338702962",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "ANALISTA CREDITO PYME - GUAYAQUIL",
-      "province": "GUAYAS",
-      "city": "GUAYAQUIL",
-      "publishedAt": "2026-12-01",
-      "url": "https://vacantes.pichincha.com/job/GUAYAQUIL-ANALISTA-CREDITO-PYME-GUAYAQUIL-GUAY-CREDITO-PY/1338702962/",
-      "isIT": false,
-      "firstSeen": "2026-12-02"
-    },
-    {
       "id": "pichincha-1338656862",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -330,18 +366,6 @@
       "url": "https://vacantes.pichincha.com/job/QUITO-ESPECIALISTA-MONITOREO-RECLAMOS-Y-REQUERIMIENTOS-QUIT-SERVICIO-A/1338656862/",
       "isIT": false,
       "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "pichincha-1337081062",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "PASANTE OPERACIONES DE TALENTO HUMANO - CUENCA",
-      "province": "AZUAY",
-      "city": "CUENCA",
-      "publishedAt": "2026-11-28",
-      "url": "https://vacantes.pichincha.com/job/CUENCA-PASANTE-OPERACIONES-DE-TALENTO-HUMANO-CUENCA-CUEN-SERVICIOS/1337081062/",
-      "isIT": false,
-      "firstSeen": "2026-10-16"
     },
     {
       "id": "pichincha-1336095562",
@@ -932,18 +956,6 @@
       "firstSeen": "2026-11-26"
     },
     {
-      "id": "pichincha-1338574162",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "OFICIAL CREDITO MICROFINANZAS B - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-26",
-      "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-CREDITO-MICROFINANZAS-B-QUITO-QUIT-CREDITO-MI/1338574162/",
-      "isIT": false,
-      "firstSeen": "2026-11-26"
-    },
-    {
       "id": "bce-6ac82cf60d32b3dd4834c7a7",
       "source": "bce",
       "institution": "Banco Central del Ecuador",
@@ -1003,18 +1015,6 @@
       "firstSeen": "2026-10-26"
     },
     {
-      "id": "pichincha-1338528662",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "OFICIAL COMERCIAL Y SERVICIOS AGENCIA VIRTUAL",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-25",
-      "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-COMERCIAL-Y-SERVICIOS-AGENCIA-VIRTUAL-QUIT-OFICINA-VI/1338528662/",
-      "isIT": false,
-      "firstSeen": "2026-11-25"
-    },
-    {
       "id": "pichincha-1338549662",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -1048,18 +1048,6 @@
       "url": "https://coacsanfra.hiringroom.com/jobs/get_vacancy/6b0715e6e5ab9eee9e95731b",
       "isIT": false,
       "firstSeen": "2026-11-25"
-    },
-    {
-      "id": "bancoguayaquil-3398",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "PASANTE-EDIFICIO MULTIPARQUEO BG-PRODUCTOS E INNOVACIÓN-BG",
-      "city": null,
-      "province": "Guayas",
-      "publishedAt": "2026-11-25",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3398",
-      "isIT": false,
-      "firstSeen": "2026-12-03"
     },
     {
       "id": "bancoloja-6b05beaa8294f6a68cc41f4f",
@@ -1252,42 +1240,6 @@
       "url": "https://vacantes.pichincha.com/job/QUITO-DUENO-DE-PRODUCTO-COMEX-QUIT-CELULA-COM/1335783562/",
       "isIT": false,
       "firstSeen": "2026-10-21"
-    },
-    {
-      "id": "pichincha-1338389662",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "EXPERTO OPERACIONES MESA HIPOTECARIO - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-19",
-      "url": "https://vacantes.pichincha.com/job/QUITO-EXPERTO-OPERACIONES-MESA-HIPOTECARIO-QUITO-QUIT-HIPOTECARI/1338389662/",
-      "isIT": false,
-      "firstSeen": "2026-11-19"
-    },
-    {
-      "id": "pichincha-1338386762",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "EJECUTIVO COMERCIAL BANCA PRIVADA - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-19",
-      "url": "https://vacantes.pichincha.com/job/QUITO-EJECUTIVO-COMERCIAL-BANCA-PRIVADA-QUITO-QUIT-BANCA-PRIV/1338386762/",
-      "isIT": false,
-      "firstSeen": "2026-11-19"
-    },
-    {
-      "id": "pichincha-1338388362",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "EJECUTIVO COMERCIAL EMPRESAS - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-19",
-      "url": "https://vacantes.pichincha.com/job/QUITO-EJECUTIVO-COMERCIAL-EMPRESAS-QUITO-QUIT-BANCA-EMPR/1338388362/",
-      "isIT": false,
-      "firstSeen": "2026-11-19"
     },
     {
       "id": "pichincha-1338406762",
@@ -1575,18 +1527,6 @@
       "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3368",
       "isIT": false,
       "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "pichincha-1338020062",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "AUDITOR B - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-05",
-      "url": "https://vacantes.pichincha.com/job/QUITO-AUDITOR-B-QUITO-QUIT-AUDITORIA/1338020062/",
-      "isIT": false,
-      "firstSeen": "2026-11-05"
     },
     {
       "id": "pagueya-6ae0c9e4a2045997eaee439c",
@@ -2118,18 +2058,6 @@
       "firstSeen": "2026-11-28"
     },
     {
-      "id": "pichincha-1335559362",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "ARQUITECTO CIBERSEGURIDAD IA - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-09-09",
-      "url": "https://vacantes.pichincha.com/job/QUITO-ARQUITECTO-CIBERSEGURIDAD-IA-QUITO-QUIT-ARQUITECTU/1335559362/",
-      "isIT": true,
-      "firstSeen": "2026-12-03"
-    },
-    {
       "id": "bancoguayaquil-3191",
       "source": "bancoguayaquil",
       "institution": "Banco Guayaquil",
@@ -2224,6 +2152,32 @@
       "firstSeen": "2026-11-02"
     },
     {
+      "id": "bancoguayaquil-3415",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-EDIFICIO MULTIPARQUEO BG-PRODUCTOS E INNOVACIÓN-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-03",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3415",
+      "isIT": false,
+      "firstSeen": "2026-12-03",
+      "closedOn": "2026-12-04"
+    },
+    {
+      "id": "pichincha-1338702962",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ANALISTA CREDITO PYME - GUAYAQUIL",
+      "province": "GUAYAS",
+      "city": "GUAYAQUIL",
+      "publishedAt": "2026-12-01",
+      "url": "https://vacantes.pichincha.com/job/GUAYAQUIL-ANALISTA-CREDITO-PYME-GUAYAQUIL-GUAY-CREDITO-PY/1338702962/",
+      "isIT": false,
+      "firstSeen": "2026-12-02",
+      "closedOn": "2026-12-04"
+    },
+    {
       "id": "pichincha-1338674962",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -2248,6 +2202,19 @@
       "isIT": false,
       "firstSeen": "2026-12-01",
       "closedOn": "2026-12-01"
+    },
+    {
+      "id": "pichincha-1337081062",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "PASANTE OPERACIONES DE TALENTO HUMANO - CUENCA",
+      "province": "AZUAY",
+      "city": "CUENCA",
+      "publishedAt": "2026-11-28",
+      "url": "https://vacantes.pichincha.com/job/CUENCA-PASANTE-OPERACIONES-DE-TALENTO-HUMANO-CUENCA-CUEN-SERVICIOS/1337081062/",
+      "isIT": false,
+      "firstSeen": "2026-10-16",
+      "closedOn": "2026-12-04"
     },
     {
       "id": "bgr-6aff1ea8ecc7376c01e48cf9",
@@ -2372,6 +2339,19 @@
       "closedOn": "2026-12-01"
     },
     {
+      "id": "pichincha-1338574162",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL CREDITO MICROFINANZAS B - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-26",
+      "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-CREDITO-MICROFINANZAS-B-QUITO-QUIT-CREDITO-MI/1338574162/",
+      "isIT": false,
+      "firstSeen": "2026-11-26",
+      "closedOn": "2026-12-04"
+    },
+    {
       "id": "pichincha-1337801462",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -2396,6 +2376,32 @@
       "isIT": true,
       "firstSeen": "2026-11-28",
       "closedOn": "2026-12-01"
+    },
+    {
+      "id": "pichincha-1338528662",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL COMERCIAL Y SERVICIOS AGENCIA VIRTUAL",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-25",
+      "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-COMERCIAL-Y-SERVICIOS-AGENCIA-VIRTUAL-QUIT-OFICINA-VI/1338528662/",
+      "isIT": false,
+      "firstSeen": "2026-11-25",
+      "closedOn": "2026-12-04"
+    },
+    {
+      "id": "bancoguayaquil-3398",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-EDIFICIO MULTIPARQUEO BG-PRODUCTOS E INNOVACIÓN-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-11-25",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3398",
+      "isIT": false,
+      "firstSeen": "2026-12-03",
+      "closedOn": "2026-12-04"
     },
     {
       "id": "pichincha-1338526862",
@@ -2562,6 +2568,45 @@
       "isIT": false,
       "firstSeen": "2026-11-20",
       "closedOn": "2026-11-25"
+    },
+    {
+      "id": "pichincha-1338389662",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "EXPERTO OPERACIONES MESA HIPOTECARIO - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-19",
+      "url": "https://vacantes.pichincha.com/job/QUITO-EXPERTO-OPERACIONES-MESA-HIPOTECARIO-QUITO-QUIT-HIPOTECARI/1338389662/",
+      "isIT": false,
+      "firstSeen": "2026-11-19",
+      "closedOn": "2026-12-04"
+    },
+    {
+      "id": "pichincha-1338386762",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "EJECUTIVO COMERCIAL BANCA PRIVADA - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-19",
+      "url": "https://vacantes.pichincha.com/job/QUITO-EJECUTIVO-COMERCIAL-BANCA-PRIVADA-QUITO-QUIT-BANCA-PRIV/1338386762/",
+      "isIT": false,
+      "firstSeen": "2026-11-19",
+      "closedOn": "2026-12-04"
+    },
+    {
+      "id": "pichincha-1338388362",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "EJECUTIVO COMERCIAL EMPRESAS - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-19",
+      "url": "https://vacantes.pichincha.com/job/QUITO-EJECUTIVO-COMERCIAL-EMPRESAS-QUITO-QUIT-BANCA-EMPR/1338388362/",
+      "isIT": false,
+      "firstSeen": "2026-11-19",
+      "closedOn": "2026-12-04"
     },
     {
       "id": "pichincha-1335012062",
@@ -3793,19 +3838,6 @@
       "closedOn": "2026-11-10"
     },
     {
-      "id": "pichincha-1337799462",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "OFICIAL COMERCIAL Y SERVICIOS AGENCIA VIRTUAL - GUAYAQUIL",
-      "province": "GUAYAS",
-      "city": "GUAYAQUIL",
-      "publishedAt": "2026-10-28",
-      "url": "https://vacantes.pichincha.com/job/GUAYAQUIL-OFICIAL-COMERCIAL-Y-SERVICIOS-AGENCIA-VIRTUAL-GUAYAQUIL-GUAY-OFICINA-VI/1337799462/",
-      "isIT": false,
-      "firstSeen": "2026-10-28",
-      "closedOn": "2026-11-05"
-    },
-    {
       "id": "pichincha-1337789362",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -4989,19 +5021,6 @@
       "publishedAt": "2026-09-29",
       "url": "https://vacantes.pichincha.com/job/GUAYAQUIL-PASANTE-AUDITORIA-GUAYAQUIL-GUAY-AUDITORIA/1337025062/",
       "isIT": false,
-      "firstSeen": "2026-10-16",
-      "closedOn": "2026-10-20"
-    },
-    {
-      "id": "pichincha-1337007962",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "TEAM COACH - EVENTUAL (COE DATOS )",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-09-29",
-      "url": "https://vacantes.pichincha.com/job/QUITO-TEAM-COACH-EVENTUAL-%28COE-DATOS-%29-QUIT-COE-LEAN-A/1337007962/",
-      "isIT": true,
       "firstSeen": "2026-10-16",
       "closedOn": "2026-10-20"
     },

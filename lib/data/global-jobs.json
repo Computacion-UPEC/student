@@ -749,17 +749,6 @@
       "firstSeen": "2026-11-05"
     },
     {
-      "id": "greenhouse-affirm-7981725003",
-      "company": "Affirm",
-      "title": "Senior Software Engineer, Fullstack (App Experience)",
-      "location": "Remote Canada",
-      "route": "patrocinio",
-      "canadaLmia": 5,
-      "publishedAt": "2026-10-09",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/7981725003",
-      "firstSeen": "2026-11-05"
-    },
-    {
       "id": "greenhouse-affirm-8016868003",
       "company": "Affirm",
       "title": "Software Engineer II, Fullstack (Ads Platform)",
@@ -801,16 +790,6 @@
       "canadaLmia": 17,
       "publishedAt": "2026-10-07",
       "url": "https://stripe.com/jobs/search?gh_jid=8203975",
-      "firstSeen": "2026-11-05"
-    },
-    {
-      "id": "ashby-supabase-48950725-e0d9-4025-92d9-f75e1b60ce45",
-      "company": "Supabase",
-      "title": "Postgres Deployment Engineer",
-      "location": "Remote, Global",
-      "route": "remoto",
-      "publishedAt": "2026-10-06",
-      "url": "https://jobs.ashbyhq.com/supabase/48950725-e0d9-4025-92d9-f75e1b60ce45",
       "firstSeen": "2026-11-05"
     },
     {
@@ -2185,6 +2164,18 @@
       "closedOn": "2026-11-06"
     },
     {
+      "id": "greenhouse-affirm-7981725003",
+      "company": "Affirm",
+      "title": "Senior Software Engineer, Fullstack (App Experience)",
+      "location": "Remote Canada",
+      "route": "patrocinio",
+      "canadaLmia": 5,
+      "publishedAt": "2026-10-09",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7981725003",
+      "firstSeen": "2026-11-05",
+      "closedOn": "2026-12-04"
+    },
+    {
       "id": "ashby-supabase-9073c0cd-2545-473a-b2ac-63e4615c69b5",
       "company": "Supabase",
       "title": "Platform Engineer, Managed Postgres",
@@ -2266,6 +2257,17 @@
       "url": "https://stripe.com/jobs/search?gh_jid=8260985",
       "firstSeen": "2026-11-05",
       "closedOn": "2026-11-12"
+    },
+    {
+      "id": "ashby-supabase-48950725-e0d9-4025-92d9-f75e1b60ce45",
+      "company": "Supabase",
+      "title": "Postgres Deployment Engineer",
+      "location": "Remote, Global",
+      "route": "remoto",
+      "publishedAt": "2026-10-06",
+      "url": "https://jobs.ashbyhq.com/supabase/48950725-e0d9-4025-92d9-f75e1b60ce45",
+      "firstSeen": "2026-11-05",
+      "closedOn": "2026-12-04"
     },
     {
       "id": "greenhouse-affirm-8003018003",

@@ -1,6 +1,6 @@
 {
   "source": "https://www.celec.gob.ec",
-  "exportedAt": "2026-12-02",
+  "exportedAt": "2026-12-04",
   "jobs": [
     {
       "id": "celec-48e5318a17",
@@ -814,7 +814,7 @@
       "openings": "",
       "publishedAt": "2026-11-26",
       "closesAt": null,
-      "statusAtScrape": "Reciente - revisar",
+      "statusAtScrape": "Cerrada (sin fecha de cierre)",
       "code": "",
       "url": "https://www.celec.gob.ec/termopichincha/uncategorized/convocatoria-para-el-proceso-de-seleccion-simple-un-especialista-de-construcciones-de-montaje-electromecanico-electronico-equipamiento-especialista-administrativo-4-pss-tpi-2026-062/",
       "firstSeen": "2026-11-26"

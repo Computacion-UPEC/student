@@ -2,6 +2,17 @@
   "collectedSince": "2026-10-22",
   "jobs": [
     {
+      "id": "nestle-1454867733",
+      "source": "nestle",
+      "company": "Nestlé Ecuador",
+      "title": "Pasante de Brand Experience",
+      "city": "Quito",
+      "publishedAt": "2026-12-04",
+      "url": "https://jobdetails.nestle.com/job/Quito-Pasante-de-Brand-Experience-17-03-4574/1454867733/",
+      "isIT": false,
+      "firstSeen": "2026-11-05"
+    },
+    {
       "id": "holcim-1379200957",
       "source": "holcim",
       "company": "Holcim Ecuador",
@@ -253,6 +264,39 @@
       "url": "https://puntonet.teamtailor.com/jobs/8839732-operador-de-monitoreo-corporativo-quito",
       "isIT": false,
       "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "puntonet-8839768",
+      "source": "puntonet",
+      "company": "PuntoNet",
+      "title": "ESPECIALISTA DE CIBERSEGURIDAD - UIO",
+      "city": "Quito",
+      "publishedAt": "2026-12-03",
+      "url": "https://puntonet.teamtailor.com/jobs/8839768-especialista-de-ciberseguridad-uio",
+      "isIT": true,
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "puntonet-8839767",
+      "source": "puntonet",
+      "company": "PuntoNet",
+      "title": "OPERADOR DE RED MASIVO - UIO",
+      "city": "Quito",
+      "publishedAt": "2026-12-03",
+      "url": "https://puntonet.teamtailor.com/jobs/8839767-operador-de-red-masivo-uio",
+      "isIT": false,
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "puntonet-8839761",
+      "source": "puntonet",
+      "company": "PuntoNet",
+      "title": "Analista de Contratistas - Quito",
+      "city": "Quito",
+      "publishedAt": "2026-12-03",
+      "url": "https://puntonet.teamtailor.com/jobs/8839761-analista-de-contratistas-quito",
+      "isIT": false,
+      "firstSeen": "2026-12-04"
     },
     {
       "id": "netlife-pasante-adminitrativo-guayaquil-guayaquil",
@@ -629,28 +673,6 @@
       "firstSeen": "2026-10-22"
     },
     {
-      "id": "arca-1454530900",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "VENDEDOR JUNIOR | SANTO DOMINGO",
-      "city": null,
-      "publishedAt": "2026-11-30",
-      "url": "https://careers.arcacontal.com/job/VENDEDOR-JUNIOR-SANTO-DOMINGO/1454530900/",
-      "isIT": false,
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "arca-1454505200",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "Coordinador Equipo de Frio (9870)",
-      "city": null,
-      "publishedAt": "2026-11-30",
-      "url": "https://careers.arcacontal.com/job/PIC-Quito-Coordinador-Equipo-de-Frio-%289870%29-1/1454505200/",
-      "isIT": false,
-      "firstSeen": "2026-12-01"
-    },
-    {
       "id": "arca-1454535400",
       "source": "arca",
       "company": "Arca Continental",
@@ -913,17 +935,6 @@
       "url": "https://jobdetails.nestle.com/job/Guayaquil-Pasante-de-Calificaci%C3%B3n-de-Granos-de-Cacao-17-03-4574/1461522733/",
       "isIT": false,
       "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "farmaenlace-1338561162",
-      "source": "farmaenlace",
-      "company": "Farmaenlace",
-      "title": "TECNICO DE SOPORTE JUNIOR",
-      "city": "Distrito",
-      "publishedAt": null,
-      "url": "https://trabajaconnosotros.farmaenlace.com/job/Distrito-Metropolitano-De-Quit-TECNICO-DE-SOPORTE-JUNIOR-PICH/1338561162/",
-      "isIT": false,
-      "firstSeen": "2026-11-26"
     },
     {
       "id": "novacero-6b0859f0f06ca31375e3a269",
@@ -1201,6 +1212,17 @@
       "firstSeen": "2026-11-25"
     },
     {
+      "id": "unilever-103782744384",
+      "source": "unilever",
+      "company": "Unilever",
+      "title": "HR Generalist",
+      "city": "Guayaquil, Provincia del Guayas",
+      "publishedAt": null,
+      "url": "https://careers.unilever.com/en/job/guayaquil/hr-generalist/34155/103782744384",
+      "isIT": false,
+      "firstSeen": "2026-11-25"
+    },
+    {
       "id": "holcim-1378289257",
       "source": "holcim",
       "company": "Holcim Ecuador",
@@ -1364,6 +1386,17 @@
       "url": "https://jobdetails.nestle.com/job/Guayaquil-Pasante-Comercial-Confites-17-03-4574/1460414333/",
       "isIT": false,
       "firstSeen": "2026-11-24"
+    },
+    {
+      "id": "arca-1442520200",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "AYUDANTE DE BODEGA | CEDI VALLE",
+      "city": null,
+      "publishedAt": "2026-11-24",
+      "url": "https://careers.arcacontal.com/job/PIC-Quito-AYUDANTE-DE-BODEGA-CEDI-VALLE-Dip-Quit/1442520200/",
+      "isIT": false,
+      "firstSeen": "2026-10-22"
     },
     {
       "id": "arca-1453256600",
@@ -2110,17 +2143,6 @@
       "city": "Quito",
       "publishedAt": "2026-11-05",
       "url": "https://puntonet.teamtailor.com/jobs/8672938-pasante-de-operaciones-de-red-quito",
-      "isIT": false,
-      "firstSeen": "2026-11-05"
-    },
-    {
-      "id": "nestle-1454867733",
-      "source": "nestle",
-      "company": "Nestlé Ecuador",
-      "title": "Pasante de Brand Experience",
-      "city": "Quito",
-      "publishedAt": "2026-11-05",
-      "url": "https://jobdetails.nestle.com/job/Quito-Pasante-de-Brand-Experience-17-03-4574/1454867733/",
       "isIT": false,
       "firstSeen": "2026-11-05"
     },
@@ -5814,6 +5836,30 @@
       "closedOn": "2026-12-03"
     },
     {
+      "id": "arca-1454530900",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "VENDEDOR JUNIOR | SANTO DOMINGO",
+      "city": null,
+      "publishedAt": "2026-11-30",
+      "url": "https://careers.arcacontal.com/job/VENDEDOR-JUNIOR-SANTO-DOMINGO/1454530900/",
+      "isIT": false,
+      "firstSeen": "2026-12-01",
+      "closedOn": "2026-12-04"
+    },
+    {
+      "id": "arca-1454505200",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "Coordinador Equipo de Frio (9870)",
+      "city": null,
+      "publishedAt": "2026-11-30",
+      "url": "https://careers.arcacontal.com/job/PIC-Quito-Coordinador-Equipo-de-Frio-%289870%29-1/1454505200/",
+      "isIT": false,
+      "firstSeen": "2026-12-01",
+      "closedOn": "2026-12-04"
+    },
+    {
       "id": "arca-1454528200",
       "source": "arca",
       "company": "Arca Continental",
@@ -5898,6 +5944,18 @@
       "closedOn": "2026-11-27"
     },
     {
+      "id": "farmaenlace-1338561162",
+      "source": "farmaenlace",
+      "company": "Farmaenlace",
+      "title": "TECNICO DE SOPORTE JUNIOR",
+      "city": "Distrito",
+      "publishedAt": null,
+      "url": "https://trabajaconnosotros.farmaenlace.com/job/Distrito-Metropolitano-De-Quit-TECNICO-DE-SOPORTE-JUNIOR-PICH/1338561162/",
+      "isIT": false,
+      "firstSeen": "2026-11-26",
+      "closedOn": "2026-12-04"
+    },
+    {
       "id": "nestle-1461147833",
       "source": "nestle",
       "company": "Nestlé Ecuador",
@@ -5968,18 +6026,6 @@
       "isIT": false,
       "firstSeen": "2026-11-25",
       "closedOn": "2026-12-03"
-    },
-    {
-      "id": "unilever-103782744384",
-      "source": "unilever",
-      "company": "Unilever",
-      "title": "HR Generalist",
-      "city": "Guayaquil, Provincia del Guayas",
-      "publishedAt": null,
-      "url": "https://careers.unilever.com/en/job/guayaquil/hr-generalist/34155/103782744384",
-      "isIT": false,
-      "firstSeen": "2026-11-25",
-      "closedOn": "2026-12-02"
     },
     {
       "id": "arca-1444380700",
@@ -6064,18 +6110,6 @@
       "isIT": false,
       "firstSeen": "2026-11-24",
       "closedOn": "2026-12-02"
-    },
-    {
-      "id": "arca-1442520200",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "AYUDANTE DE BODEGA | CEDI VALLE",
-      "city": null,
-      "publishedAt": "2026-11-24",
-      "url": "https://careers.arcacontal.com/job/PIC-Quito-AYUDANTE-DE-BODEGA-CEDI-VALLE-Dip-Quit/1442520200/",
-      "isIT": false,
-      "firstSeen": "2026-10-22",
-      "closedOn": "2026-12-01"
     },
     {
       "id": "tigo-R135884",
