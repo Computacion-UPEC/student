@@ -2,15 +2,81 @@
   "collectedSince": "2026-10-22",
   "jobs": [
     {
-      "id": "nestle-1454867733",
-      "source": "nestle",
-      "company": "Nestlé Ecuador",
-      "title": "Pasante de Brand Experience",
-      "city": "Quito",
-      "publishedAt": "2026-12-04",
-      "url": "https://jobdetails.nestle.com/job/Quito-Pasante-de-Brand-Experience-17-03-4574/1454867733/",
+      "id": "holcim-1379338957",
+      "source": "holcim",
+      "company": "Holcim Ecuador",
+      "title": "Operador De Producción - Guayaquil",
+      "city": "EC",
+      "publishedAt": null,
+      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Operador-De-Producci%C3%B3n-Guayaquil/1379338957/",
       "isIT": false,
-      "firstSeen": "2026-11-05"
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "holcim-1379337357",
+      "source": "holcim",
+      "company": "Holcim Ecuador",
+      "title": "Operador/a Eléctrico/a - Planta Guayaquil",
+      "city": "EC",
+      "publishedAt": null,
+      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Operadora-El%C3%A9ctricoa-Planta-Guayaquil/1379337357/",
+      "isIT": false,
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "arca-1455890900",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "VENDEDOR JUNIOR | CEDI GUAYAQUIL SUR",
+      "city": null,
+      "publishedAt": "2026-12-04",
+      "url": "https://careers.arcacontal.com/job/VENDEDOR-JUNIOR-CEDI-GUAYAQUIL-SUR/1455890900/",
+      "isIT": false,
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "arca-1456026100",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "VENDEDOR JUNIOR | PLANTA INALECSA GUAYAQUIL",
+      "city": null,
+      "publishedAt": "2026-12-04",
+      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-VENDEDOR-JUNIOR-PLANTA-INALECSA-GUAYAQUIL-6601/1456026100/",
+      "isIT": false,
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "arca-1456029600",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "VENDEDOR JUNIOR | PLANTA INALECSA GUAYAQUIL",
+      "city": null,
+      "publishedAt": "2026-12-04",
+      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-VENDEDOR-JUNIOR-PLANTA-INALECSA-GUAYAQUIL-6601/1456029600/",
+      "isIT": false,
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "pronaca-27222",
+      "source": "pronaca",
+      "company": "Pronaca",
+      "title": "ASIST. PRODUC. (VAL) (20002183)",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27222",
+      "isIT": false,
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "pronaca-27231",
+      "source": "pronaca",
+      "company": "Pronaca",
+      "title": "TECNICO DE EMPAQUES",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27231",
+      "isIT": false,
+      "firstSeen": "2026-12-04"
     },
     {
       "id": "holcim-1379200957",
@@ -229,17 +295,6 @@
       "city": null,
       "publishedAt": "2026-12-03",
       "url": "https://careers.arcacontal.com/job/SDO-Santo-Domingo-COORDINADOR-ADMINISTRATIVO-PLANTA-PLANTA-SANTO-DOMINGO-230101/1455761300/",
-      "isIT": false,
-      "firstSeen": "2026-12-03"
-    },
-    {
-      "id": "pronaca-27258",
-      "source": "pronaca",
-      "company": "Pronaca",
-      "title": "ASIST. ALMACEN (COM) (20002108)",
-      "city": null,
-      "publishedAt": null,
-      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27258",
       "isIT": false,
       "firstSeen": "2026-12-03"
     },
@@ -541,17 +596,6 @@
       "firstSeen": "2026-12-03"
     },
     {
-      "id": "arca-1455413800",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "Mercaderista AASS B DAULE",
-      "city": null,
-      "publishedAt": "2026-12-02",
-      "url": "https://careers.arcacontal.com/job/GUY-Daule-Mercaderista-AASS-B-DAULE-Dip-Daul/1455413800/",
-      "isIT": false,
-      "firstSeen": "2026-12-03"
-    },
-    {
       "id": "nestle-1462777633",
       "source": "nestle",
       "company": "Nestlé Ecuador",
@@ -761,17 +805,6 @@
       "firstSeen": "2026-11-27"
     },
     {
-      "id": "arca-1454122800",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "JUNIOR | CEDI RIOBAMBA",
-      "city": null,
-      "publishedAt": "2026-11-27",
-      "url": "https://careers.arcacontal.com/job/JUNIOR-CEDI-RIOBAMBA/1454122800/",
-      "isIT": false,
-      "firstSeen": "2026-11-27"
-    },
-    {
       "id": "arca-1454128400",
       "source": "arca",
       "company": "Arca Continental",
@@ -790,17 +823,6 @@
       "city": null,
       "publishedAt": "2026-11-27",
       "url": "https://careers.arcacontal.com/job/PREVENDEDOR-CEDI-RIOBAMBA/1454132900/",
-      "isIT": false,
-      "firstSeen": "2026-11-27"
-    },
-    {
-      "id": "arca-1454134800",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "JUNIOR | CEDI LATACUNGA",
-      "city": null,
-      "publishedAt": "2026-11-27",
-      "url": "https://careers.arcacontal.com/job/JUNIOR-CEDI-LATACUNGA/1454134800/",
       "isIT": false,
       "firstSeen": "2026-11-27"
     },
@@ -929,10 +951,10 @@
       "id": "nestle-1461522733",
       "source": "nestle",
       "company": "Nestlé Ecuador",
-      "title": "Pasante de Calificación de Granos de Cacao",
+      "title": "Pasante de Calificación de Granos de Cacao - Tendales",
       "city": "Guayaquil",
       "publishedAt": "2026-11-27",
-      "url": "https://jobdetails.nestle.com/job/Guayaquil-Pasante-de-Calificaci%C3%B3n-de-Granos-de-Cacao-17-03-4574/1461522733/",
+      "url": "https://jobdetails.nestle.com/job/Guayaquil-Pasante-de-Calificaci%C3%B3n-de-Granos-de-Cacao-Tendales-17-03-4574/1461522733/",
       "isIT": false,
       "firstSeen": "2026-11-28"
     },
@@ -1142,17 +1164,6 @@
       "city": null,
       "publishedAt": "2026-11-25",
       "url": "https://careers.arcacontal.com/job/PREVENDEDOR-A_-UNIVERSAL-CEDI-MACHALA/1453795000/",
-      "isIT": false,
-      "firstSeen": "2026-11-25"
-    },
-    {
-      "id": "arca-1453860300",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "VENDEDOR JUNIOR | CEDI MANTA",
-      "city": null,
-      "publishedAt": "2026-11-25",
-      "url": "https://careers.arcacontal.com/job/VENDEDOR-JUNIOR-CEDI-MANTA/1453860300/",
       "isIT": false,
       "firstSeen": "2026-11-25"
     },
@@ -2044,17 +2055,6 @@
       "city": "Duran, EC, 090150",
       "publishedAt": null,
       "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Duran-Pasante-de-Log%C3%ADstica-Duran-090150/1376946257/",
-      "isIT": false,
-      "firstSeen": "2026-11-06"
-    },
-    {
-      "id": "holcim-1376941057",
-      "source": "holcim",
-      "company": "Holcim Ecuador",
-      "title": "Pasante Comercial - Guayaquil",
-      "city": "EC",
-      "publishedAt": null,
-      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Pasante-Comercial-Guayaquil/1376941057/",
       "isIT": false,
       "firstSeen": "2026-11-06"
     },
@@ -3601,17 +3601,6 @@
       "city": "Guayaquil • Quito",
       "publishedAt": null,
       "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Quito-Base-de-Talento-Inclusiva-Personas-con-Discapacidad-%28Holcim-Ecuador%29-P-170138/1351295757/",
-      "isIT": false,
-      "firstSeen": "2026-10-22"
-    },
-    {
-      "id": "holcim-1375017857",
-      "source": "holcim",
-      "company": "Holcim Ecuador",
-      "title": "Pasante Comercial - Cuenca",
-      "city": "Cuenca",
-      "publishedAt": null,
-      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Pasante-Comercial-Cuenca/1375017857/",
       "isIT": false,
       "firstSeen": "2026-10-22"
     },
@@ -5824,6 +5813,42 @@
       "firstSeen": "2026-11-02"
     },
     {
+      "id": "nestle-1454867733",
+      "source": "nestle",
+      "company": "Nestlé Ecuador",
+      "title": "Pasante de Brand Experience",
+      "city": "Quito",
+      "publishedAt": "2026-12-04",
+      "url": "https://jobdetails.nestle.com/job/Quito-Pasante-de-Brand-Experience-17-03-4574/1454867733/",
+      "isIT": false,
+      "firstSeen": "2026-11-05",
+      "closedOn": "2026-12-04"
+    },
+    {
+      "id": "pronaca-27258",
+      "source": "pronaca",
+      "company": "Pronaca",
+      "title": "ASIST. ALMACEN (COM) (20002108)",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27258",
+      "isIT": false,
+      "firstSeen": "2026-12-03",
+      "closedOn": "2026-12-04"
+    },
+    {
+      "id": "arca-1455413800",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "Mercaderista AASS B DAULE",
+      "city": null,
+      "publishedAt": "2026-12-02",
+      "url": "https://careers.arcacontal.com/job/GUY-Daule-Mercaderista-AASS-B-DAULE-Dip-Daul/1455413800/",
+      "isIT": false,
+      "firstSeen": "2026-12-03",
+      "closedOn": "2026-12-04"
+    },
+    {
       "id": "arca-1454998600",
       "source": "arca",
       "company": "Arca Continental",
@@ -5882,6 +5907,30 @@
       "isIT": false,
       "firstSeen": "2026-10-30",
       "closedOn": "2026-12-02"
+    },
+    {
+      "id": "arca-1454122800",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "JUNIOR | CEDI RIOBAMBA",
+      "city": null,
+      "publishedAt": "2026-11-27",
+      "url": "https://careers.arcacontal.com/job/JUNIOR-CEDI-RIOBAMBA/1454122800/",
+      "isIT": false,
+      "firstSeen": "2026-11-27",
+      "closedOn": "2026-12-04"
+    },
+    {
+      "id": "arca-1454134800",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "JUNIOR | CEDI LATACUNGA",
+      "city": null,
+      "publishedAt": "2026-11-27",
+      "url": "https://careers.arcacontal.com/job/JUNIOR-CEDI-LATACUNGA/1454134800/",
+      "isIT": false,
+      "firstSeen": "2026-11-27",
+      "closedOn": "2026-12-04"
     },
     {
       "id": "arca-1454130200",
@@ -6014,6 +6063,18 @@
       "isIT": false,
       "firstSeen": "2026-11-25",
       "closedOn": "2026-11-26"
+    },
+    {
+      "id": "arca-1453860300",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "VENDEDOR JUNIOR | CEDI MANTA",
+      "city": null,
+      "publishedAt": "2026-11-25",
+      "url": "https://careers.arcacontal.com/job/VENDEDOR-JUNIOR-CEDI-MANTA/1453860300/",
+      "isIT": false,
+      "firstSeen": "2026-11-25",
+      "closedOn": "2026-12-04"
     },
     {
       "id": "arca-1453841300",
@@ -7648,6 +7709,18 @@
       "closedOn": "2026-11-13"
     },
     {
+      "id": "holcim-1376941057",
+      "source": "holcim",
+      "company": "Holcim Ecuador",
+      "title": "Pasante Comercial - Guayaquil",
+      "city": "EC",
+      "publishedAt": null,
+      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Pasante-Comercial-Guayaquil/1376941057/",
+      "isIT": false,
+      "firstSeen": "2026-11-06",
+      "closedOn": "2026-12-04"
+    },
+    {
       "id": "netlife-coordinador-regional-de-ventas-cuenca",
       "source": "netlife",
       "company": "Netlife",
@@ -9158,6 +9231,18 @@
       "isIT": false,
       "firstSeen": "2026-10-23",
       "closedOn": "2026-10-24"
+    },
+    {
+      "id": "holcim-1375017857",
+      "source": "holcim",
+      "company": "Holcim Ecuador",
+      "title": "Pasante Comercial - Cuenca",
+      "city": "Cuenca",
+      "publishedAt": null,
+      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Pasante-Comercial-Cuenca/1375017857/",
+      "isIT": false,
+      "firstSeen": "2026-10-22",
+      "closedOn": "2026-12-04"
     },
     {
       "id": "novacero-6abb0f3a00906d1943de37d9",

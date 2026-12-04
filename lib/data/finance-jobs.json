@@ -62,6 +62,65 @@
       "firstSeen": "2026-12-04"
     },
     {
+      "id": "pichincha-1338817162",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "EJECUTIVO NEGOCIOS MICROFINANZAS GRUPAL C - CUENCA",
+      "province": "AZUAY",
+      "city": "CUENCA",
+      "publishedAt": "2026-12-04",
+      "url": "https://vacantes.pichincha.com/job/CUENCA-EJECUTIVO-NEGOCIOS-MICROFINANZAS-GRUPAL-C-CUENCA-CUEN-ZONA-AUSTR/1338817162/",
+      "isIT": false,
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "pichincha-1338816262",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "INGENIERO CALIDAD - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-04",
+      "url": "https://vacantes.pichincha.com/job/QUITO-INGENIERO-CALIDAD-QUITO-QUIT-CALIDAD-TI/1338816262/",
+      "isIT": false,
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "pichincha-1338817362",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL COMERCIAL EMPRESARIAL B",
+      "province": "GUAYAS",
+      "city": "GUAYAQUIL",
+      "publishedAt": "2026-12-04",
+      "url": "https://vacantes.pichincha.com/job/GUAYAQUIL-OFICIAL-COMERCIAL-EMPRESARIAL-B-GUAY-BANCA-EMPR/1338817362/",
+      "isIT": false,
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "pichincha-1338817262",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL COMERCIAL Y SERVICIOS - MILAGRO",
+      "province": "GUAYAS",
+      "city": "MILAGRO",
+      "publishedAt": "2026-12-04",
+      "url": "https://vacantes.pichincha.com/job/MILAGRO-OFICIAL-COMERCIAL-Y-SERVICIOS-MILAGRO-GUAY-ZONA-COSTA/1338817262/",
+      "isIT": false,
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "bgr-6b13092a22388c298a57f974",
+      "source": "bgr",
+      "institution": "Banco General Rumiñahui",
+      "title": "Ejecutivo de Negocios Estándar",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6b13092a22388c298a57f974",
+      "isIT": false,
+      "firstSeen": "2026-12-04"
+    },
+    {
       "id": "pichincha-1337984062",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -1046,6 +1105,18 @@
       "city": "Riobamba",
       "publishedAt": null,
       "url": "https://coacsanfra.hiringroom.com/jobs/get_vacancy/6b0715e6e5ab9eee9e95731b",
+      "isIT": false,
+      "firstSeen": "2026-11-25"
+    },
+    {
+      "id": "pichincha-1338528662",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL COMERCIAL Y SERVICIOS AGENCIA VIRTUAL",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-25",
+      "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-COMERCIAL-Y-SERVICIOS-AGENCIA-VIRTUAL-QUIT-OFICINA-VI/1338528662/",
       "isIT": false,
       "firstSeen": "2026-11-25"
     },
@@ -2376,19 +2447,6 @@
       "isIT": true,
       "firstSeen": "2026-11-28",
       "closedOn": "2026-12-01"
-    },
-    {
-      "id": "pichincha-1338528662",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "OFICIAL COMERCIAL Y SERVICIOS AGENCIA VIRTUAL",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-25",
-      "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-COMERCIAL-Y-SERVICIOS-AGENCIA-VIRTUAL-QUIT-OFICINA-VI/1338528662/",
-      "isIT": false,
-      "firstSeen": "2026-11-25",
-      "closedOn": "2026-12-04"
     },
     {
       "id": "bancoguayaquil-3398",

@@ -112,17 +112,6 @@
       "firstSeen": "2026-10-16"
     },
     {
-      "id": "devsu-DF95A52D44",
-      "company": "Devsu",
-      "title": "IT Delivery Manager - Sector Bancario (Capa Común)",
-      "city": "Quito",
-      "remote": false,
-      "publishedAt": "2026-09-23",
-      "url": "https://apply.workable.com/j/DF95A52D44",
-      "isIT": true,
-      "firstSeen": "2026-10-16"
-    },
-    {
       "id": "devsu-44BDCDDA17",
       "company": "Devsu",
       "title": "Arquitecto de Soluciones - Líder Técnico de Desarrollo",
@@ -361,6 +350,18 @@
       "isIT": true,
       "firstSeen": "2026-10-16",
       "closedOn": "2026-10-20"
+    },
+    {
+      "id": "devsu-DF95A52D44",
+      "company": "Devsu",
+      "title": "IT Delivery Manager - Sector Bancario (Capa Común)",
+      "city": "Quito",
+      "remote": false,
+      "publishedAt": "2026-09-23",
+      "url": "https://apply.workable.com/j/DF95A52D44",
+      "isIT": true,
+      "firstSeen": "2026-10-16",
+      "closedOn": "2026-12-04"
     },
     {
       "id": "devsu-B9A869A544",
