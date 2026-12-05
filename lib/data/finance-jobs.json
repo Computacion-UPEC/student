@@ -2,6 +2,30 @@
   "collectedSince": "2026-10-16",
   "jobs": [
     {
+      "id": "pichincha-1338836862",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "EJECUTIVO SERVICIOS TRANSACCIONALES - EVENTIAL - LOJA",
+      "province": "LOJA",
+      "city": "LOJA",
+      "publishedAt": "2026-12-05",
+      "url": "https://vacantes.pichincha.com/job/LOJA-EJECUTIVO-SERVICIOS-TRANSACCIONALES-EVENTIAL-LOJA-LOJA-ZONA-AUSTR/1338836862/",
+      "isIT": false,
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "pichincha-1338836662",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "EJECUTIVO NEGOCIOS MICROFINANZAS GRUPAL C - EVENTUAL - GUAYAQUIL",
+      "province": "GUAYAS",
+      "city": "GUAYAQUIL",
+      "publishedAt": "2026-12-05",
+      "url": "https://vacantes.pichincha.com/job/GUAYAQUIL-EJECUTIVO-NEGOCIOS-MICROFINANZAS-GRUPAL-C-EVENTUAL-GUAYAQUIL-GUAY-ZONA-COSTA/1338836662/",
+      "isIT": false,
+      "firstSeen": "2026-12-05"
+    },
+    {
       "id": "pichincha-1338020062",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -1026,18 +1050,6 @@
       "firstSeen": "2026-11-26"
     },
     {
-      "id": "bancoguayaquil-3400",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "PASANTE-SUCURSAL CUENCA-OPERACIONES-BG",
-      "city": null,
-      "province": "Azuay",
-      "publishedAt": "2026-11-26",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3400",
-      "isIT": false,
-      "firstSeen": "2026-11-28"
-    },
-    {
       "id": "bancoguayaquil-3402",
       "source": "bancoguayaquil",
       "institution": "Banco Guayaquil",
@@ -1301,18 +1313,6 @@
       "firstSeen": "2026-11-20"
     },
     {
-      "id": "pichincha-1335783562",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "DUENO DE PRODUCTO - COMEX",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-19",
-      "url": "https://vacantes.pichincha.com/job/QUITO-DUENO-DE-PRODUCTO-COMEX-QUIT-CELULA-COM/1335783562/",
-      "isIT": false,
-      "firstSeen": "2026-10-21"
-    },
-    {
       "id": "pichincha-1338406762",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -1453,30 +1453,6 @@
       "province": "Guayas",
       "publishedAt": "2026-11-16",
       "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3387",
-      "isIT": false,
-      "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "bancoguayaquil-3382",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "PASANTE-EDIFICIO MULTIPARQUEO BG-PRODUCTOS E INNOVACION-BG",
-      "city": null,
-      "province": "Guayas",
-      "publishedAt": "2026-11-12",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3382",
-      "isIT": false,
-      "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "bancoguayaquil-3383",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "PASANTE-EDIFICIO MULTIPARQUEO BG-PRODUCTOS E INNOVACION-BG",
-      "city": null,
-      "province": "Guayas",
-      "publishedAt": "2026-11-12",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3383",
       "isIT": false,
       "firstSeen": "2026-11-28"
     },
@@ -2410,6 +2386,19 @@
       "closedOn": "2026-12-01"
     },
     {
+      "id": "bancoguayaquil-3400",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-SUCURSAL CUENCA-OPERACIONES-BG",
+      "city": null,
+      "province": "Azuay",
+      "publishedAt": "2026-11-26",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3400",
+      "isIT": false,
+      "firstSeen": "2026-11-28",
+      "closedOn": "2026-12-05"
+    },
+    {
       "id": "pichincha-1338574162",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -2626,6 +2615,19 @@
       "isIT": false,
       "firstSeen": "2026-11-20",
       "closedOn": "2026-11-25"
+    },
+    {
+      "id": "pichincha-1335783562",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "DUENO DE PRODUCTO - COMEX",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-19",
+      "url": "https://vacantes.pichincha.com/job/QUITO-DUENO-DE-PRODUCTO-COMEX-QUIT-CELULA-COM/1335783562/",
+      "isIT": false,
+      "firstSeen": "2026-10-21",
+      "closedOn": "2026-12-05"
     },
     {
       "id": "pichincha-1338389662",
@@ -3014,6 +3016,32 @@
       "isIT": false,
       "firstSeen": "2026-10-16",
       "closedOn": "2026-11-24"
+    },
+    {
+      "id": "bancoguayaquil-3382",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-EDIFICIO MULTIPARQUEO BG-PRODUCTOS E INNOVACION-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-11-12",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3382",
+      "isIT": false,
+      "firstSeen": "2026-11-28",
+      "closedOn": "2026-12-05"
+    },
+    {
+      "id": "bancoguayaquil-3383",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-EDIFICIO MULTIPARQUEO BG-PRODUCTOS E INNOVACION-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-11-12",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3383",
+      "isIT": false,
+      "firstSeen": "2026-11-28",
+      "closedOn": "2026-12-05"
     },
     {
       "id": "pichincha-1338232062",

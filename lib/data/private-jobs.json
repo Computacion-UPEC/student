@@ -2,6 +2,28 @@
   "collectedSince": "2026-10-22",
   "jobs": [
     {
+      "id": "pronaca-27135",
+      "source": "pronaca",
+      "company": "Pronaca",
+      "title": "AUX. BODEGA (LOG) (20016551)",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27135",
+      "isIT": false,
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "pronaca-27124",
+      "source": "pronaca",
+      "company": "Pronaca",
+      "title": "MERCADERISTA (COM) (20016527)",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27124",
+      "isIT": false,
+      "firstSeen": "2026-12-05"
+    },
+    {
       "id": "holcim-1379338957",
       "source": "holcim",
       "company": "Holcim Ecuador",
@@ -1782,17 +1804,6 @@
       "url": "https://careers.arcacontal.com/job/PREVENDEDOR-A_-UNIVERSAL-CEDI-ESMERALDAS/1450891700/",
       "isIT": false,
       "firstSeen": "2026-11-16"
-    },
-    {
-      "id": "difare-analista-de-experiencia-al-cliente-manabi",
-      "source": "difare",
-      "company": "Difare",
-      "title": "ANALISTA DE EXPERIENCIA AL CLIENTE – MANABÍ",
-      "city": "MANABI",
-      "publishedAt": null,
-      "url": "https://difare.evaluar.com/trabajo/analista-de-experiencia-al-cliente-manabi/",
-      "isIT": false,
-      "firstSeen": "2026-11-15"
     },
     {
       "id": "netlife-ejecutivo-de-ventas-puerta-a-puerta-guayaquil-guayaquil-2",
@@ -6891,6 +6902,18 @@
       "isIT": false,
       "firstSeen": "2026-11-16",
       "closedOn": "2026-11-17"
+    },
+    {
+      "id": "difare-analista-de-experiencia-al-cliente-manabi",
+      "source": "difare",
+      "company": "Difare",
+      "title": "ANALISTA DE EXPERIENCIA AL CLIENTE – MANABÍ",
+      "city": "MANABI",
+      "publishedAt": null,
+      "url": "https://difare.evaluar.com/trabajo/analista-de-experiencia-al-cliente-manabi/",
+      "isIT": false,
+      "firstSeen": "2026-11-15",
+      "closedOn": "2026-12-05"
     },
     {
       "id": "pronaca-27051",
