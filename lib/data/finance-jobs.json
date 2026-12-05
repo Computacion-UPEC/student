@@ -415,18 +415,6 @@
       "firstSeen": "2026-12-01"
     },
     {
-      "id": "pichincha-1338692362",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "EJECUTIVO SERVICIOS TRANSACCIONALES",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-12-01",
-      "url": "https://vacantes.pichincha.com/job/QUITO-EJECUTIVO-SERVICIOS-TRANSACCIONALES-QUIT-ZONA-OCCID/1338692362/",
-      "isIT": false,
-      "firstSeen": "2026-12-02"
-    },
-    {
       "id": "pichincha-1338691362",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -449,18 +437,6 @@
       "url": "https://vacantes.pichincha.com/job/QUITO-ESPECIALISTA-MONITOREO-RECLAMOS-Y-REQUERIMIENTOS-QUIT-SERVICIO-A/1338656862/",
       "isIT": false,
       "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "pichincha-1336095562",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "ASISTENTE GESTION OPERATIVA Y ADMINISTRATIVA - DISCAPACIDAD (QUITO)",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-28",
-      "url": "https://vacantes.pichincha.com/job/QUITO-ASISTENTE-GESTION-OPERATIVA-Y-ADMINISTRATIVA-DISCAPACIDAD-%28QUITO%29-QUIT-SERVICIO-A/1336095562/",
-      "isIT": false,
-      "firstSeen": "2026-11-27"
     },
     {
       "id": "pichincha-1338632562",
@@ -838,28 +814,6 @@
       "firstSeen": "2026-11-28"
     },
     {
-      "id": "bgr-6af4db1dafe7c2dfb4e90a64",
-      "source": "bgr",
-      "institution": "Banco General Rumiñahui",
-      "title": "Cajero Bancario Salinas",
-      "city": "Salinas",
-      "publishedAt": null,
-      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6af4db1dafe7c2dfb4e90a64",
-      "isIT": false,
-      "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "bgr-6af4d27de341cf0e47081e91",
-      "source": "bgr",
-      "institution": "Banco General Rumiñahui",
-      "title": "Cajero Bancario Guayaquil - Jornada Parcial",
-      "city": "Guayaquil",
-      "publishedAt": null,
-      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6af4d27de341cf0e47081e91",
-      "isIT": false,
-      "firstSeen": "2026-11-28"
-    },
-    {
       "id": "bgr-6af34e59f81bbb1467df7271",
       "source": "bgr",
       "institution": "Banco General Rumiñahui",
@@ -1012,18 +966,6 @@
       "publishedAt": "2026-11-27",
       "url": "https://vacantes.pichincha.com/job/QUITO-ARQUITECTO-CIBERSEGURIDAD-QUITO-QUIT-ARQUITECTU/1338605662/",
       "isIT": true,
-      "firstSeen": "2026-11-27"
-    },
-    {
-      "id": "pichincha-1338605462",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "PASANTE - CUMPLIMIENTO NORMATIVO Y REGULATORIO QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-27",
-      "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-CUMPLIMIENTO-NORMATIVO-Y-REGULATORIO-QUITO-QUIT-CUMPLIMIEN/1338605462/",
-      "isIT": false,
       "firstSeen": "2026-11-27"
     },
     {
@@ -1455,18 +1397,6 @@
       "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3387",
       "isIT": false,
       "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "pichincha-1338216062",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "OFICIAL COMERCIAL Y SERVICIOS PYMES - TSACHILAS",
-      "province": "SANTO DOMINGO DE LOS TSACHILAS",
-      "city": "SANTO DOMINGO",
-      "publishedAt": "2026-11-12",
-      "url": "https://vacantes.pichincha.com/job/SANTO-DOMINGO-OFICIAL-COMERCIAL-Y-SERVICIOS-PYMES-TSACHILAS-SANT-ZONA-ESMER/1338216062/",
-      "isIT": false,
-      "firstSeen": "2026-11-12"
     },
     {
       "id": "pichincha-1331181562",
@@ -2212,6 +2142,19 @@
       "closedOn": "2026-12-04"
     },
     {
+      "id": "pichincha-1338692362",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "EJECUTIVO SERVICIOS TRANSACCIONALES",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-01",
+      "url": "https://vacantes.pichincha.com/job/QUITO-EJECUTIVO-SERVICIOS-TRANSACCIONALES-QUIT-ZONA-OCCID/1338692362/",
+      "isIT": false,
+      "firstSeen": "2026-12-02",
+      "closedOn": "2026-12-05"
+    },
+    {
       "id": "pichincha-1338702962",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -2249,6 +2192,43 @@
       "isIT": false,
       "firstSeen": "2026-12-01",
       "closedOn": "2026-12-01"
+    },
+    {
+      "id": "pichincha-1336095562",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ASISTENTE GESTION OPERATIVA Y ADMINISTRATIVA - DISCAPACIDAD (QUITO)",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-28",
+      "url": "https://vacantes.pichincha.com/job/QUITO-ASISTENTE-GESTION-OPERATIVA-Y-ADMINISTRATIVA-DISCAPACIDAD-%28QUITO%29-QUIT-SERVICIO-A/1336095562/",
+      "isIT": false,
+      "firstSeen": "2026-11-27",
+      "closedOn": "2026-12-05"
+    },
+    {
+      "id": "bgr-6af4db1dafe7c2dfb4e90a64",
+      "source": "bgr",
+      "institution": "Banco General Rumiñahui",
+      "title": "Cajero Bancario Salinas",
+      "city": "Salinas",
+      "publishedAt": null,
+      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6af4db1dafe7c2dfb4e90a64",
+      "isIT": false,
+      "firstSeen": "2026-11-28",
+      "closedOn": "2026-12-05"
+    },
+    {
+      "id": "bgr-6af4d27de341cf0e47081e91",
+      "source": "bgr",
+      "institution": "Banco General Rumiñahui",
+      "title": "Cajero Bancario Guayaquil - Jornada Parcial",
+      "city": "Guayaquil",
+      "publishedAt": null,
+      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6af4d27de341cf0e47081e91",
+      "isIT": false,
+      "firstSeen": "2026-11-28",
+      "closedOn": "2026-12-05"
     },
     {
       "id": "pichincha-1337081062",
@@ -2358,6 +2338,19 @@
       "isIT": false,
       "firstSeen": "2026-11-28",
       "closedOn": "2026-12-01"
+    },
+    {
+      "id": "pichincha-1338605462",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "PASANTE - CUMPLIMIENTO NORMATIVO Y REGULATORIO QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-27",
+      "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-CUMPLIMIENTO-NORMATIVO-Y-REGULATORIO-QUITO-QUIT-CUMPLIMIEN/1338605462/",
+      "isIT": false,
+      "firstSeen": "2026-11-27",
+      "closedOn": "2026-12-05"
     },
     {
       "id": "pichincha-1337849062",
@@ -3016,6 +3009,19 @@
       "isIT": false,
       "firstSeen": "2026-10-16",
       "closedOn": "2026-11-24"
+    },
+    {
+      "id": "pichincha-1338216062",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL COMERCIAL Y SERVICIOS PYMES - TSACHILAS",
+      "province": "SANTO DOMINGO DE LOS TSACHILAS",
+      "city": "SANTO DOMINGO",
+      "publishedAt": "2026-11-12",
+      "url": "https://vacantes.pichincha.com/job/SANTO-DOMINGO-OFICIAL-COMERCIAL-Y-SERVICIOS-PYMES-TSACHILAS-SANT-ZONA-ESMER/1338216062/",
+      "isIT": false,
+      "firstSeen": "2026-11-12",
+      "closedOn": "2026-12-05"
     },
     {
       "id": "bancoguayaquil-3382",
