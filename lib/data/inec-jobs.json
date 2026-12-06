@@ -2,6 +2,48 @@
   "source": "https://www.ecuadorencifras.gob.ec/institucional/trabaja-con-nosotros/",
   "jobs": [
     {
+      "id": "CONVOCATORIA_endi_06_dic.pdf#Operador de Geoprocesamiento Enlistamiento",
+      "title": "Operador de Geoprocesamiento Enlistamiento",
+      "group": "Civil",
+      "contract": "Civil Técnico Especializado",
+      "project": "Encuesta Nacional de Desnutrición Infantil-ENDI",
+      "place": "Quito y Guayaquil",
+      "deadlineText": "Desde las 10H00 del 06 de diciembre hasta las 14h00 del 08 de diciembre de 2026",
+      "closesAt": "2026-12-08T14:00:00-05:00",
+      "url": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Trabaja_con_Nosotros/2026/CONVOCATORIA_endi_06_dic.pdf",
+      "isIT": false,
+      "firstSeen": "2026-12-06",
+      "applyUrl": "https://aplicaciones2.ecuadorencifras.gob.ec/encuestas/index.php/568578?lang=es"
+    },
+    {
+      "id": "CONVOCATORIA_endi_06_dic.pdf#Analista Técnico Financiero ENDI 2",
+      "title": "Analista Técnico Financiero ENDI 2",
+      "group": "Civil",
+      "contract": "Servicios Profesionales",
+      "project": "Encuesta Nacional de Desnutrición Infantil-ENDI",
+      "place": "Quito y Guayaquil",
+      "deadlineText": "Desde las 10H00 del 06 de diciembre hasta las 14h00 del 08 de diciembre de 2026",
+      "closesAt": "2026-12-08T14:00:00-05:00",
+      "url": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Trabaja_con_Nosotros/2026/CONVOCATORIA_endi_06_dic.pdf",
+      "isIT": false,
+      "firstSeen": "2026-12-06",
+      "applyUrl": "https://aplicaciones2.ecuadorencifras.gob.ec/encuestas/index.php/568578?lang=es"
+    },
+    {
+      "id": "CONVOCATORIA_endi_06_dic.pdf#Analista Técnico de Adquisiciones ENDI 2",
+      "title": "Analista Técnico de Adquisiciones ENDI 2",
+      "group": "Civil",
+      "contract": "Servicios Profesionales",
+      "project": "Encuesta Nacional de Desnutrición Infantil-ENDI",
+      "place": "Quito y Guayaquil",
+      "deadlineText": "Desde las 10H00 del 06 de diciembre hasta las 14h00 del 08 de diciembre de 2026",
+      "closesAt": "2026-12-08T14:00:00-05:00",
+      "url": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Trabaja_con_Nosotros/2026/CONVOCATORIA_endi_06_dic.pdf",
+      "isIT": false,
+      "firstSeen": "2026-12-06",
+      "applyUrl": "https://aplicaciones2.ecuadorencifras.gob.ec/encuestas/index.php/568578?lang=es"
+    },
+    {
       "id": "CONVOCATORIA_ADM_CENTRAL_ENDI_AC_03_DIC.pdf#Analista Técnico Levantamiento ENDI 1",
       "title": "Analista Técnico Levantamiento ENDI 1",
       "group": "Civil",

@@ -2,6 +2,17 @@
   "collectedSince": "2026-10-22",
   "jobs": [
     {
+      "id": "claro-1574",
+      "source": "claro",
+      "company": "Claro Ecuador",
+      "title": "ASESOR CORPORATIVO TELCO",
+      "city": null,
+      "publishedAt": "2026-12-06",
+      "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1574",
+      "isIT": false,
+      "firstSeen": "2026-10-24"
+    },
+    {
       "id": "pronaca-27135",
       "source": "pronaca",
       "company": "Pronaca",
@@ -737,17 +748,6 @@
       "url": "https://careers.arcacontal.com/job/ENTRENADOR-COMERCIAL-CEDI-PORTOVIEJO/1435618500/",
       "isIT": false,
       "firstSeen": "2026-10-22"
-    },
-    {
-      "id": "arca-1435621600",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "ENTRENADOR COMERCIAL | CEDI GUAYAQUIL",
-      "city": null,
-      "publishedAt": "2026-11-28",
-      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-ENTRENADOR-COMERCIAL-CEDI-GUAYAQUIL-Dip-Guay/1435621600/",
-      "isIT": false,
-      "firstSeen": "2026-10-30"
     },
     {
       "id": "pronaca-26992",
@@ -5845,6 +5845,18 @@
       "closedOn": "2026-12-03"
     },
     {
+      "id": "arca-1435621600",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "ENTRENADOR COMERCIAL | CEDI GUAYAQUIL",
+      "city": null,
+      "publishedAt": "2026-11-28",
+      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-ENTRENADOR-COMERCIAL-CEDI-GUAYAQUIL-Dip-Guay/1435621600/",
+      "isIT": false,
+      "firstSeen": "2026-10-30",
+      "closedOn": "2026-12-06"
+    },
+    {
       "id": "arca-1446352400",
       "source": "arca",
       "company": "Arca Continental",
@@ -6635,18 +6647,6 @@
       "isIT": false,
       "firstSeen": "2026-11-18",
       "closedOn": "2026-12-01"
-    },
-    {
-      "id": "claro-1574",
-      "source": "claro",
-      "company": "Claro Ecuador",
-      "title": "ASESOR CORPORATIVO TELCO",
-      "city": null,
-      "publishedAt": "2026-11-17",
-      "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1574",
-      "isIT": false,
-      "firstSeen": "2026-10-24",
-      "closedOn": "2026-11-28"
     },
     {
       "id": "pronaca-26853",

@@ -1110,30 +1110,6 @@
       "firstSeen": "2026-11-24"
     },
     {
-      "id": "pichincha-1338464062",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "ESPECIALISTA SOFTWARE - QUITO (EVENTUAL)",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-23",
-      "url": "https://vacantes.pichincha.com/job/QUITO-ESPECIALISTA-SOFTWARE-QUITO-%28EVENTUAL%29-QUIT-DESARROLLO/1338464062/",
-      "isIT": true,
-      "firstSeen": "2026-11-24"
-    },
-    {
-      "id": "pichincha-1335750862",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "TECHNICAL OWNER SR / SWITCH TRANSACCIONAL (QUITO)",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-20",
-      "url": "https://vacantes.pichincha.com/job/QUITO-TECHNICAL-OWNER-SR-SWITCH-TRANSACCIONAL-%28QUITO%29-QUIT-TRIBU-INTE/1335750862/",
-      "isIT": true,
-      "firstSeen": "2026-11-20"
-    },
-    {
       "id": "coop29deoctubre-6ad8cea564a5b5c2607416f4",
       "source": "coop29deoctubre",
       "institution": "Cooperativa 29 de Octubre",
@@ -1174,17 +1150,6 @@
       "city": "Quito",
       "publishedAt": null,
       "url": "https://coop29deoctubre.hiringroom.com/jobs/get_vacancy/6a45135dc921fca701f9fa04",
-      "isIT": false,
-      "firstSeen": "2026-11-20"
-    },
-    {
-      "id": "sanfra-6afc8a46e881c1999d89604b",
-      "source": "sanfra",
-      "institution": "Cooperativa San Francisco",
-      "title": "ABOGADO DE RECUPERACIÓN DE CARTERA – AGENCIA EL CHACO",
-      "city": "El Chaco",
-      "publishedAt": null,
-      "url": "https://coacsanfra.hiringroom.com/jobs/get_vacancy/6afc8a46e881c1999d89604b",
       "isIT": false,
       "firstSeen": "2026-11-20"
     },
@@ -1303,18 +1268,6 @@
       "firstSeen": "2026-11-18"
     },
     {
-      "id": "pichincha-1338363562",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "PASANTE - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-18",
-      "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-QUITO-QUIT-SERVICIOS/1338363562/",
-      "isIT": false,
-      "firstSeen": "2026-11-19"
-    },
-    {
       "id": "pichincha-1338363062",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -1385,18 +1338,6 @@
       "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3387",
       "isIT": false,
       "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "pichincha-1331181562",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "DUENO DE PRODUCTO / MICROSERVICIOS Y APIS (QUITO)",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-11",
-      "url": "https://vacantes.pichincha.com/job/QUITO-DUENO-DE-PRODUCTO-MICROSERVICIOS-Y-APIS-%28QUITO%29-QUIT-TRIBU-INTE/1331181562/",
-      "isIT": false,
-      "firstSeen": "2026-11-10"
     },
     {
       "id": "bancoguayaquil-3375",
@@ -2549,6 +2490,19 @@
       "closedOn": "2026-11-25"
     },
     {
+      "id": "pichincha-1338464062",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ESPECIALISTA SOFTWARE - QUITO (EVENTUAL)",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-23",
+      "url": "https://vacantes.pichincha.com/job/QUITO-ESPECIALISTA-SOFTWARE-QUITO-%28EVENTUAL%29-QUIT-DESARROLLO/1338464062/",
+      "isIT": true,
+      "firstSeen": "2026-11-24",
+      "closedOn": "2026-12-06"
+    },
+    {
       "id": "pichincha-1338449662",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -2560,6 +2514,31 @@
       "isIT": false,
       "firstSeen": "2026-11-24",
       "closedOn": "2026-11-26"
+    },
+    {
+      "id": "pichincha-1335750862",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "TECHNICAL OWNER SR / SWITCH TRANSACCIONAL (QUITO)",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-20",
+      "url": "https://vacantes.pichincha.com/job/QUITO-TECHNICAL-OWNER-SR-SWITCH-TRANSACCIONAL-%28QUITO%29-QUIT-TRIBU-INTE/1335750862/",
+      "isIT": true,
+      "firstSeen": "2026-11-20",
+      "closedOn": "2026-12-06"
+    },
+    {
+      "id": "sanfra-6afc8a46e881c1999d89604b",
+      "source": "sanfra",
+      "institution": "Cooperativa San Francisco",
+      "title": "ABOGADO DE RECUPERACIÓN DE CARTERA – AGENCIA EL CHACO",
+      "city": "El Chaco",
+      "publishedAt": null,
+      "url": "https://coacsanfra.hiringroom.com/jobs/get_vacancy/6afc8a46e881c1999d89604b",
+      "isIT": false,
+      "firstSeen": "2026-11-20",
+      "closedOn": "2026-12-06"
     },
     {
       "id": "sanfra-6aff2e8b193efde0eea992ce",
@@ -2738,6 +2717,19 @@
       "isIT": true,
       "firstSeen": "2026-10-17",
       "closedOn": "2026-11-19"
+    },
+    {
+      "id": "pichincha-1338363562",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "PASANTE - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-18",
+      "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-QUITO-QUIT-SERVICIOS/1338363562/",
+      "isIT": false,
+      "firstSeen": "2026-11-19",
+      "closedOn": "2026-12-06"
     },
     {
       "id": "bce-6afcdd7bbf2f7deb83fe280b",
@@ -3114,6 +3106,19 @@
       "isIT": false,
       "firstSeen": "2026-10-16",
       "closedOn": "2026-11-14"
+    },
+    {
+      "id": "pichincha-1331181562",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "DUENO DE PRODUCTO / MICROSERVICIOS Y APIS (QUITO)",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-11",
+      "url": "https://vacantes.pichincha.com/job/QUITO-DUENO-DE-PRODUCTO-MICROSERVICIOS-Y-APIS-%28QUITO%29-QUIT-TRIBU-INTE/1331181562/",
+      "isIT": false,
+      "firstSeen": "2026-11-10",
+      "closedOn": "2026-12-06"
     },
     {
       "id": "bancoguayaquil-3381",
