@@ -87,10 +87,6 @@
     }
   },
   "failing": {
-    "Netlife": {
-      "since": "2026-12-06",
-      "runs": 1
-    },
     "Tigo (ex Movistar)": {
       "since": "2026-12-04",
       "runs": 5
