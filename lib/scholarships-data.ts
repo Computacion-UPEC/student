@@ -45,6 +45,10 @@ export type Program = {
   tags: string[]
 }
 
+/** Aviso común para los programas que el MINEDEC tramita en la plataforma Pusak (fomentoacademico.gob.ec). */
+const MINEDEC_SLOW =
+  "Programa del MINEDEC (plataforma Pusak): baja confianza en los plazos. Postulaciones de septiembre y octubre de 2026 seguían en estado «POSTULANTE» en diciembre, sin resultado; no dependas solo de esta beca."
+
 export const programs: Program[] = [
   // --- Becas del Ecuador (siau.senescyt.gob.ec/convocatorias)
   {
@@ -58,6 +62,7 @@ export const programs: Program[] = [
     eligibility: "Admitidos o cursando un posgrado en línea en una universidad o instituto del país, con título de tercer nivel y sin título de cuarto nivel del mismo grado. Solo campos priorizados. Las postulaciones se validan por orden de llegada: postula pronto.",
     timing: "2026: postulación hasta el 25 de octubre; adjudicación hasta el 17 de noviembre.",
     url: "https://siau.senescyt.gob.ec/programa-de-becas-nacionales-de-posgrado-ecuador-productivo/",
+    warning: `${MINEDEC_SLOW} Aquí, una postulación de octubre de 2026 seguía así después de la fecha de adjudicación anunciada (17 de noviembre).`,
     closesAt: "2026-10-25",
     itFocus: "Incluye Ciencias Computacionales, Desarrollo de Software y Redes y Bases de Datos",
     stages: ["graduado"],
@@ -74,7 +79,7 @@ export const programs: Program[] = [
     eligibility: "Bachilleres matriculados en una carrera TIC técnica o tecnológica de una institución del país, sin título del mismo nivel ni otra beca vigente. Prioriza zonas rurales, urbano-marginales y de frontera.",
     timing: "2026: del 14 al 24 de septiembre (cerrada). 2024: septiembre a octubre.",
     url: "https://siau.senescyt.gob.ec/programa-de-becas-en-tecnologias-de-la-informacion-y-comunicacion-para-la-reduccion-de-la-brecha-digital-2026/",
-    warning: "Solo carreras técnicas y tecnológicas, no ingenierías de grado.",
+    warning: `Solo carreras técnicas y tecnológicas, no ingenierías de grado. ${MINEDEC_SLOW}`,
     itFocus: "Exclusiva para carreras TIC",
     cycle: { frequency: "recurrente", months: [9, 10] },
     stages: ["inicio", "mitad"],
@@ -93,6 +98,7 @@ export const programs: Program[] = [
     timing: "La convocatoria 2026–2028 se publicó en diciembre de 2025; en 2023 cerró el 18 de abril.",
     url: "https://siau.senescyt.gob.ec/fulbright-senescyt-2026-2028/",
     cycle: { frequency: "recurrente", months: [12, 1, 2, 3, 4], approx: true },
+    warning: MINEDEC_SLOW,
     stages: ["final", "graduado"],
     tags: ["Ecuador", "Posgrado"],
   },
@@ -107,8 +113,40 @@ export const programs: Program[] = [
     eligibility: "Sin documentos que adjuntar. El inglés es clave para internships y empleos de TI.",
     timing: "2026: cerró el 27 de marzo. Ha tenido varias fases.",
     url: "https://siau.senescyt.gob.ec/programa-de-becas-para-educacion-continua-because-he-is-nice-2026/",
+    warning: MINEDEC_SLOW,
     stages: ["inicio", "mitad", "final", "graduado"],
     tags: ["Ecuador", "Inglés"],
+  },
+  {
+    id: "pec-pg-brasil",
+    kind: "Beca",
+    name: "PEC-PG: maestría o doctorado en Brasil",
+    provider: "Gobierno de Brasil (CAPES y CNPq), por el programa Globo Común del MINEDEC",
+    place: "Universidades de Brasil",
+    level: "Maestría o doctorado (programas en portugués)",
+    funding: "Beca del Gobierno de Brasil para estudiar el posgrado (detalle en las bases).",
+    eligibility: "Ecuatorianos con título de grado, CV en la plataforma Lattes y sin otra maestría ni beca de maestría de una entidad pública federal brasileña. Cada programa de posgrado tiene requisitos propios: contacta al programa antes de postular.",
+    timing: "2027: en diciembre de 2026 el CNPq publica la lista de universidades y programas; se postula hasta marzo de 2027 para empezar entre marzo de 2027 y marzo de 2028.",
+    url: "https://siau.senescyt.gob.ec/programa-de-estudiantes-convenio-de-posgrado-pec-g-2027/",
+    cycle: { frequency: "anual", months: [12, 1, 2, 3], approx: true },
+    stages: ["final", "graduado"],
+    tags: ["Brasil", "Posgrado"],
+  },
+  {
+    id: "yale-jackson-mpp",
+    kind: "Beca",
+    name: "Beca internacional de Yale Jackson School of Global Affairs (MPP)",
+    provider: "Yale University, por el programa Globo Común del MINEDEC",
+    place: "New Haven, Estados Unidos",
+    level: "Maestría en Política Pública (MPP)",
+    funding: "Beca parcial: hay que cubrir los gastos que no cubre la beca.",
+    eligibility: "Ecuatorianos o residentes con título de grado, certificado de inglés (TOEFL, IELTS o Duolingo English Test) y examen GRE, que se gestiona por cuenta propia.",
+    timing: "2027: postulación hasta el 1 de enero de 2027.",
+    url: "https://siau.senescyt.gob.ec/international-scholarship-yale-jackson-school-of-global-affairs-mpp/",
+    warning: "Cobra una tarifa de postulación y la beca no cubre todos los gastos.",
+    closesAt: "2027-01-01",
+    stages: ["graduado"],
+    tags: ["Estados Unidos", "Posgrado", "Inglés"],
   },
 
   // --- Erasmus+ (Ecuador es país elegible: "Region 10 Latin America" de la Guía del Programa)
@@ -136,10 +174,12 @@ export const programs: Program[] = [
     place: "Universidades de China",
     level: "Maestría o doctorado (también hay programas en inglés)",
     funding: "Matrícula, alojamiento, seguro médico y estipendio mensual (en ciclos anteriores, CNY 3.000 al mes para maestría).",
-    eligibility: "Ciudadanos no chinos con título de grado para maestría (límite de edad usual: menos de 35 años; confirmar en la convocatoria). Tipo A: se postula por la Embajada de China en Ecuador. Tipo B: directamente con una universidad china, que exige preadmisión y su número de agencia.",
-    timing: "Abre hacia diciembre; las universidades y la embajada cierran entre diciembre y abril (Tsinghua pide postular hasta mediados de diciembre; Zhejiang cerró el tipo B el 31 de diciembre en 2026). Resultados entre julio y agosto.",
-    url: "https://www.campuschina.org/",
-    cycle: { frequency: "anual", months: [12, 1, 2, 3, 4], approx: true },
+    eligibility: "Ciudadanos no chinos con título de grado y menos de 35 años para maestría. Programas en inglés: certificado de inglés según cada universidad (no se exige chino); en chino: HSK 4. Tipo A (Ecuador): se postula por el MINEDEC con número de agencia 2181, carta de preadmisión obligatoria y promedio mínimo de 7,5/10 (o estar en el 25% mejor de la promoción). Tipo B: directamente con una universidad china, que exige preadmisión y su número de agencia.",
+    timing: "Tipo A 2027–2028: postulación por correo hasta el 8 de enero de 2027 (formulario de campuschina.org, traducciones notariadas, examen médico y certificado de antecedentes). Las universidades cierran el tipo B entre diciembre y abril. Resultados entre julio y agosto.",
+    url: "https://siau.senescyt.gob.ec/becas-del-gobierno-chino-2027-2028-4to-nivel/",
+    cycle: { frequency: "anual", months: [11, 12, 1, 2, 3, 4], approx: true },
+    opensAt: "2026-11-14",
+    closesAt: "2027-01-08",
     itFocus: "Incluye maestrías en Computer Science, inteligencia artificial y ciencia de datos en inglés.",
     stages: ["final", "graduado"],
     tags: ["China", "Posgrado"],
