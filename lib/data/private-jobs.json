@@ -57,6 +57,39 @@
       "firstSeen": "2026-12-05"
     },
     {
+      "id": "tigo-R136119",
+      "source": "tigo",
+      "company": "Tigo (ex Movistar)",
+      "title": "Especialista Seguridad de la Información",
+      "city": "Quito",
+      "publishedAt": "2026-12-05",
+      "url": "https://tigo.wd103.myworkdayjobs.com/tigocareers/job/Quito/Especialista-Seguridad-de-la-Informacin_R136119",
+      "isIT": true,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "tigo-R136116",
+      "source": "tigo",
+      "company": "Tigo (ex Movistar)",
+      "title": "Supervisor Telemarketing",
+      "city": "Quito",
+      "publishedAt": "2026-12-05",
+      "url": "https://tigo.wd103.myworkdayjobs.com/tigocareers/job/Quito/Supervisor-Telemarketing_R136116",
+      "isIT": false,
+      "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "tigo-R136194",
+      "source": "tigo",
+      "company": "Tigo (ex Movistar)",
+      "title": "Gerente de Aseguramiento de Servicios",
+      "city": "Quito",
+      "publishedAt": "2026-12-05",
+      "url": "https://tigo.wd103.myworkdayjobs.com/tigocareers/job/Quito/Gerente-de-Aseguramiento-de-Servicios_R136194-1",
+      "isIT": false,
+      "firstSeen": "2026-12-07"
+    },
+    {
       "id": "holcim-1379338957",
       "source": "holcim",
       "company": "Holcim Ecuador",
@@ -1685,17 +1718,6 @@
       "firstSeen": "2026-11-16"
     },
     {
-      "id": "difare-visitador-a-medico-linea-alfa-1",
-      "source": "difare",
-      "company": "Difare",
-      "title": "VISITADOR A MEDICO LINEA ALFA 1",
-      "city": "SANTO DOMINGO",
-      "publishedAt": null,
-      "url": "https://difare.evaluar.com/trabajo/visitador-a-medico-linea-alfa-1/",
-      "isIT": false,
-      "firstSeen": "2026-11-16"
-    },
-    {
       "id": "difare-auxiliar-de-punto-de-venta-2026-sierra-2",
       "source": "difare",
       "company": "Difare",
@@ -2500,17 +2522,6 @@
       "firstSeen": "2026-10-29"
     },
     {
-      "id": "difare-sub-gerente-de-producto-dyvenpro",
-      "source": "difare",
-      "company": "Difare",
-      "title": "SUB GERENTE DE PRODUCTO – DYVENPRO",
-      "city": "PICHINCHA",
-      "publishedAt": null,
-      "url": "https://difare.evaluar.com/trabajo/sub-gerente-de-producto-dyvenpro/",
-      "isIT": false,
-      "firstSeen": "2026-10-28"
-    },
-    {
       "id": "holcim-1376073157",
       "source": "holcim",
       "company": "Holcim Ecuador",
@@ -2641,17 +2652,6 @@
       "city": "EC",
       "publishedAt": null,
       "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Operadora-de-Mixer-Guayaquil/1355907257/",
-      "isIT": false,
-      "firstSeen": "2026-10-22"
-    },
-    {
-      "id": "holcim-1363959457",
-      "source": "holcim",
-      "company": "Holcim Ecuador",
-      "title": "Base de talento - Auxiliares de Bombeo",
-      "city": "EC",
-      "publishedAt": null,
-      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Base-de-talento-Auxiliares-de-Bombeo/1363959457/",
       "isIT": false,
       "firstSeen": "2026-10-22"
     },
@@ -6827,6 +6827,18 @@
       "closedOn": "2026-11-17"
     },
     {
+      "id": "difare-visitador-a-medico-linea-alfa-1",
+      "source": "difare",
+      "company": "Difare",
+      "title": "VISITADOR A MEDICO LINEA ALFA 1",
+      "city": "SANTO DOMINGO",
+      "publishedAt": null,
+      "url": "https://difare.evaluar.com/trabajo/visitador-a-medico-linea-alfa-1/",
+      "isIT": false,
+      "firstSeen": "2026-11-16",
+      "closedOn": "2026-12-07"
+    },
+    {
       "id": "arca-1450891700",
       "source": "arca",
       "company": "Arca Continental",
@@ -8891,6 +8903,18 @@
       "closedOn": "2026-11-04"
     },
     {
+      "id": "difare-sub-gerente-de-producto-dyvenpro",
+      "source": "difare",
+      "company": "Difare",
+      "title": "SUB GERENTE DE PRODUCTO – DYVENPRO",
+      "city": "PICHINCHA",
+      "publishedAt": null,
+      "url": "https://difare.evaluar.com/trabajo/sub-gerente-de-producto-dyvenpro/",
+      "isIT": false,
+      "firstSeen": "2026-10-28",
+      "closedOn": "2026-12-07"
+    },
+    {
       "id": "arca-1444649600",
       "source": "arca",
       "company": "Arca Continental",
@@ -9273,6 +9297,18 @@
       "isIT": false,
       "firstSeen": "2026-10-23",
       "closedOn": "2026-10-24"
+    },
+    {
+      "id": "holcim-1363959457",
+      "source": "holcim",
+      "company": "Holcim Ecuador",
+      "title": "Base de talento - Auxiliares de Bombeo",
+      "city": "EC",
+      "publishedAt": null,
+      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Base-de-talento-Auxiliares-de-Bombeo/1363959457/",
+      "isIT": false,
+      "firstSeen": "2026-10-22",
+      "closedOn": "2026-12-07"
     },
     {
       "id": "difare-guardia-de-seguridad-polifuncional-quito-norte",
