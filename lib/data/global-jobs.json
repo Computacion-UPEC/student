@@ -2,6 +2,39 @@
   "collectedSince": "2026-11-05",
   "jobs": [
     {
+      "id": "greenhouse-stripe-8464634",
+      "company": "Stripe",
+      "title": "Design Engineer, Design AI",
+      "location": "US / Canada",
+      "route": "patrocinio",
+      "canadaLmia": 17,
+      "publishedAt": "2026-12-08",
+      "url": "https://stripe.com/jobs/search?gh_jid=8464634",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "greenhouse-stripe-8464591",
+      "company": "Stripe",
+      "title": "Product Designer, Design AI",
+      "location": "US / Canada",
+      "route": "patrocinio",
+      "canadaLmia": 17,
+      "publishedAt": "2026-12-08",
+      "url": "https://stripe.com/jobs/search?gh_jid=8464591",
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "greenhouse-stripe-8448104",
+      "company": "Stripe",
+      "title": "Product Designer, Revenue",
+      "location": "US / Canada",
+      "route": "patrocinio",
+      "canadaLmia": 17,
+      "publishedAt": "2026-12-08",
+      "url": "https://stripe.com/jobs/search?gh_jid=8448104",
+      "firstSeen": "2026-12-08"
+    },
+    {
       "id": "greenhouse-affirm-8208526003",
       "company": "Affirm",
       "title": "Software Engineer I, Backend (Edge Traffic)",
@@ -301,16 +334,6 @@
       "firstSeen": "2026-11-16"
     },
     {
-      "id": "greenhouse-lyft-8940409002",
-      "company": "Lyft",
-      "title": "Data Engineer, Marketplace",
-      "location": "Ukraine Anywhere",
-      "route": "remoto",
-      "publishedAt": "2026-11-13",
-      "url": "https://app.careerpuck.com/job-board/lyft/job/8940409002?gh_jid=8940409002",
-      "firstSeen": "2026-11-13"
-    },
-    {
       "id": "greenhouse-affirm-8199421003",
       "company": "Affirm",
       "title": "Senior Software Engineer, Backend (ML Feature Platform)",
@@ -331,28 +354,6 @@
       "publishedAt": "2026-11-12",
       "url": "https://job-boards.greenhouse.io/affirm/jobs/8201465003",
       "firstSeen": "2026-11-12"
-    },
-    {
-      "id": "greenhouse-affirm-8181185003",
-      "company": "Affirm",
-      "title": "Software Engineer I, Backend (Continuous Delivery)",
-      "location": "Remote Canada",
-      "route": "patrocinio",
-      "canadaLmia": 5,
-      "publishedAt": "2026-11-12",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8181185003",
-      "firstSeen": "2026-11-13"
-    },
-    {
-      "id": "greenhouse-affirm-8196749003",
-      "company": "Affirm",
-      "title": "Staff Software Engineer, Fullstack (Auth Experiences)",
-      "location": "Remote Canada",
-      "route": "patrocinio",
-      "canadaLmia": 5,
-      "publishedAt": "2026-11-12",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8196749003",
-      "firstSeen": "2026-11-13"
     },
     {
       "id": "greenhouse-stripe-8205126",
@@ -621,16 +622,6 @@
       "route": "remoto",
       "publishedAt": "2026-10-24",
       "url": "https://jobs.ashbyhq.com/supabase/950e8ffc-79a5-4626-b1dd-115fcbcddad0",
-      "firstSeen": "2026-11-05"
-    },
-    {
-      "id": "ashby-supabase-9f2ba0b2-6d3b-43ea-990f-5b4bf3930520",
-      "company": "Supabase",
-      "title": "Software Engineer - Storage",
-      "location": "Remote, Global",
-      "route": "remoto",
-      "publishedAt": "2026-10-24",
-      "url": "https://jobs.ashbyhq.com/supabase/9f2ba0b2-6d3b-43ea-990f-5b4bf3930520",
       "firstSeen": "2026-11-05"
     },
     {
@@ -1061,17 +1052,6 @@
       "canadaLmia": 17,
       "publishedAt": "2026-08-06",
       "url": "https://stripe.com/jobs/search?gh_jid=8112043",
-      "firstSeen": "2026-11-05"
-    },
-    {
-      "id": "greenhouse-stripe-8113100",
-      "company": "Stripe",
-      "title": "Data Scientist, Fraud",
-      "location": "Toronto",
-      "route": "patrocinio",
-      "canadaLmia": 17,
-      "publishedAt": "2026-08-06",
-      "url": "https://stripe.com/jobs/search?gh_jid=8113100",
       "firstSeen": "2026-11-05"
     },
     {
@@ -2171,6 +2151,41 @@
       "closedOn": "2026-12-02"
     },
     {
+      "id": "greenhouse-lyft-8940409002",
+      "company": "Lyft",
+      "title": "Data Engineer, Marketplace",
+      "location": "Ukraine Anywhere",
+      "route": "remoto",
+      "publishedAt": "2026-11-13",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8940409002?gh_jid=8940409002",
+      "firstSeen": "2026-11-13",
+      "closedOn": "2026-12-08"
+    },
+    {
+      "id": "greenhouse-affirm-8181185003",
+      "company": "Affirm",
+      "title": "Software Engineer I, Backend (Continuous Delivery)",
+      "location": "Remote Canada",
+      "route": "patrocinio",
+      "canadaLmia": 5,
+      "publishedAt": "2026-11-12",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8181185003",
+      "firstSeen": "2026-11-13",
+      "closedOn": "2026-12-08"
+    },
+    {
+      "id": "greenhouse-affirm-8196749003",
+      "company": "Affirm",
+      "title": "Staff Software Engineer, Fullstack (Auth Experiences)",
+      "location": "Remote Canada",
+      "route": "patrocinio",
+      "canadaLmia": 5,
+      "publishedAt": "2026-11-12",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8196749003",
+      "firstSeen": "2026-11-13",
+      "closedOn": "2026-12-08"
+    },
+    {
       "id": "greenhouse-affirm-8196114003",
       "company": "Affirm",
       "title": "Software Engineer II, Backend",
@@ -2181,6 +2196,17 @@
       "url": "https://job-boards.greenhouse.io/affirm/jobs/8196114003",
       "firstSeen": "2026-11-07",
       "closedOn": "2026-11-18"
+    },
+    {
+      "id": "ashby-supabase-9f2ba0b2-6d3b-43ea-990f-5b4bf3930520",
+      "company": "Supabase",
+      "title": "Software Engineer - Storage",
+      "location": "Remote, Global",
+      "route": "remoto",
+      "publishedAt": "2026-10-24",
+      "url": "https://jobs.ashbyhq.com/supabase/9f2ba0b2-6d3b-43ea-990f-5b4bf3930520",
+      "firstSeen": "2026-11-05",
+      "closedOn": "2026-12-08"
     },
     {
       "id": "greenhouse-stripe-8304725",
@@ -2476,6 +2502,18 @@
       "url": "https://job-boards.greenhouse.io/affirm/jobs/7819451003",
       "firstSeen": "2026-11-05",
       "closedOn": "2026-11-19"
+    },
+    {
+      "id": "greenhouse-stripe-8113100",
+      "company": "Stripe",
+      "title": "Data Scientist, Fraud",
+      "location": "Toronto",
+      "route": "patrocinio",
+      "canadaLmia": 17,
+      "publishedAt": "2026-08-06",
+      "url": "https://stripe.com/jobs/search?gh_jid=8113100",
+      "firstSeen": "2026-11-05",
+      "closedOn": "2026-12-08"
     },
     {
       "id": "greenhouse-affirm-7822389003",

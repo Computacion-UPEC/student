@@ -2,6 +2,46 @@
   "source": "https://www.celec.gob.ec",
   "calls": [
     {
+      "unit": "Termogas Machala",
+      "role": "Especialista de Telecomunicaciones Sistema Nacional Interconectado",
+      "eligibility": "Directa (Computación/Sistemas/TI)",
+      "publishedAt": "2026-12-08",
+      "closesAt": "2026-12-09",
+      "url": "https://www.celec.gob.ec/termogasmachala/wp-content/uploads/2026/12/M15.P01.S02-F03-Especialista-de-Telecomunicaciones-Sistema-Nacional-Interconectado.pdf"
+    },
+    {
+      "unit": "Termogas Machala",
+      "role": "ESPECIALISTA DE GESTIÓN AMBIENTAL",
+      "eligibility": "No aplica",
+      "publishedAt": "2026-12-08",
+      "closesAt": "2026-12-09",
+      "url": "https://www.celec.gob.ec/termogasmachala/wp-content/uploads/2026/12/M15.P01.S02-F03-Convocatoria-para-vinculacion-de-talento-humano.pdf"
+    },
+    {
+      "unit": "Termogas Machala",
+      "role": "ESPECIALISTA DE INGENIERIA DE LA PRODUCCIÓN TÉRMICA",
+      "eligibility": "Posible (carrera afín / ingeniería)",
+      "publishedAt": "2026-12-08",
+      "closesAt": "2026-12-09",
+      "url": "https://www.celec.gob.ec/termogasmachala/wp-content/uploads/2026/12/M15.P01.S02-F03-ESPECIALISTA-DE-INGENIERIA-DE-LA-PRODUCCION-TERMICA.pdf"
+    },
+    {
+      "unit": "CELEC EP Matriz",
+      "role": "Especialista de Planificación Técnica / Especialista Técnico 6",
+      "eligibility": "Posible (carrera afín / ingeniería)",
+      "publishedAt": "2026-12-08",
+      "closesAt": "2026-12-09",
+      "url": "https://www.celec.gob.ec/wp-content/uploads/2026/12/Convocatoria-de-08-de-diciembre-de-2026-PSS_147-y-148-1.pdf"
+    },
+    {
+      "unit": "CELEC EP Matriz",
+      "role": "Especialista de Planificación Técnica/ Especialista Técnico 4",
+      "eligibility": "Posible (carrera afín / ingeniería)",
+      "publishedAt": "2026-12-08",
+      "closesAt": "2026-12-09",
+      "url": "https://www.celec.gob.ec/wp-content/uploads/2026/12/Convocatoria-de-08-de-diciembre-de-2026-PSS_147-y-148-1.pdf"
+    },
+    {
       "unit": "Termopichincha",
       "role": "Convocatoria para el Proceso de Selección TPI.",
       "eligibility": "No aplica",
@@ -104,6 +144,14 @@
       "publishedAt": "2026-11-23",
       "closesAt": "2026-11-24",
       "url": "https://www.celec.gob.ec/celecsur/wp-content/uploads/2026/11/13.-C2-CONVOCATORIA-ESPECIALISTA-SERVICIOS-GENERALES.pdf"
+    },
+    {
+      "unit": "CELEC EP Matriz",
+      "role": "Asistente de Contabilidad / Asistente Administrativo 7",
+      "eligibility": "No aplica",
+      "publishedAt": "2026-11-23",
+      "closesAt": "2026-12-09",
+      "url": "https://www.celec.gob.ec/wp-content/uploads/2026/12/Convocatoria-de-23-de-noviembre-de-2026.pdf"
     },
     {
       "unit": "CELEC EP Matriz",

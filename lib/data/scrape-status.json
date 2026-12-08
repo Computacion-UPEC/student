@@ -85,11 +85,5 @@
       "lastSuccess": "2026-12-08",
       "ok": true
     }
-  },
-  "failing": {
-    "Tigo (ex Movistar)": {
-      "since": "2026-12-08",
-      "runs": 1
-    }
   }
 }
