@@ -2,6 +2,17 @@
   "collectedSince": "2026-11-05",
   "jobs": [
     {
+      "id": "greenhouse-affirm-8208526003",
+      "company": "Affirm",
+      "title": "Software Engineer I, Backend (Edge Traffic)",
+      "location": "Remote Canada",
+      "route": "patrocinio",
+      "canadaLmia": 5,
+      "publishedAt": "2026-12-07",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8208526003",
+      "firstSeen": "2026-12-08"
+    },
+    {
       "id": "greenhouse-affirm-8216741003",
       "company": "Affirm",
       "title": "Manager, Software Engineering (Capacity Modeling)",

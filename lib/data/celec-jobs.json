@@ -1,6 +1,6 @@
 {
   "source": "https://www.celec.gob.ec",
-  "exportedAt": "2026-12-04",
+  "exportedAt": "2026-12-08",
   "jobs": [
     {
       "id": "celec-48e5318a17",
@@ -776,7 +776,7 @@
       "openings": "",
       "publishedAt": "2026-11-30",
       "closesAt": null,
-      "statusAtScrape": "Reciente - revisar",
+      "statusAtScrape": "Cerrada (sin fecha de cierre)",
       "code": "",
       "url": "https://www.celec.gob.ec/termopichincha/uncategorized/convocatoria-para-el-proceso-de-seleccion-varios-procesos-de-tpi/",
       "firstSeen": "2026-12-01"
