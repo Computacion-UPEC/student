@@ -1076,17 +1076,6 @@
       "firstSeen": "2026-11-05"
     },
     {
-      "id": "greenhouse-affirm-7821440003",
-      "company": "Affirm",
-      "title": "Staff Software Engineer, Backend (Cost Engineering)",
-      "location": "Remote Canada",
-      "route": "patrocinio",
-      "canadaLmia": 5,
-      "publishedAt": "2026-07-30",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/7821440003",
-      "firstSeen": "2026-11-05"
-    },
-    {
       "id": "ashby-supabase-98ef6a11-9898-4960-9931-1264285849f3",
       "company": "Supabase",
       "title": "Performance Engineer - Performance Analysis & Tuning",
@@ -2537,6 +2526,18 @@
       "url": "https://jobs.ashbyhq.com/supabase/59083a14-b2b6-4dd8-8037-739aa1ad1e22",
       "firstSeen": "2026-11-05",
       "closedOn": "2026-11-10"
+    },
+    {
+      "id": "greenhouse-affirm-7821440003",
+      "company": "Affirm",
+      "title": "Staff Software Engineer, Backend (Cost Engineering)",
+      "location": "Remote Canada",
+      "route": "patrocinio",
+      "canadaLmia": 5,
+      "publishedAt": "2026-07-30",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7821440003",
+      "firstSeen": "2026-11-05",
+      "closedOn": "2026-12-09"
     },
     {
       "id": "ashby-supabase-f6035bf8-4f44-4425-9944-d5509a3c8652",

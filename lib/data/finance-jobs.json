@@ -2,6 +2,30 @@
   "collectedSince": "2026-10-16",
   "jobs": [
     {
+      "id": "pichincha-1334907762",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ARQUITECTO EMPRESARIAL - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-09",
+      "url": "https://vacantes.pichincha.com/job/QUITO-ARQUITECTO-EMPRESARIAL-QUITO-QUIT-ARQUITECTU/1334907762/",
+      "isIT": true,
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "pichincha-1332605362",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL COMERCIAL Y SERVICIOS - TENA",
+      "province": "NAPO",
+      "city": "TENA",
+      "publishedAt": "2026-12-09",
+      "url": "https://vacantes.pichincha.com/job/TENA-OFICIAL-COMERCIAL-Y-SERVICIOS-TENA-TENA-REGION-CEN/1332605362/",
+      "isIT": false,
+      "firstSeen": "2026-12-08"
+    },
+    {
       "id": "pichincha-1338125162",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -131,30 +155,6 @@
       "firstSeen": "2026-12-08"
     },
     {
-      "id": "pichincha-1338836862",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "EJECUTIVO SERVICIOS TRANSACCIONALES - EVENTIAL - LOJA",
-      "province": "LOJA",
-      "city": "LOJA",
-      "publishedAt": "2026-12-05",
-      "url": "https://vacantes.pichincha.com/job/LOJA-EJECUTIVO-SERVICIOS-TRANSACCIONALES-EVENTIAL-LOJA-LOJA-ZONA-AUSTR/1338836862/",
-      "isIT": false,
-      "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "pichincha-1338836662",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "EJECUTIVO NEGOCIOS MICROFINANZAS GRUPAL C - EVENTUAL - GUAYAQUIL",
-      "province": "GUAYAS",
-      "city": "GUAYAQUIL",
-      "publishedAt": "2026-12-05",
-      "url": "https://vacantes.pichincha.com/job/GUAYAQUIL-EJECUTIVO-NEGOCIOS-MICROFINANZAS-GRUPAL-C-EVENTUAL-GUAYAQUIL-GUAY-ZONA-COSTA/1338836662/",
-      "isIT": false,
-      "firstSeen": "2026-12-05"
-    },
-    {
       "id": "pichincha-1338020062",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -203,18 +203,6 @@
       "firstSeen": "2026-12-04"
     },
     {
-      "id": "pichincha-1338817162",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "EJECUTIVO NEGOCIOS MICROFINANZAS GRUPAL C - CUENCA",
-      "province": "AZUAY",
-      "city": "CUENCA",
-      "publishedAt": "2026-12-04",
-      "url": "https://vacantes.pichincha.com/job/CUENCA-EJECUTIVO-NEGOCIOS-MICROFINANZAS-GRUPAL-C-CUENCA-CUEN-ZONA-AUSTR/1338817162/",
-      "isIT": false,
-      "firstSeen": "2026-12-04"
-    },
-    {
       "id": "pichincha-1338816262",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -223,30 +211,6 @@
       "city": "QUITO",
       "publishedAt": "2026-12-04",
       "url": "https://vacantes.pichincha.com/job/QUITO-INGENIERO-CALIDAD-QUITO-QUIT-CALIDAD-TI/1338816262/",
-      "isIT": false,
-      "firstSeen": "2026-12-04"
-    },
-    {
-      "id": "pichincha-1338817362",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "OFICIAL COMERCIAL EMPRESARIAL B",
-      "province": "GUAYAS",
-      "city": "GUAYAQUIL",
-      "publishedAt": "2026-12-04",
-      "url": "https://vacantes.pichincha.com/job/GUAYAQUIL-OFICIAL-COMERCIAL-EMPRESARIAL-B-GUAY-BANCA-EMPR/1338817362/",
-      "isIT": false,
-      "firstSeen": "2026-12-04"
-    },
-    {
-      "id": "pichincha-1338817262",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "OFICIAL COMERCIAL Y SERVICIOS - MILAGRO",
-      "province": "GUAYAS",
-      "city": "MILAGRO",
-      "publishedAt": "2026-12-04",
-      "url": "https://vacantes.pichincha.com/job/MILAGRO-OFICIAL-COMERCIAL-Y-SERVICIOS-MILAGRO-GUAY-ZONA-COSTA/1338817262/",
       "isIT": false,
       "firstSeen": "2026-12-04"
     },
@@ -2010,18 +1974,6 @@
       "firstSeen": "2026-11-28"
     },
     {
-      "id": "pichincha-1334907762",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "ARQUITECTO EMPRESARIAL - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-09-03",
-      "url": "https://vacantes.pichincha.com/job/QUITO-ARQUITECTO-EMPRESARIAL-QUITO-QUIT-ARQUITECTU/1334907762/",
-      "isIT": true,
-      "firstSeen": "2026-12-08"
-    },
-    {
       "id": "bancoguayaquil-3191",
       "source": "bancoguayaquil",
       "institution": "Banco Guayaquil",
@@ -2056,18 +2008,6 @@
       "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3071",
       "isIT": false,
       "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "pichincha-1332605362",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "OFICIAL COMERCIAL Y SERVICIOS - TENA",
-      "province": "NAPO",
-      "city": "TENA",
-      "publishedAt": "2026-04-29",
-      "url": "https://vacantes.pichincha.com/job/TENA-OFICIAL-COMERCIAL-Y-SERVICIOS-TENA-TENA-REGION-CEN/1332605362/",
-      "isIT": false,
-      "firstSeen": "2026-12-08"
     },
     {
       "id": "bancoguayaquil-2762",
@@ -2126,6 +2066,71 @@
       "url": "https://quierolaburo.com/empresas/cacpeco",
       "isIT": false,
       "firstSeen": "2026-11-02"
+    },
+    {
+      "id": "pichincha-1338836862",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "EJECUTIVO SERVICIOS TRANSACCIONALES - EVENTIAL - LOJA",
+      "province": "LOJA",
+      "city": "LOJA",
+      "publishedAt": "2026-12-05",
+      "url": "https://vacantes.pichincha.com/job/LOJA-EJECUTIVO-SERVICIOS-TRANSACCIONALES-EVENTIAL-LOJA-LOJA-ZONA-AUSTR/1338836862/",
+      "isIT": false,
+      "firstSeen": "2026-12-05",
+      "closedOn": "2026-12-09"
+    },
+    {
+      "id": "pichincha-1338836662",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "EJECUTIVO NEGOCIOS MICROFINANZAS GRUPAL C - EVENTUAL - GUAYAQUIL",
+      "province": "GUAYAS",
+      "city": "GUAYAQUIL",
+      "publishedAt": "2026-12-05",
+      "url": "https://vacantes.pichincha.com/job/GUAYAQUIL-EJECUTIVO-NEGOCIOS-MICROFINANZAS-GRUPAL-C-EVENTUAL-GUAYAQUIL-GUAY-ZONA-COSTA/1338836662/",
+      "isIT": false,
+      "firstSeen": "2026-12-05",
+      "closedOn": "2026-12-09"
+    },
+    {
+      "id": "pichincha-1338817162",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "EJECUTIVO NEGOCIOS MICROFINANZAS GRUPAL C - CUENCA",
+      "province": "AZUAY",
+      "city": "CUENCA",
+      "publishedAt": "2026-12-04",
+      "url": "https://vacantes.pichincha.com/job/CUENCA-EJECUTIVO-NEGOCIOS-MICROFINANZAS-GRUPAL-C-CUENCA-CUEN-ZONA-AUSTR/1338817162/",
+      "isIT": false,
+      "firstSeen": "2026-12-04",
+      "closedOn": "2026-12-09"
+    },
+    {
+      "id": "pichincha-1338817362",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL COMERCIAL EMPRESARIAL B",
+      "province": "GUAYAS",
+      "city": "GUAYAQUIL",
+      "publishedAt": "2026-12-04",
+      "url": "https://vacantes.pichincha.com/job/GUAYAQUIL-OFICIAL-COMERCIAL-EMPRESARIAL-B-GUAY-BANCA-EMPR/1338817362/",
+      "isIT": false,
+      "firstSeen": "2026-12-04",
+      "closedOn": "2026-12-09"
+    },
+    {
+      "id": "pichincha-1338817262",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL COMERCIAL Y SERVICIOS - MILAGRO",
+      "province": "GUAYAS",
+      "city": "MILAGRO",
+      "publishedAt": "2026-12-04",
+      "url": "https://vacantes.pichincha.com/job/MILAGRO-OFICIAL-COMERCIAL-Y-SERVICIOS-MILAGRO-GUAY-ZONA-COSTA/1338817262/",
+      "isIT": false,
+      "firstSeen": "2026-12-04",
+      "closedOn": "2026-12-09"
     },
     {
       "id": "pichincha-1337799462",
