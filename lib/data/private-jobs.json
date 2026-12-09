@@ -233,17 +233,6 @@
       "firstSeen": "2026-12-06"
     },
     {
-      "id": "netlife-pasante-de-innovación-quito-quito",
-      "source": "netlife",
-      "company": "Netlife",
-      "title": "PASANTE DE INNOVACIÓN - QUITO",
-      "city": "Quito",
-      "publishedAt": null,
-      "url": "https://talentroom.ec/talent-public/portal/netlife/external/vacantes",
-      "isIT": false,
-      "firstSeen": "2026-12-06"
-    },
-    {
       "id": "pronaca-27135",
       "source": "pronaca",
       "company": "Pronaca",
@@ -781,6 +770,17 @@
       "url": "https://jobdetails.nestle.com/job/Quito-Pasante-de-Supply-DSP-%28Planificaci%C3%B3n-de-la-Demanda%29-17-03-4574/1462777633/",
       "isIT": false,
       "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "netlife-gestor-a-de-talentos-quito",
+      "source": "netlife",
+      "company": "Netlife",
+      "title": "GESTOR/A DE TALENTOS",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://talentroom.ec/talent-public/portal/netlife/external/vacantes",
+      "isIT": false,
+      "firstSeen": "2026-12-02"
     },
     {
       "id": "novacero-6b0d9c92d37cbcc8fad004cf",
@@ -5704,6 +5704,18 @@
       "closedOn": "2026-12-08"
     },
     {
+      "id": "netlife-pasante-de-innovación-quito-quito",
+      "source": "netlife",
+      "company": "Netlife",
+      "title": "PASANTE DE INNOVACIÓN - QUITO",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://talentroom.ec/talent-public/portal/netlife/external/vacantes",
+      "isIT": false,
+      "firstSeen": "2026-12-06",
+      "closedOn": "2026-12-09"
+    },
+    {
       "id": "arca-1455890900",
       "source": "arca",
       "company": "Arca Continental",
@@ -5834,18 +5846,6 @@
       "isIT": false,
       "firstSeen": "2026-12-02",
       "closedOn": "2026-12-08"
-    },
-    {
-      "id": "netlife-gestor-a-de-talentos-quito",
-      "source": "netlife",
-      "company": "Netlife",
-      "title": "GESTOR/A DE TALENTOS",
-      "city": "Quito",
-      "publishedAt": null,
-      "url": "https://talentroom.ec/talent-public/portal/netlife/external/vacantes",
-      "isIT": false,
-      "firstSeen": "2026-12-02",
-      "closedOn": "2026-12-06"
     },
     {
       "id": "claro-1665",

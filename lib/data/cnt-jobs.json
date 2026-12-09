@@ -2,6 +2,15 @@
   "source": "https://empleo.cnt.gob.ec/",
   "jobs": [
     {
+      "id": "cnt-ps-2026-017-analista-de-productos",
+      "title": "ANALISTA DE PRODUCTOS",
+      "url": "https://empleo.cnt.gob.ec/concursos/cnt-ps-2026-017-analista-de-productos",
+      "publishedOn": "2026-12-08",
+      "closesOn": "2026-12-09",
+      "isIT": false,
+      "firstSeen": "2026-12-09"
+    },
+    {
       "id": "cnt-ps-2026-013-analista-de-procedimientos-judiciales",
       "title": "ANALISTA DE PROCEDIMIENTOS JUDICIALES- TEMPORAL",
       "url": "https://empleo.cnt.gob.ec/concursos/cnt-ps-2026-013-analista-de-procedimientos-judiciales",

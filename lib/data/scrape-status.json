@@ -16,8 +16,8 @@
       "ok": true
     },
     "CNT": {
-      "lastRun": "2026-12-06",
-      "lastSuccess": "2026-12-06",
+      "lastRun": "2026-12-08",
+      "lastSuccess": "2026-12-08",
       "ok": true
     },
     "Concursos": {
@@ -31,9 +31,9 @@
       "ok": true
     },
     "Educa-Empleo": {
-      "lastRun": "2026-12-06",
+      "lastRun": "2026-12-08",
       "lastSuccess": "2026-12-06",
-      "ok": true
+      "ok": false
     },
     "El-Rosado": {
       "lastRun": "2026-11-02",
