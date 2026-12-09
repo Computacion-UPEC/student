@@ -2,6 +2,15 @@
   "source": "https://empleo.cnt.gob.ec/",
   "jobs": [
     {
+      "id": "cnt-cmo-2026-018-tecnico-integral",
+      "title": "TÉCNICO INTEGRAL",
+      "url": "https://empleo.cnt.gob.ec/concursos/cnt-cmo-2026-018-tecnico-integral",
+      "publishedOn": "2026-12-09",
+      "closesOn": "2026-12-14",
+      "isIT": false,
+      "firstSeen": "2026-12-09"
+    },
+    {
       "id": "cnt-ps-2026-017-analista-de-productos",
       "title": "ANALISTA DE PRODUCTOS",
       "url": "https://empleo.cnt.gob.ec/concursos/cnt-ps-2026-017-analista-de-productos",
