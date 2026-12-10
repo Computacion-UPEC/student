@@ -35,6 +35,17 @@
       "firstSeen": "2026-12-10"
     },
     {
+      "id": "arca-1447653800",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "Coordinador de Gobierno de Compras",
+      "city": null,
+      "publishedAt": "2026-12-10",
+      "url": "https://careers.arcacontal.com/job/PIC-Quito-Coordinador-de-Gobierno-de-Compras-1/1447653800/",
+      "isIT": false,
+      "firstSeen": "2026-11-04"
+    },
+    {
       "id": "arca-1445140400",
       "source": "arca",
       "company": "Arca Continental",
@@ -229,17 +240,6 @@
       "city": null,
       "publishedAt": "2026-12-07",
       "url": "https://careers.arcacontal.com/job/VENDEDOR-GUAYAQUIL-SUR/1456437600/",
-      "isIT": false,
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "arca-1456588300",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "VENDEDOR SENIOR | INALECSA PORTOVIEJO",
-      "city": null,
-      "publishedAt": "2026-12-07",
-      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-VENDEDOR-SENIOR-INALECSA-PORTOVIEJO-6601/1456588300/",
       "isIT": false,
       "firstSeen": "2026-12-08"
     },
@@ -618,17 +618,6 @@
       "firstSeen": "2026-12-02"
     },
     {
-      "id": "arca-1455235400",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "ANALISTA DE MAESTRO DE CLIENTES | QUITO CALDERÓN",
-      "city": null,
-      "publishedAt": "2026-12-02",
-      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-ANALISTA-DE-MAESTRO-DE-CLIENTES-QUITO-CALDER%C3%93N-00000/1455235400/",
-      "isIT": false,
-      "firstSeen": "2026-12-02"
-    },
-    {
       "id": "novacero-6b104e2455ce723edf08f48b",
       "source": "novacero",
       "company": "Novacero",
@@ -680,17 +669,6 @@
       "city": null,
       "publishedAt": "2026-12-02",
       "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1839",
-      "isIT": false,
-      "firstSeen": "2026-12-02"
-    },
-    {
-      "id": "pronaca-27239",
-      "source": "pronaca",
-      "company": "Pronaca",
-      "title": "OPER. PLANTA (NGA) (20010799)",
-      "city": null,
-      "publishedAt": null,
-      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27239",
       "isIT": false,
       "firstSeen": "2026-12-02"
     },
@@ -805,17 +783,6 @@
       "firstSeen": "2026-12-01"
     },
     {
-      "id": "pronaca-27208",
-      "source": "pronaca",
-      "company": "Pronaca",
-      "title": "ASIST. PROCESOS (NA) (20016727)",
-      "city": null,
-      "publishedAt": null,
-      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27208",
-      "isIT": false,
-      "firstSeen": "2026-12-01"
-    },
-    {
       "id": "arca-1455017400",
       "source": "arca",
       "company": "Arca Continental",
@@ -891,17 +858,6 @@
       "url": "https://careers.arcacontal.com/job/ENTRENADOR-COMERCIAL-CEDI-PORTOVIEJO/1435618500/",
       "isIT": false,
       "firstSeen": "2026-10-22"
-    },
-    {
-      "id": "pronaca-26992",
-      "source": "pronaca",
-      "company": "Pronaca",
-      "title": "COORD. TRADE MK. ESTRATEGIA (20011262)",
-      "city": null,
-      "publishedAt": null,
-      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=26992",
-      "isIT": false,
-      "firstSeen": "2026-11-28"
     },
     {
       "id": "nestle-1461192933",
@@ -2048,39 +2004,6 @@
       "firstSeen": "2026-11-04"
     },
     {
-      "id": "unilever-102526840816",
-      "source": "unilever",
-      "company": "Unilever",
-      "title": "Pasantías Unilever Ecuador: Finanzas 2027-1",
-      "city": null,
-      "publishedAt": null,
-      "url": "https://careers.unilever.com/en/job/ecuador/pasantias-unilever-ecuador-finanzas-2027-1/34155/102526840816",
-      "isIT": false,
-      "firstSeen": "2026-11-04"
-    },
-    {
-      "id": "unilever-102526840224",
-      "source": "unilever",
-      "company": "Unilever",
-      "title": "Pasantías Unilever Ecuador: Comercial 2027-1",
-      "city": null,
-      "publishedAt": null,
-      "url": "https://careers.unilever.com/en/job/ecuador/pasantias-unilever-ecuador-comercial-2027-1/34155/102526840224",
-      "isIT": false,
-      "firstSeen": "2026-11-04"
-    },
-    {
-      "id": "unilever-102526840208",
-      "source": "unilever",
-      "company": "Unilever",
-      "title": "Pasantías Unilever Ecuador: Marketing 2027-1",
-      "city": null,
-      "publishedAt": null,
-      "url": "https://careers.unilever.com/en/job/ecuador/pasantias-unilever-ecuador-marketing-2027-1/34155/102526840208",
-      "isIT": false,
-      "firstSeen": "2026-11-04"
-    },
-    {
       "id": "cn-1118378775",
       "source": "cn",
       "company": "Cervecería Nacional",
@@ -2121,17 +2044,6 @@
       "city": "Guayaquil",
       "publishedAt": null,
       "url": "https://www.linkedin.com/jobs/view/4447851152/",
-      "isIT": false,
-      "firstSeen": "2026-11-04"
-    },
-    {
-      "id": "arca-1447653800",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "Coordinador de Gobierno de Compras",
-      "city": null,
-      "publishedAt": "2026-11-04",
-      "url": "https://careers.arcacontal.com/job/PIC-Quito-Coordinador-de-Gobierno-de-Compras-1/1447653800/",
       "isIT": false,
       "firstSeen": "2026-11-04"
     },
@@ -5638,6 +5550,18 @@
       "closedOn": "2026-12-09"
     },
     {
+      "id": "arca-1456588300",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "VENDEDOR SENIOR | INALECSA PORTOVIEJO",
+      "city": null,
+      "publishedAt": "2026-12-07",
+      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-VENDEDOR-SENIOR-INALECSA-PORTOVIEJO-6601/1456588300/",
+      "isIT": false,
+      "firstSeen": "2026-12-08",
+      "closedOn": "2026-12-10"
+    },
+    {
       "id": "arca-1456558000",
       "source": "arca",
       "company": "Arca Continental",
@@ -5806,6 +5730,30 @@
       "closedOn": "2026-12-04"
     },
     {
+      "id": "arca-1455235400",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "ANALISTA DE MAESTRO DE CLIENTES | QUITO CALDERÓN",
+      "city": null,
+      "publishedAt": "2026-12-02",
+      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-ANALISTA-DE-MAESTRO-DE-CLIENTES-QUITO-CALDER%C3%93N-00000/1455235400/",
+      "isIT": false,
+      "firstSeen": "2026-12-02",
+      "closedOn": "2026-12-10"
+    },
+    {
+      "id": "pronaca-27239",
+      "source": "pronaca",
+      "company": "Pronaca",
+      "title": "OPER. PLANTA (NGA) (20010799)",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27239",
+      "isIT": false,
+      "firstSeen": "2026-12-02",
+      "closedOn": "2026-12-10"
+    },
+    {
       "id": "pronaca-27181",
       "source": "pronaca",
       "company": "Pronaca",
@@ -5864,6 +5812,18 @@
       "isIT": false,
       "firstSeen": "2026-12-03",
       "closedOn": "2026-12-04"
+    },
+    {
+      "id": "pronaca-27208",
+      "source": "pronaca",
+      "company": "Pronaca",
+      "title": "ASIST. PROCESOS (NA) (20016727)",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27208",
+      "isIT": false,
+      "firstSeen": "2026-12-01",
+      "closedOn": "2026-12-10"
     },
     {
       "id": "claro-1764",
@@ -5948,6 +5908,18 @@
       "isIT": false,
       "firstSeen": "2026-12-01",
       "closedOn": "2026-12-03"
+    },
+    {
+      "id": "pronaca-26992",
+      "source": "pronaca",
+      "company": "Pronaca",
+      "title": "COORD. TRADE MK. ESTRATEGIA (20011262)",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=26992",
+      "isIT": false,
+      "firstSeen": "2026-11-28",
+      "closedOn": "2026-12-10"
     },
     {
       "id": "arca-1435621600",
@@ -8372,6 +8344,42 @@
       "isIT": false,
       "firstSeen": "2026-11-04",
       "closedOn": "2026-11-05"
+    },
+    {
+      "id": "unilever-102526840816",
+      "source": "unilever",
+      "company": "Unilever",
+      "title": "Pasantías Unilever Ecuador: Finanzas 2027-1",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://careers.unilever.com/en/job/ecuador/pasantias-unilever-ecuador-finanzas-2027-1/34155/102526840816",
+      "isIT": false,
+      "firstSeen": "2026-11-04",
+      "closedOn": "2026-12-10"
+    },
+    {
+      "id": "unilever-102526840224",
+      "source": "unilever",
+      "company": "Unilever",
+      "title": "Pasantías Unilever Ecuador: Comercial 2027-1",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://careers.unilever.com/en/job/ecuador/pasantias-unilever-ecuador-comercial-2027-1/34155/102526840224",
+      "isIT": false,
+      "firstSeen": "2026-11-04",
+      "closedOn": "2026-12-10"
+    },
+    {
+      "id": "unilever-102526840208",
+      "source": "unilever",
+      "company": "Unilever",
+      "title": "Pasantías Unilever Ecuador: Marketing 2027-1",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://careers.unilever.com/en/job/ecuador/pasantias-unilever-ecuador-marketing-2027-1/34155/102526840208",
+      "isIT": false,
+      "firstSeen": "2026-11-04",
+      "closedOn": "2026-12-10"
     },
     {
       "id": "arca-1427282000",

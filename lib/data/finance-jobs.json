@@ -320,18 +320,6 @@
       "firstSeen": "2026-11-04"
     },
     {
-      "id": "pichincha-1337457762",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "DATA STEWARD - QUITO (EVENTUAL)",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-12-03",
-      "url": "https://vacantes.pichincha.com/job/QUITO-DATA-STEWARD-QUITO-%28EVENTUAL%29-QUIT-GOBIERNO-D/1337457762/",
-      "isIT": true,
-      "firstSeen": "2026-10-16"
-    },
-    {
       "id": "23-de-julio-6b1090139639f4c01a344098",
       "source": "23-de-julio",
       "institution": "Cooperativa 23 de Julio",
@@ -2215,6 +2203,19 @@
       "isIT": false,
       "firstSeen": "2026-10-28",
       "closedOn": "2026-12-08"
+    },
+    {
+      "id": "pichincha-1337457762",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "DATA STEWARD - QUITO (EVENTUAL)",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-03",
+      "url": "https://vacantes.pichincha.com/job/QUITO-DATA-STEWARD-QUITO-%28EVENTUAL%29-QUIT-GOBIERNO-D/1337457762/",
+      "isIT": true,
+      "firstSeen": "2026-10-16",
+      "closedOn": "2026-12-10"
     },
     {
       "id": "pichincha-1338782962",
