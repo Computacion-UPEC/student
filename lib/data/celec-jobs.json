@@ -1,6 +1,6 @@
 {
   "source": "https://www.celec.gob.ec",
-  "exportedAt": "2026-12-08",
+  "exportedAt": "2026-12-10",
   "jobs": [
     {
       "id": "celec-e0d13a5510",
@@ -16,7 +16,7 @@
       "openings": "",
       "publishedAt": "2026-12-08",
       "closesAt": "2026-12-09",
-      "statusAtScrape": "Abierta",
+      "statusAtScrape": "Cerrada",
       "code": "",
       "url": "https://www.celec.gob.ec/wp-content/uploads/2026/12/Convocatoria-de-08-de-diciembre-de-2026-PSS_147-y-148-1.pdf",
       "firstSeen": "2026-12-08"
@@ -35,7 +35,7 @@
       "openings": "",
       "publishedAt": "2026-12-08",
       "closesAt": "2026-12-09",
-      "statusAtScrape": "Abierta",
+      "statusAtScrape": "Cerrada",
       "code": "",
       "url": "https://www.celec.gob.ec/wp-content/uploads/2026/12/Convocatoria-de-08-de-diciembre-de-2026-PSS_147-y-148-1.pdf",
       "firstSeen": "2026-12-08"
@@ -814,7 +814,7 @@
       "openings": "",
       "publishedAt": "2026-12-08",
       "closesAt": "2026-12-09",
-      "statusAtScrape": "Abierta",
+      "statusAtScrape": "Cerrada",
       "code": "",
       "url": "https://www.celec.gob.ec/termogasmachala/wp-content/uploads/2026/12/M15.P01.S02-F03-Especialista-de-Telecomunicaciones-Sistema-Nacional-Interconectado.pdf",
       "firstSeen": "2026-12-08"
@@ -833,7 +833,7 @@
       "openings": "",
       "publishedAt": "2026-12-08",
       "closesAt": "2026-12-09",
-      "statusAtScrape": "Abierta",
+      "statusAtScrape": "Cerrada",
       "code": "",
       "url": "https://www.celec.gob.ec/termogasmachala/wp-content/uploads/2026/12/M15.P01.S02-F03-ESPECIALISTA-DE-INGENIERIA-DE-LA-PRODUCCION-TERMICA.pdf",
       "firstSeen": "2026-12-08"

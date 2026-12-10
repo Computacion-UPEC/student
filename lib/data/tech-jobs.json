@@ -2,6 +2,17 @@
   "collectedSince": "2026-10-16",
   "jobs": [
     {
+      "id": "devsu-B9A9743D82",
+      "company": "Devsu",
+      "title": "Lider QA - Sector Financiero/Bancario",
+      "city": "Quito",
+      "remote": false,
+      "publishedAt": "2026-12-09",
+      "url": "https://apply.workable.com/j/B9A9743D82",
+      "isIT": true,
+      "firstSeen": "2026-10-16"
+    },
+    {
       "id": "devsu-ACB0142C2C",
       "company": "Devsu",
       "title": "Arquitecto de Datos - Sector Financiero/Bancario",
@@ -326,18 +337,6 @@
       "isIT": true,
       "firstSeen": "2026-10-16",
       "closedOn": "2026-11-13"
-    },
-    {
-      "id": "devsu-B9A9743D82",
-      "company": "Devsu",
-      "title": "Lider QA - Sector Financiero/Bancario",
-      "city": "Quito",
-      "remote": false,
-      "publishedAt": "2026-10-05",
-      "url": "https://apply.workable.com/j/B9A9743D82",
-      "isIT": true,
-      "firstSeen": "2026-10-16",
-      "closedOn": "2026-11-12"
     },
     {
       "id": "devsu-56D7514D0E",

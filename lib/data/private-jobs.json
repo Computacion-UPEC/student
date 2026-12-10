@@ -2,6 +2,61 @@
   "collectedSince": "2026-10-22",
   "jobs": [
     {
+      "id": "difare-asistente-de-capital-humano-gye-2",
+      "source": "difare",
+      "company": "Difare",
+      "title": "ASISTENTE DE CAPITAL HUMANO – GYE",
+      "city": "GUAYAQUIL",
+      "publishedAt": null,
+      "url": "https://difare.evaluar.com/trabajo/asistente-de-capital-humano-gye-2/",
+      "isIT": false,
+      "firstSeen": "2026-12-10"
+    },
+    {
+      "id": "difare-asistente-de-capital-humano-gye",
+      "source": "difare",
+      "company": "Difare",
+      "title": "ASISTENTE DE CAPITAL HUMANO – GYE",
+      "city": "GUAYAQUIL",
+      "publishedAt": null,
+      "url": "https://difare.evaluar.com/trabajo/asistente-de-capital-humano-gye/",
+      "isIT": false,
+      "firstSeen": "2026-12-10"
+    },
+    {
+      "id": "pronaca-27294",
+      "source": "pronaca",
+      "company": "Pronaca",
+      "title": "AUX. BODEGA (PAL) (20002591)",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27294",
+      "isIT": false,
+      "firstSeen": "2026-12-10"
+    },
+    {
+      "id": "arca-1445140400",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "SUPERVISOR DE BODEGA | GUAYAQUIL SUR",
+      "city": null,
+      "publishedAt": "2026-12-09",
+      "url": "https://careers.arcacontal.com/job/SUPERVISOR-DE-BODEGA-GUAYAQUIL-SUR/1445140400/",
+      "isIT": false,
+      "firstSeen": "2026-10-30"
+    },
+    {
+      "id": "claro-1834",
+      "source": "claro",
+      "company": "Claro Ecuador",
+      "title": "ANALISTA DE CRÉDITO",
+      "city": null,
+      "publishedAt": "2026-12-09",
+      "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1834",
+      "isIT": false,
+      "firstSeen": "2026-11-11"
+    },
+    {
       "id": "arca-1456917800",
       "source": "arca",
       "company": "Arca Continental",
@@ -1377,17 +1432,6 @@
       "firstSeen": "2026-11-24"
     },
     {
-      "id": "difare-pasante-de-inteligencia-de-negocios",
-      "source": "difare",
-      "company": "Difare",
-      "title": "PASANTE DE INTELIGENCIA DE NEGOCIOS",
-      "city": "GUAYAQUIL",
-      "publishedAt": null,
-      "url": "https://difare.evaluar.com/trabajo/pasante-de-inteligencia-de-negocios/",
-      "isIT": true,
-      "firstSeen": "2026-11-20"
-    },
-    {
       "id": "arca-1422820300",
       "source": "arca",
       "company": "Arca Continental",
@@ -1428,6 +1472,17 @@
       "city": "Guayaquil",
       "publishedAt": null,
       "url": "https://talentroom.ec/talent-public/portal/netlife/external/vacantes",
+      "isIT": false,
+      "firstSeen": "2026-11-18"
+    },
+    {
+      "id": "arca-1451819300",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "VENDEDOR BASE | CEDI LAGO AGRIO",
+      "city": null,
+      "publishedAt": "2026-11-18",
+      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-VENDEDOR-BASE-CEDI-LAGO-AGRIO-Dip-Lago/1451819300/",
       "isIT": false,
       "firstSeen": "2026-11-18"
     },
@@ -2070,6 +2125,17 @@
       "firstSeen": "2026-11-04"
     },
     {
+      "id": "arca-1447653800",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "Coordinador de Gobierno de Compras",
+      "city": null,
+      "publishedAt": "2026-11-04",
+      "url": "https://careers.arcacontal.com/job/PIC-Quito-Coordinador-de-Gobierno-de-Compras-1/1447653800/",
+      "isIT": false,
+      "firstSeen": "2026-11-04"
+    },
+    {
       "id": "netlife-ejecutivo-de-venta-cuenca-cuenca",
       "source": "netlife",
       "company": "Netlife",
@@ -2355,17 +2421,6 @@
       "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Base-de-datos-Operadora-de-Equipo-Pesado-Guayaquil/1358229557/",
       "isIT": false,
       "firstSeen": "2026-10-29"
-    },
-    {
-      "id": "arca-1445140400",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "SUPERVISOR DE BODEGA | GUAYAQUIL SUR",
-      "city": null,
-      "publishedAt": "2026-10-29",
-      "url": "https://careers.arcacontal.com/job/SUPERVISOR-DE-BODEGA-GUAYAQUIL-SUR/1445140400/",
-      "isIT": false,
-      "firstSeen": "2026-10-30"
     },
     {
       "id": "holcim-1376073157",
@@ -2972,17 +3027,6 @@
       "publishedAt": null,
       "url": "https://novaceroseleccion.hiringroom.com/jobs/get_vacancy/6ac3b3d692361d614354d2ce",
       "isIT": true,
-      "firstSeen": "2026-10-22"
-    },
-    {
-      "id": "novacero-6abfdfea38d0d028156dde64",
-      "source": "novacero",
-      "company": "Novacero",
-      "title": "PASANTE ADMINISTRATIVO/CONTABLE",
-      "city": "Guayaquil",
-      "publishedAt": null,
-      "url": "https://novaceroseleccion.hiringroom.com/jobs/get_vacancy/6abfdfea38d0d028156dde64",
-      "isIT": false,
       "firstSeen": "2026-10-22"
     },
     {
@@ -6458,6 +6502,18 @@
       "closedOn": "2026-11-25"
     },
     {
+      "id": "difare-pasante-de-inteligencia-de-negocios",
+      "source": "difare",
+      "company": "Difare",
+      "title": "PASANTE DE INTELIGENCIA DE NEGOCIOS",
+      "city": "GUAYAQUIL",
+      "publishedAt": null,
+      "url": "https://difare.evaluar.com/trabajo/pasante-de-inteligencia-de-negocios/",
+      "isIT": true,
+      "firstSeen": "2026-11-20",
+      "closedOn": "2026-12-10"
+    },
+    {
       "id": "nestle-1459448733",
       "source": "nestle",
       "company": "Nestlé Ecuador",
@@ -6681,18 +6737,6 @@
       "city": null,
       "publishedAt": "2026-11-18",
       "url": "https://careers.arcacontal.com/job/VENDEDOR-CEDI-AMBATO/1451754000/",
-      "isIT": false,
-      "firstSeen": "2026-11-18",
-      "closedOn": "2026-12-01"
-    },
-    {
-      "id": "arca-1451819300",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "VENDEDOR BASE | CEDI LAGO AGRIO",
-      "city": null,
-      "publishedAt": "2026-11-18",
-      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-VENDEDOR-BASE-CEDI-LAGO-AGRIO-Dip-Lago/1451819300/",
       "isIT": false,
       "firstSeen": "2026-11-18",
       "closedOn": "2026-12-01"
@@ -7694,18 +7738,6 @@
       "closedOn": "2026-11-14"
     },
     {
-      "id": "claro-1834",
-      "source": "claro",
-      "company": "Claro Ecuador",
-      "title": "ANALISTA DE CRÉDITO",
-      "city": null,
-      "publishedAt": "2026-11-10",
-      "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1834",
-      "isIT": false,
-      "firstSeen": "2026-11-11",
-      "closedOn": "2026-11-14"
-    },
-    {
       "id": "arca-1449653000",
       "source": "arca",
       "company": "Arca Continental",
@@ -8376,18 +8408,6 @@
       "isIT": false,
       "firstSeen": "2026-11-04",
       "closedOn": "2026-11-17"
-    },
-    {
-      "id": "arca-1447653800",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "Coordinador de Gobierno de Compras",
-      "city": null,
-      "publishedAt": "2026-11-04",
-      "url": "https://careers.arcacontal.com/job/PIC-Quito-Coordinador-de-Gobierno-de-Compras-1/1447653800/",
-      "isIT": false,
-      "firstSeen": "2026-11-04",
-      "closedOn": "2026-11-12"
     },
     {
       "id": "arca-1447857600",
@@ -9540,6 +9560,18 @@
       "isIT": false,
       "firstSeen": "2026-10-23",
       "closedOn": "2026-10-24"
+    },
+    {
+      "id": "novacero-6abfdfea38d0d028156dde64",
+      "source": "novacero",
+      "company": "Novacero",
+      "title": "PASANTE ADMINISTRATIVO/CONTABLE",
+      "city": "Guayaquil",
+      "publishedAt": null,
+      "url": "https://novaceroseleccion.hiringroom.com/jobs/get_vacancy/6abfdfea38d0d028156dde64",
+      "isIT": false,
+      "firstSeen": "2026-10-22",
+      "closedOn": "2026-12-10"
     },
     {
       "id": "novacero-6a4e8c32f384265010f1c761",

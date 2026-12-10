@@ -2,6 +2,52 @@
   "collectedSince": "2026-10-16",
   "jobs": [
     {
+      "id": "pichincha-1337418062",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "GERENTE TRANSVERSAL HABILITACION DE DATOS - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-10",
+      "url": "https://vacantes.pichincha.com/job/QUITO-GERENTE-TRANSVERSAL-HABILITACION-DE-DATOS-QUITO-QUIT-COE-DATOS/1337418062/",
+      "isIT": true,
+      "firstSeen": "2026-10-16"
+    },
+    {
+      "id": "pichincha-1337359262",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL OPERACIONES EMPRESAS - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-10",
+      "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-OPERACIONES-EMPRESAS-QUITO-QUIT-OPERACIONE/1337359262/",
+      "isIT": false,
+      "firstSeen": "2026-10-16"
+    },
+    {
+      "id": "bolivariano-6b199ef314027b213408df02",
+      "source": "bolivariano",
+      "institution": "Banco Bolivariano",
+      "title": "Cajero Bancario (Quito)",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://bancobolivariano.hiringroom.com/jobs/get_vacancy/6b199ef314027b213408df02",
+      "isIT": false,
+      "firstSeen": "2026-12-10"
+    },
+    {
+      "id": "bgr-6b19640e03ad460de816338b",
+      "source": "bgr",
+      "institution": "Banco General Rumiñahui",
+      "title": "Pasante Diseño Grafico y Producción en Multimedia",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6b19640e03ad460de816338b",
+      "isIT": false,
+      "firstSeen": "2026-12-10"
+    },
+    {
       "id": "pichincha-1334907762",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -24,6 +70,42 @@
       "url": "https://vacantes.pichincha.com/job/TENA-OFICIAL-COMERCIAL-Y-SERVICIOS-TENA-TENA-REGION-CEN/1332605362/",
       "isIT": false,
       "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "pichincha-1338940062",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "JEFE SISTEMATICA COMERCIAL - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-09",
+      "url": "https://vacantes.pichincha.com/job/QUITO-JEFE-SISTEMATICA-COMERCIAL-QUITO-QUIT-SISTEMATIC/1338940062/",
+      "isIT": false,
+      "firstSeen": "2026-12-10"
+    },
+    {
+      "id": "pichincha-1338934962",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "EJECUTIVO DE CREDITO - AG. ATAHUALPA IBARRA",
+      "province": "IMBABURA",
+      "city": "IBARRA",
+      "publishedAt": "2026-12-09",
+      "url": "https://vacantes.pichincha.com/job/IBARRA-EJECUTIVO-DE-CREDITO-AG_-ATAHUALPA-IBARRA-IBAR-ZONA-SIERR/1338934962/",
+      "isIT": false,
+      "firstSeen": "2026-12-10"
+    },
+    {
+      "id": "bancoguayaquil-3417",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-MATRIZ- EDIFICIO ANEXO-SEGURIDAD INTEGRAL-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-09",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3417",
+      "isIT": false,
+      "firstSeen": "2026-12-10"
     },
     {
       "id": "pichincha-1338125162",
@@ -100,11 +182,11 @@
       "id": "pichincha-1338903462",
       "source": "pichincha",
       "institution": "Banco Pichincha",
-      "title": "OFICIAL COMERCIAL Y SERVICIOS - CUENCA",
+      "title": "OFICIAL COMERCIAL Y SERVICIOS - HUAYNA CAPAC",
       "province": "AZUAY",
       "city": "CUENCA",
       "publishedAt": "2026-12-08",
-      "url": "https://vacantes.pichincha.com/job/CUENCA-OFICIAL-COMERCIAL-Y-SERVICIOS-CUENCA-CUEN-ZONA-AUSTR/1338903462/",
+      "url": "https://vacantes.pichincha.com/job/CUENCA-OFICIAL-COMERCIAL-Y-SERVICIOS-HUAYNA-CAPAC-CUEN-ZONA-AUSTR/1338903462/",
       "isIT": false,
       "firstSeen": "2026-12-08"
     },
@@ -548,17 +630,6 @@
       "city": "Naranjal",
       "publishedAt": null,
       "url": "https://luchacampesina.hiringroom.com/jobs/get_vacancy/6b075c54f9919326e7a40aae",
-      "isIT": false,
-      "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "lucha-campesina-6b0759d7f9919326e7a404fc",
-      "source": "lucha-campesina",
-      "institution": "Cooperativa Lucha Campesina",
-      "title": "Jefe de Marketing",
-      "city": "Cumanda",
-      "publishedAt": null,
-      "url": "https://luchacampesina.hiringroom.com/jobs/get_vacancy/6b0759d7f9919326e7a404fc",
       "isIT": false,
       "firstSeen": "2026-11-28"
     },
@@ -2235,6 +2306,18 @@
       "isIT": false,
       "firstSeen": "2026-12-01",
       "closedOn": "2026-12-01"
+    },
+    {
+      "id": "lucha-campesina-6b0759d7f9919326e7a404fc",
+      "source": "lucha-campesina",
+      "institution": "Cooperativa Lucha Campesina",
+      "title": "Jefe de Marketing",
+      "city": "Cumanda",
+      "publishedAt": null,
+      "url": "https://luchacampesina.hiringroom.com/jobs/get_vacancy/6b0759d7f9919326e7a404fc",
+      "isIT": false,
+      "firstSeen": "2026-11-28",
+      "closedOn": "2026-12-10"
     },
     {
       "id": "23-de-julio-6b06f88d5cadfeada4f31715",
@@ -4807,19 +4890,6 @@
       "closedOn": "2026-10-20"
     },
     {
-      "id": "pichincha-1337418062",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "GERENTE TRANSVERSAL HABILITACION DE DATOS - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-10-14",
-      "url": "https://vacantes.pichincha.com/job/QUITO-GERENTE-TRANSVERSAL-HABILITACION-DE-DATOS-QUITO-QUIT-COE-DATOS/1337418062/",
-      "isIT": true,
-      "firstSeen": "2026-10-16",
-      "closedOn": "2026-11-05"
-    },
-    {
       "id": "pichincha-1336434462",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -4922,19 +4992,6 @@
       "isIT": false,
       "firstSeen": "2026-10-16",
       "closedOn": "2026-11-02"
-    },
-    {
-      "id": "pichincha-1337359262",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "OFICIAL OPERACIONES EMPRESAS - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-10-12",
-      "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-OPERACIONES-EMPRESAS-QUITO-QUIT-OPERACIONE/1337359262/",
-      "isIT": false,
-      "firstSeen": "2026-10-16",
-      "closedOn": "2026-10-28"
     },
     {
       "id": "pichincha-1337350862",
