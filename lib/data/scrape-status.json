@@ -1,8 +1,8 @@
 {
   "platforms": {
     "Bancos": {
-      "lastRun": "2026-12-10",
-      "lastSuccess": "2026-12-10",
+      "lastRun": "2026-12-11",
+      "lastSuccess": "2026-12-11",
       "ok": true
     },
     "CACPECO": {
@@ -11,8 +11,8 @@
       "ok": true
     },
     "CELEC": {
-      "lastRun": "2026-12-10",
-      "lastSuccess": "2026-12-10",
+      "lastRun": "2026-12-11",
+      "lastSuccess": "2026-12-11",
       "ok": true
     },
     "CNT": {
@@ -21,9 +21,9 @@
       "ok": true
     },
     "Concursos": {
-      "lastRun": "2026-12-10",
+      "lastRun": "2026-12-11",
       "lastSuccess": "2026-12-10",
-      "ok": true
+      "ok": false
     },
     "Contratistas": {
       "lastRun": "2026-11-30",
@@ -51,23 +51,23 @@
       "ok": true
     },
     "Exterior": {
-      "lastRun": "2026-12-10",
-      "lastSuccess": "2026-12-10",
+      "lastRun": "2026-12-11",
+      "lastSuccess": "2026-12-11",
       "ok": true
     },
     "INEC": {
-      "lastRun": "2026-12-10",
-      "lastSuccess": "2026-12-10",
+      "lastRun": "2026-12-11",
+      "lastSuccess": "2026-12-11",
       "ok": true
     },
     "Petroecuador": {
-      "lastRun": "2026-12-10",
-      "lastSuccess": "2026-12-10",
+      "lastRun": "2026-12-11",
+      "lastSuccess": "2026-12-11",
       "ok": true
     },
     "Privadas": {
-      "lastRun": "2026-12-10",
-      "lastSuccess": "2026-12-10",
+      "lastRun": "2026-12-11",
+      "lastSuccess": "2026-12-11",
       "ok": true
     },
     "Remotas": {
@@ -76,13 +76,13 @@
       "ok": true
     },
     "Software": {
-      "lastRun": "2026-12-10",
-      "lastSuccess": "2026-12-10",
+      "lastRun": "2026-12-11",
+      "lastSuccess": "2026-12-11",
       "ok": true
     },
     "Visas": {
-      "lastRun": "2026-12-10",
-      "lastSuccess": "2026-12-10",
+      "lastRun": "2026-12-11",
+      "lastSuccess": "2026-12-11",
       "ok": true
     }
   },
@@ -93,7 +93,7 @@
     },
     "Tigo (ex Movistar)": {
       "since": "2026-12-09",
-      "runs": 3
+      "runs": 4
     }
   }
 }

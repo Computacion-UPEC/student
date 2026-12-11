@@ -2,6 +2,17 @@
   "collectedSince": "2026-10-22",
   "jobs": [
     {
+      "id": "nestle-1465287533",
+      "source": "nestle",
+      "company": "Nestlé Ecuador",
+      "title": "Analista de Resurtido",
+      "city": "Quito",
+      "publishedAt": "2026-12-11",
+      "url": "https://jobdetails.nestle.com/job/Quito-Analista-de-Resurtido-17-03-4574/1465287533/",
+      "isIT": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "difare-asistente-de-capital-humano-gye-2",
       "source": "difare",
       "company": "Difare",
@@ -44,6 +55,39 @@
       "url": "https://careers.arcacontal.com/job/PIC-Quito-Coordinador-de-Gobierno-de-Compras-1/1447653800/",
       "isIT": false,
       "firstSeen": "2026-11-04"
+    },
+    {
+      "id": "arca-1457550400",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "VENDEDOR JUNIOR | CEDI AMBATO",
+      "city": null,
+      "publishedAt": "2026-12-10",
+      "url": "https://careers.arcacontal.com/job/VENDEDOR-JUNIOR-CEDI-AMBATO/1457550400/",
+      "isIT": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "claro-1821",
+      "source": "claro",
+      "company": "Claro Ecuador",
+      "title": "EJECUTIVO DE CUENTAS CORPORATIVAS",
+      "city": null,
+      "publishedAt": "2026-12-10",
+      "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1821",
+      "isIT": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "claro-1814",
+      "source": "claro",
+      "company": "Claro Ecuador",
+      "title": "JEFE CENTRO DE ATENCIÓN AL CLIENTE",
+      "city": null,
+      "publishedAt": "2026-12-10",
+      "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1814",
+      "isIT": false,
+      "firstSeen": "2026-12-11"
     },
     {
       "id": "arca-1445140400",
@@ -211,28 +255,6 @@
       "firstSeen": "2026-12-08"
     },
     {
-      "id": "arca-1456304000",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "PREVENDEDOR ASESOR UNIVERSAL | CEDI LA TRONCAL",
-      "city": null,
-      "publishedAt": "2026-12-07",
-      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-ASESOR-UNIVERSAL-CEDI-LA-TRONCAL/1456304000/",
-      "isIT": false,
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "arca-1456302700",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "PREVENDEDOR AVANCE | GUAYAQUIL SUR",
-      "city": null,
-      "publishedAt": "2026-12-07",
-      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-AVANCE-GUAYAQUIL-SUR/1456302700/",
-      "isIT": false,
-      "firstSeen": "2026-12-08"
-    },
-    {
       "id": "arca-1456437600",
       "source": "arca",
       "company": "Arca Continental",
@@ -247,10 +269,10 @@
       "id": "nestle-1463956733",
       "source": "nestle",
       "company": "Nestlé Ecuador",
-      "title": "Sales Representative",
+      "title": "Representante de Ventas",
       "city": "Quito",
       "publishedAt": "2026-12-07",
-      "url": "https://jobdetails.nestle.com/job/Quito-Sales-Representative-17-03-4574/1463956733/",
+      "url": "https://jobdetails.nestle.com/job/Quito-Representante-de-Ventas-17-03-4574/1463956733/",
       "isIT": false,
       "firstSeen": "2026-12-08"
     },
@@ -361,17 +383,6 @@
       "city": "EC",
       "publishedAt": null,
       "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Base-de-Talento-Futuras-Vacantes-de-Auxiliar-de-Laboratorio-Planta/1379200957/",
-      "isIT": false,
-      "firstSeen": "2026-12-03"
-    },
-    {
-      "id": "arca-1455557500",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "PREVENDEDOR A. DESARROLLO | CEDI QUEVEDO",
-      "city": null,
-      "publishedAt": "2026-12-03",
-      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-A_-DESARROLLO-CEDI-QUEVEDO/1455557500/",
       "isIT": false,
       "firstSeen": "2026-12-03"
     },
@@ -761,6 +772,17 @@
       "firstSeen": "2026-12-02"
     },
     {
+      "id": "arca-1455235400",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "ANALISTA DE MAESTRO DE CLIENTES | QUITO CALDERÓN",
+      "city": null,
+      "publishedAt": "2026-12-02",
+      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-ANALISTA-DE-MAESTRO-DE-CLIENTES-QUITO-CALDER%C3%93N-00000/1455235400/",
+      "isIT": false,
+      "firstSeen": "2026-12-02"
+    },
+    {
       "id": "novacero-6b0d9c92d37cbcc8fad004cf",
       "source": "novacero",
       "company": "Novacero",
@@ -790,17 +812,6 @@
       "city": null,
       "publishedAt": "2026-12-01",
       "url": "https://careers.arcacontal.com/job/PREVENDEDOR-ASESOR-UNIVERSAL-GUAYAQUIL-SUR/1455017400/",
-      "isIT": false,
-      "firstSeen": "2026-12-02"
-    },
-    {
-      "id": "arca-1454708200",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "VENDEDOR RELEVO | CEDI SALINAS",
-      "city": null,
-      "publishedAt": "2026-12-01",
-      "url": "https://careers.arcacontal.com/job/SEL-Salinas-VENDEDOR-RELEVO-CEDI-SALINAS-Dip-Sali/1454708200/",
       "isIT": false,
       "firstSeen": "2026-12-02"
     },
@@ -1190,28 +1201,6 @@
       "firstSeen": "2026-11-26"
     },
     {
-      "id": "arca-1453747000",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "PREVENDEDOR | CEDI LATACUNGA",
-      "city": null,
-      "publishedAt": "2026-11-25",
-      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-CEDI-LATACUNGA/1453747000/",
-      "isIT": false,
-      "firstSeen": "2026-11-25"
-    },
-    {
-      "id": "holcim-1378289257",
-      "source": "holcim",
-      "company": "Holcim Ecuador",
-      "title": "Operador/a de Equipo Pesado (Cargadora Frontal) - Guayaquil",
-      "city": "Guayaquil",
-      "publishedAt": null,
-      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Operadora-de-Equipo-Pesado-%28Cargadora-Frontal%29-Guayaquil/1378289257/",
-      "isIT": false,
-      "firstSeen": "2026-11-24"
-    },
-    {
       "id": "novacero-6b04b054af6d6050ee6cb257",
       "source": "novacero",
       "company": "Novacero",
@@ -1520,17 +1509,6 @@
       "firstSeen": "2026-11-17"
     },
     {
-      "id": "arca-1441337200",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "ANALISTA DE NÓMINA | CEDI VALLE",
-      "city": null,
-      "publishedAt": "2026-11-17",
-      "url": "https://careers.arcacontal.com/job/PIC-Quito-ANALISTA-DE-N%C3%93MINA-CEDI-VALLE-Dip-Quit/1441337200/",
-      "isIT": false,
-      "firstSeen": "2026-10-23"
-    },
-    {
       "id": "arca-1451602700",
       "source": "arca",
       "company": "Arca Continental",
@@ -1806,6 +1784,17 @@
       "firstSeen": "2026-11-10"
     },
     {
+      "id": "arca-1449556900",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "ESTIBADOR | CEDI RIOBAMBA",
+      "city": null,
+      "publishedAt": "2026-11-10",
+      "url": "https://careers.arcacontal.com/job/ESTIBADOR-CEDI-RIOBAMBA/1449556900/",
+      "isIT": false,
+      "firstSeen": "2026-11-10"
+    },
+    {
       "id": "holcim-1377069957",
       "source": "holcim",
       "company": "Holcim Ecuador",
@@ -1868,17 +1857,6 @@
       "city": "QUITO",
       "publishedAt": null,
       "url": "https://difare.evaluar.com/trabajo/tecnico-para-seguridad-electronica-2/",
-      "isIT": false,
-      "firstSeen": "2026-11-06"
-    },
-    {
-      "id": "holcim-1376946257",
-      "source": "holcim",
-      "company": "Holcim Ecuador",
-      "title": "Pasante de Logística - Duran",
-      "city": "Duran, EC, 090150",
-      "publishedAt": null,
-      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Duran-Pasante-de-Log%C3%ADstica-Duran-090150/1376946257/",
       "isIT": false,
       "firstSeen": "2026-11-06"
     },
@@ -1989,6 +1967,17 @@
       "city": "Guayaquil",
       "publishedAt": null,
       "url": "https://talentroom.ec/talent-public/portal/netlife/external/vacantes",
+      "isIT": false,
+      "firstSeen": "2026-11-05"
+    },
+    {
+      "id": "arca-1448285900",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "PASANTE ESCUELA COMERCIAL | STAFF QUITO CALDERÓN",
+      "city": null,
+      "publishedAt": "2026-11-05",
+      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-PASANTE-ESCUELA-COMERCIAL-STAFF-QUITO-CALDER%C3%93N-00000/1448285900/",
       "isIT": false,
       "firstSeen": "2026-11-05"
     },
@@ -3297,17 +3286,6 @@
       "firstSeen": "2026-10-22"
     },
     {
-      "id": "holcim-1375133857",
-      "source": "holcim",
-      "company": "Holcim Ecuador",
-      "title": "Pasante de Control de Calidad - Guayaquil",
-      "city": "Guayaquil",
-      "publishedAt": null,
-      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Guayaquil-Pasante-de-Control-de-Calidad-Guayaquil-G-90902/1375133857/",
-      "isIT": false,
-      "firstSeen": "2026-10-22"
-    },
-    {
       "id": "holcim-1351295757",
       "source": "holcim",
       "company": "Holcim Ecuador",
@@ -3326,17 +3304,6 @@
       "city": "Guayaquil",
       "publishedAt": null,
       "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Guayaquil-T%C3%A9cnicoa-de-Mantenimiento-El%C3%A9ctrico-Guayaquil-G-90902/1371162257/",
-      "isIT": false,
-      "firstSeen": "2026-10-22"
-    },
-    {
-      "id": "difare-evaluacion-auxiliar-de-farmacias-manabi-5",
-      "source": "difare",
-      "company": "Difare",
-      "title": "EVALUACIÓN AUXILIAR DE FARMACIAS MANABI",
-      "city": "MANABI",
-      "publishedAt": null,
-      "url": "https://difare.evaluar.com/trabajo/evaluacion-auxiliar-de-farmacias-manabi-5/",
       "isIT": false,
       "firstSeen": "2026-10-22"
     },
@@ -3587,6 +3554,17 @@
       "url": "https://empleo.elrosado.com/Postulante/frmAplicacionSociedad",
       "isIT": false,
       "firstSeen": "2026-11-02"
+    },
+    {
+      "id": "arca-1435623200",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "ENTRENADOR COMERCIAL | CEDI QUITO VALLE",
+      "city": null,
+      "publishedAt": "2026-10-01",
+      "url": "https://careers.arcacontal.com/job/PIC-Quito-ENTRENADOR-COMERCIAL-CEDI-QUITO-VALLE-Dip-Quit/1435623200/",
+      "isIT": false,
+      "firstSeen": "2026-12-11"
     },
     {
       "id": "puntonet-8481905",
@@ -5550,6 +5528,30 @@
       "closedOn": "2026-12-09"
     },
     {
+      "id": "arca-1456304000",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "PREVENDEDOR ASESOR UNIVERSAL | CEDI LA TRONCAL",
+      "city": null,
+      "publishedAt": "2026-12-07",
+      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-ASESOR-UNIVERSAL-CEDI-LA-TRONCAL/1456304000/",
+      "isIT": false,
+      "firstSeen": "2026-12-08",
+      "closedOn": "2026-12-11"
+    },
+    {
+      "id": "arca-1456302700",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "PREVENDEDOR AVANCE | GUAYAQUIL SUR",
+      "city": null,
+      "publishedAt": "2026-12-07",
+      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-AVANCE-GUAYAQUIL-SUR/1456302700/",
+      "isIT": false,
+      "firstSeen": "2026-12-08",
+      "closedOn": "2026-12-11"
+    },
+    {
       "id": "arca-1456588300",
       "source": "arca",
       "company": "Arca Continental",
@@ -5658,6 +5660,18 @@
       "closedOn": "2026-12-04"
     },
     {
+      "id": "arca-1455557500",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "PREVENDEDOR A. DESARROLLO | CEDI QUEVEDO",
+      "city": null,
+      "publishedAt": "2026-12-03",
+      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-A_-DESARROLLO-CEDI-QUEVEDO/1455557500/",
+      "isIT": false,
+      "firstSeen": "2026-12-03",
+      "closedOn": "2026-12-11"
+    },
+    {
       "id": "arca-1455761300",
       "source": "arca",
       "company": "Arca Continental",
@@ -5730,18 +5744,6 @@
       "closedOn": "2026-12-04"
     },
     {
-      "id": "arca-1455235400",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "ANALISTA DE MAESTRO DE CLIENTES | QUITO CALDERÓN",
-      "city": null,
-      "publishedAt": "2026-12-02",
-      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-ANALISTA-DE-MAESTRO-DE-CLIENTES-QUITO-CALDER%C3%93N-00000/1455235400/",
-      "isIT": false,
-      "firstSeen": "2026-12-02",
-      "closedOn": "2026-12-10"
-    },
-    {
       "id": "pronaca-27239",
       "source": "pronaca",
       "company": "Pronaca",
@@ -5812,6 +5814,18 @@
       "isIT": false,
       "firstSeen": "2026-12-03",
       "closedOn": "2026-12-04"
+    },
+    {
+      "id": "arca-1454708200",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "VENDEDOR RELEVO | CEDI SALINAS",
+      "city": null,
+      "publishedAt": "2026-12-01",
+      "url": "https://careers.arcacontal.com/job/SEL-Salinas-VENDEDOR-RELEVO-CEDI-SALINAS-Dip-Sali/1454708200/",
+      "isIT": false,
+      "firstSeen": "2026-12-02",
+      "closedOn": "2026-12-11"
     },
     {
       "id": "pronaca-27208",
@@ -6210,6 +6224,18 @@
       "closedOn": "2026-11-26"
     },
     {
+      "id": "arca-1453747000",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "PREVENDEDOR | CEDI LATACUNGA",
+      "city": null,
+      "publishedAt": "2026-11-25",
+      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-CEDI-LATACUNGA/1453747000/",
+      "isIT": false,
+      "firstSeen": "2026-11-25",
+      "closedOn": "2026-12-11"
+    },
+    {
       "id": "arca-1453775600",
       "source": "arca",
       "company": "Arca Continental",
@@ -6316,6 +6342,18 @@
       "isIT": false,
       "firstSeen": "2026-11-25",
       "closedOn": "2026-11-26"
+    },
+    {
+      "id": "holcim-1378289257",
+      "source": "holcim",
+      "company": "Holcim Ecuador",
+      "title": "Operador/a de Equipo Pesado (Cargadora Frontal) - Guayaquil",
+      "city": "Guayaquil",
+      "publishedAt": null,
+      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Operadora-de-Equipo-Pesado-%28Cargadora-Frontal%29-Guayaquil/1378289257/",
+      "isIT": false,
+      "firstSeen": "2026-11-24",
+      "closedOn": "2026-12-11"
     },
     {
       "id": "arca-1453578600",
@@ -6820,6 +6858,18 @@
       "isIT": false,
       "firstSeen": "2026-11-17",
       "closedOn": "2026-11-18"
+    },
+    {
+      "id": "arca-1441337200",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "ANALISTA DE NÓMINA | CEDI VALLE",
+      "city": null,
+      "publishedAt": "2026-11-17",
+      "url": "https://careers.arcacontal.com/job/PIC-Quito-ANALISTA-DE-N%C3%93MINA-CEDI-VALLE-Dip-Quit/1441337200/",
+      "isIT": false,
+      "firstSeen": "2026-10-23",
+      "closedOn": "2026-12-11"
     },
     {
       "id": "difare-especialista-de-e-commerce-y-omnicanalidad-guayaquil",
@@ -7674,18 +7724,6 @@
       "closedOn": "2026-11-28"
     },
     {
-      "id": "arca-1449556900",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "ESTIBADOR | CEDI RIOBAMBA",
-      "city": null,
-      "publishedAt": "2026-11-10",
-      "url": "https://careers.arcacontal.com/job/ESTIBADOR-CEDI-RIOBAMBA/1449556900/",
-      "isIT": false,
-      "firstSeen": "2026-11-10",
-      "closedOn": "2026-11-21"
-    },
-    {
       "id": "unilever-99469988832",
       "source": "unilever",
       "company": "Unilever",
@@ -8010,6 +8048,18 @@
       "closedOn": "2026-11-13"
     },
     {
+      "id": "holcim-1376946257",
+      "source": "holcim",
+      "company": "Holcim Ecuador",
+      "title": "Pasante de Logística - Duran",
+      "city": "Duran, EC, 090150",
+      "publishedAt": null,
+      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Duran-Pasante-de-Log%C3%ADstica-Duran-090150/1376946257/",
+      "isIT": false,
+      "firstSeen": "2026-11-06",
+      "closedOn": "2026-12-11"
+    },
+    {
       "id": "holcim-1376941057",
       "source": "holcim",
       "company": "Holcim Ecuador",
@@ -8224,18 +8274,6 @@
       "isIT": false,
       "firstSeen": "2026-11-05",
       "closedOn": "2026-11-18"
-    },
-    {
-      "id": "arca-1448285900",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "PASANTE ESCUELA COMERCIAL | STAFF QUITO CALDERÓN",
-      "city": null,
-      "publishedAt": "2026-11-05",
-      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-PASANTE-ESCUELA-COMERCIAL-STAFF-QUITO-CALDER%C3%93N-00000/1448285900/",
-      "isIT": false,
-      "firstSeen": "2026-11-05",
-      "closedOn": "2026-11-13"
     },
     {
       "id": "arca-1448382000",
@@ -9568,6 +9606,30 @@
       "isIT": false,
       "firstSeen": "2026-10-23",
       "closedOn": "2026-10-24"
+    },
+    {
+      "id": "holcim-1375133857",
+      "source": "holcim",
+      "company": "Holcim Ecuador",
+      "title": "Pasante de Control de Calidad - Guayaquil",
+      "city": "Guayaquil",
+      "publishedAt": null,
+      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Guayaquil-Pasante-de-Control-de-Calidad-Guayaquil-G-90902/1375133857/",
+      "isIT": false,
+      "firstSeen": "2026-10-22",
+      "closedOn": "2026-12-11"
+    },
+    {
+      "id": "difare-evaluacion-auxiliar-de-farmacias-manabi-5",
+      "source": "difare",
+      "company": "Difare",
+      "title": "EVALUACIÓN AUXILIAR DE FARMACIAS MANABI",
+      "city": "MANABI",
+      "publishedAt": null,
+      "url": "https://difare.evaluar.com/trabajo/evaluacion-auxiliar-de-farmacias-manabi-5/",
+      "isIT": false,
+      "firstSeen": "2026-10-22",
+      "closedOn": "2026-12-11"
     },
     {
       "id": "novacero-6abfdfea38d0d028156dde64",

@@ -2,6 +2,30 @@
   "source": "https://www.celec.gob.ec",
   "calls": [
     {
+      "unit": "Coca Codo Sinclair",
+      "role": "Convocatoria para vinculación de talento humano",
+      "eligibility": "No aplica",
+      "publishedAt": "2026-12-10",
+      "closesAt": "2026-12-11",
+      "url": "https://www.celec.gob.ec/cocacodo/wp-content/uploads/2026/12/CONVOCATORIA_PROCESOS_QUITO.pdf"
+    },
+    {
+      "unit": "Coca Codo Sinclair",
+      "role": "Convocatoria para vinculación de talento humano",
+      "eligibility": "Directa (Computación/Sistemas/TI)",
+      "publishedAt": "2026-12-10",
+      "closesAt": "2026-12-14",
+      "url": "https://www.celec.gob.ec/cocacodo/wp-content/uploads/2026/12/CONVOCATORIA_PROCESOS_AMAZONICOS.pdf"
+    },
+    {
+      "unit": "Electroguayas",
+      "role": "CONVOCATORIA PROCESO DE SELECCIÓN SIMPLE ELECTROGUAYAS",
+      "eligibility": "Sin requisitos legibles - revisar",
+      "publishedAt": "2026-12-10",
+      "closesAt": null,
+      "url": "https://www.celec.gob.ec/electroguayas/noticias/convocatoria-proceso-de-seleccion-simple-electroguayas/"
+    },
+    {
       "unit": "Termogas Machala",
       "role": "Especialista de Telecomunicaciones Sistema Nacional Interconectado",
       "eligibility": "Directa (Computación/Sistemas/TI)",
@@ -64,14 +88,6 @@
       "publishedAt": "2026-12-02",
       "closesAt": "2026-12-03",
       "url": "https://www.celec.gob.ec/celecsur/wp-content/uploads/2026/12/8-CONVOCATORIA-ESPECIALISTA-DE-ADQUISICIONES2.pdf"
-    },
-    {
-      "unit": "Electroguayas",
-      "role": "CONVOCATORIA PROCESO DE SELECCIÓN SIMPLE ELECTROGUAYAS",
-      "eligibility": "Sin requisitos legibles - revisar",
-      "publishedAt": "2026-12-02",
-      "closesAt": null,
-      "url": "https://www.celec.gob.ec/electroguayas/noticias/convocatoria-proceso-de-seleccion-simple-electroguayas/"
     },
     {
       "unit": "Termopichincha",

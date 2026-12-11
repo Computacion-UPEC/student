@@ -195,28 +195,6 @@
       "firstSeen": "2026-11-20"
     },
     {
-      "id": "greenhouse-affirm-8201471003",
-      "company": "Affirm",
-      "title": "Software Engineer I, Backend (Streaming Infra)",
-      "location": "Remote Canada",
-      "route": "patrocinio",
-      "canadaLmia": 5,
-      "publishedAt": "2026-11-20",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8201471003",
-      "firstSeen": "2026-11-21"
-    },
-    {
-      "id": "greenhouse-affirm-8196691003",
-      "company": "Affirm",
-      "title": "Software Engineer I, Fullstack (Disputes Platform)",
-      "location": "Remote Canada",
-      "route": "patrocinio",
-      "canadaLmia": 5,
-      "publishedAt": "2026-11-20",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8196691003",
-      "firstSeen": "2026-11-21"
-    },
-    {
       "id": "ashby-supabase-463d8cd7-3092-44eb-b80e-8d21008e569e",
       "company": "Supabase",
       "title": "Storage Platform Engineer",
@@ -583,16 +561,6 @@
       "firstSeen": "2026-11-05"
     },
     {
-      "id": "ashby-supabase-6f7656fc-9983-48be-bbd3-8b40e0e3027a",
-      "company": "Supabase",
-      "title": "Container Engineer",
-      "location": "Remote, Global",
-      "route": "remoto",
-      "publishedAt": "2026-10-26",
-      "url": "https://jobs.ashbyhq.com/supabase/6f7656fc-9983-48be-bbd3-8b40e0e3027a",
-      "firstSeen": "2026-11-05"
-    },
-    {
       "id": "ashby-supabase-950e8ffc-79a5-4626-b1dd-115fcbcddad0",
       "company": "Supabase",
       "title": "Data API Engineer",
@@ -674,17 +642,6 @@
       "route": "remoto",
       "publishedAt": "2026-10-15",
       "url": "https://jobs.ashbyhq.com/supabase/ed6cedb1-b9bf-4609-ac5c-c75c33b31bf3",
-      "firstSeen": "2026-11-05"
-    },
-    {
-      "id": "greenhouse-affirm-8017342003",
-      "company": "Affirm",
-      "title": "Software Engineer I, Fullstack (Search)",
-      "location": "Remote Canada",
-      "route": "patrocinio",
-      "canadaLmia": 5,
-      "publishedAt": "2026-10-15",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8017342003",
       "firstSeen": "2026-11-05"
     },
     {
@@ -1811,16 +1768,6 @@
       "firstSeen": "2026-11-05"
     },
     {
-      "id": "greenhouse-canonical-3880952",
-      "company": "Canonical",
-      "title": "Staff Software Engineer for Identity Management (Go/Golang)",
-      "location": "Home Based - Americas; Home based - EMEA",
-      "route": "remoto",
-      "publishedAt": "2022-07-13",
-      "url": "https://job-boards.greenhouse.io/canonical/jobs/3880952",
-      "firstSeen": "2026-11-05"
-    },
-    {
       "id": "greenhouse-canonical-4272811",
       "company": "Canonical",
       "title": "Software Engineer - Ubuntu Server Certification",
@@ -2062,6 +2009,30 @@
       "closedOn": "2026-11-26"
     },
     {
+      "id": "greenhouse-affirm-8201471003",
+      "company": "Affirm",
+      "title": "Software Engineer I, Backend (Streaming Infra)",
+      "location": "Remote Canada",
+      "route": "patrocinio",
+      "canadaLmia": 5,
+      "publishedAt": "2026-11-20",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8201471003",
+      "firstSeen": "2026-11-21",
+      "closedOn": "2026-12-11"
+    },
+    {
+      "id": "greenhouse-affirm-8196691003",
+      "company": "Affirm",
+      "title": "Software Engineer I, Fullstack (Disputes Platform)",
+      "location": "Remote Canada",
+      "route": "patrocinio",
+      "canadaLmia": 5,
+      "publishedAt": "2026-11-20",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8196691003",
+      "firstSeen": "2026-11-21",
+      "closedOn": "2026-12-11"
+    },
+    {
       "id": "ashby-supabase-2184cfbd-927e-4d3c-b34a-f2301d3e8281",
       "company": "Supabase",
       "title": "Software Engineer - Postgres Tooling",
@@ -2156,6 +2127,17 @@
       "closedOn": "2026-12-10"
     },
     {
+      "id": "ashby-supabase-6f7656fc-9983-48be-bbd3-8b40e0e3027a",
+      "company": "Supabase",
+      "title": "Container Engineer",
+      "location": "Remote, Global",
+      "route": "remoto",
+      "publishedAt": "2026-10-26",
+      "url": "https://jobs.ashbyhq.com/supabase/6f7656fc-9983-48be-bbd3-8b40e0e3027a",
+      "firstSeen": "2026-11-05",
+      "closedOn": "2026-12-11"
+    },
+    {
       "id": "ashby-supabase-9f2ba0b2-6d3b-43ea-990f-5b4bf3930520",
       "company": "Supabase",
       "title": "Software Engineer - Storage",
@@ -2201,6 +2183,18 @@
       "url": "https://job-boards.greenhouse.io/affirm/jobs/8017509003",
       "firstSeen": "2026-11-05",
       "closedOn": "2026-11-06"
+    },
+    {
+      "id": "greenhouse-affirm-8017342003",
+      "company": "Affirm",
+      "title": "Software Engineer I, Fullstack (Search)",
+      "location": "Remote Canada",
+      "route": "patrocinio",
+      "canadaLmia": 5,
+      "publishedAt": "2026-10-15",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8017342003",
+      "firstSeen": "2026-11-05",
+      "closedOn": "2026-12-11"
     },
     {
       "id": "greenhouse-affirm-7981725003",
@@ -2709,6 +2703,17 @@
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6865698002",
       "firstSeen": "2026-11-05",
       "closedOn": "2026-11-18"
+    },
+    {
+      "id": "greenhouse-canonical-3880952",
+      "company": "Canonical",
+      "title": "Staff Software Engineer for Identity Management (Go/Golang)",
+      "location": "Home Based - Americas; Home based - EMEA",
+      "route": "remoto",
+      "publishedAt": "2022-07-13",
+      "url": "https://job-boards.greenhouse.io/canonical/jobs/3880952",
+      "firstSeen": "2026-11-05",
+      "closedOn": "2026-12-11"
     }
   ]
 }
