@@ -13,6 +13,39 @@
       "firstSeen": "2026-12-11"
     },
     {
+      "id": "arca-1449556900",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "ESTIBADOR | CEDI RIOBAMBA",
+      "city": null,
+      "publishedAt": "2026-12-11",
+      "url": "https://careers.arcacontal.com/job/ESTIBADOR-CEDI-RIOBAMBA/1449556900/",
+      "isIT": false,
+      "firstSeen": "2026-11-10"
+    },
+    {
+      "id": "arca-1448285900",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "PASANTE ESCUELA COMERCIAL | STAFF QUITO CALDERÓN",
+      "city": null,
+      "publishedAt": "2026-12-11",
+      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-PASANTE-ESCUELA-COMERCIAL-STAFF-QUITO-CALDER%C3%93N-00000/1448285900/",
+      "isIT": false,
+      "firstSeen": "2026-11-05"
+    },
+    {
+      "id": "arca-1435623200",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "ENTRENADOR COMERCIAL | CEDI QUITO VALLE",
+      "city": null,
+      "publishedAt": "2026-12-11",
+      "url": "https://careers.arcacontal.com/job/PIC-Quito-ENTRENADOR-COMERCIAL-CEDI-QUITO-VALLE-Dip-Quit/1435623200/",
+      "isIT": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "difare-asistente-de-capital-humano-gye-2",
       "source": "difare",
       "company": "Difare",
@@ -297,28 +330,6 @@
       "url": "https://talentroom.ec/talent-public/portal/netlife/external/vacantes",
       "isIT": false,
       "firstSeen": "2026-12-06"
-    },
-    {
-      "id": "tigo-R136119",
-      "source": "tigo",
-      "company": "Tigo (ex Movistar)",
-      "title": "Especialista Seguridad de la Información",
-      "city": "Quito",
-      "publishedAt": "2026-12-04",
-      "url": "https://tigo.wd103.myworkdayjobs.com/tigocareers/job/Quito/Especialista-Seguridad-de-la-Informacin_R136119",
-      "isIT": true,
-      "firstSeen": "2026-12-07"
-    },
-    {
-      "id": "tigo-R136116",
-      "source": "tigo",
-      "company": "Tigo (ex Movistar)",
-      "title": "Supervisor Telemarketing",
-      "city": "Quito",
-      "publishedAt": "2026-12-04",
-      "url": "https://tigo.wd103.myworkdayjobs.com/tigocareers/job/Quito/Supervisor-Telemarketing_R136116",
-      "isIT": false,
-      "firstSeen": "2026-12-07"
     },
     {
       "id": "tigo-R136194",
@@ -1784,17 +1795,6 @@
       "firstSeen": "2026-11-10"
     },
     {
-      "id": "arca-1449556900",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "ESTIBADOR | CEDI RIOBAMBA",
-      "city": null,
-      "publishedAt": "2026-11-10",
-      "url": "https://careers.arcacontal.com/job/ESTIBADOR-CEDI-RIOBAMBA/1449556900/",
-      "isIT": false,
-      "firstSeen": "2026-11-10"
-    },
-    {
       "id": "holcim-1377069957",
       "source": "holcim",
       "company": "Holcim Ecuador",
@@ -1967,17 +1967,6 @@
       "city": "Guayaquil",
       "publishedAt": null,
       "url": "https://talentroom.ec/talent-public/portal/netlife/external/vacantes",
-      "isIT": false,
-      "firstSeen": "2026-11-05"
-    },
-    {
-      "id": "arca-1448285900",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "PASANTE ESCUELA COMERCIAL | STAFF QUITO CALDERÓN",
-      "city": null,
-      "publishedAt": "2026-11-05",
-      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-PASANTE-ESCUELA-COMERCIAL-STAFF-QUITO-CALDER%C3%93N-00000/1448285900/",
       "isIT": false,
       "firstSeen": "2026-11-05"
     },
@@ -3554,17 +3543,6 @@
       "url": "https://empleo.elrosado.com/Postulante/frmAplicacionSociedad",
       "isIT": false,
       "firstSeen": "2026-11-02"
-    },
-    {
-      "id": "arca-1435623200",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "ENTRENADOR COMERCIAL | CEDI QUITO VALLE",
-      "city": null,
-      "publishedAt": "2026-10-01",
-      "url": "https://careers.arcacontal.com/job/PIC-Quito-ENTRENADOR-COMERCIAL-CEDI-QUITO-VALLE-Dip-Quit/1435623200/",
-      "isIT": false,
-      "firstSeen": "2026-12-11"
     },
     {
       "id": "puntonet-8481905",
@@ -5610,6 +5588,30 @@
       "isIT": false,
       "firstSeen": "2026-12-05",
       "closedOn": "2026-12-09"
+    },
+    {
+      "id": "tigo-R136119",
+      "source": "tigo",
+      "company": "Tigo (ex Movistar)",
+      "title": "Especialista Seguridad de la Información",
+      "city": "Quito",
+      "publishedAt": "2026-12-04",
+      "url": "https://tigo.wd103.myworkdayjobs.com/tigocareers/job/Quito/Especialista-Seguridad-de-la-Informacin_R136119",
+      "isIT": true,
+      "firstSeen": "2026-12-07",
+      "closedOn": "2026-12-11"
+    },
+    {
+      "id": "tigo-R136116",
+      "source": "tigo",
+      "company": "Tigo (ex Movistar)",
+      "title": "Supervisor Telemarketing",
+      "city": "Quito",
+      "publishedAt": "2026-12-04",
+      "url": "https://tigo.wd103.myworkdayjobs.com/tigocareers/job/Quito/Supervisor-Telemarketing_R136116",
+      "isIT": false,
+      "firstSeen": "2026-12-07",
+      "closedOn": "2026-12-11"
     },
     {
       "id": "arca-1455890900",

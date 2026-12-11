@@ -90,10 +90,6 @@
     "Netlife": {
       "since": "2026-12-09",
       "runs": 1
-    },
-    "Tigo (ex Movistar)": {
-      "since": "2026-12-09",
-      "runs": 4
     }
   }
 }
