@@ -1,8 +1,8 @@
 {
   "platforms": {
     "Bancos": {
-      "lastRun": "2026-12-11",
-      "lastSuccess": "2026-12-11",
+      "lastRun": "2026-12-12",
+      "lastSuccess": "2026-12-12",
       "ok": true
     },
     "CACPECO": {
@@ -11,8 +11,8 @@
       "ok": true
     },
     "CELEC": {
-      "lastRun": "2026-12-11",
-      "lastSuccess": "2026-12-11",
+      "lastRun": "2026-12-12",
+      "lastSuccess": "2026-12-12",
       "ok": true
     },
     "CNT": {
@@ -21,7 +21,7 @@
       "ok": true
     },
     "Concursos": {
-      "lastRun": "2026-12-11",
+      "lastRun": "2026-12-12",
       "lastSuccess": "2026-12-10",
       "ok": false
     },
@@ -51,23 +51,23 @@
       "ok": true
     },
     "Exterior": {
-      "lastRun": "2026-12-11",
-      "lastSuccess": "2026-12-11",
+      "lastRun": "2026-12-12",
+      "lastSuccess": "2026-12-12",
       "ok": true
     },
     "INEC": {
-      "lastRun": "2026-12-11",
-      "lastSuccess": "2026-12-11",
+      "lastRun": "2026-12-12",
+      "lastSuccess": "2026-12-12",
       "ok": true
     },
     "Petroecuador": {
-      "lastRun": "2026-12-11",
-      "lastSuccess": "2026-12-11",
+      "lastRun": "2026-12-12",
+      "lastSuccess": "2026-12-12",
       "ok": true
     },
     "Privadas": {
-      "lastRun": "2026-12-11",
-      "lastSuccess": "2026-12-11",
+      "lastRun": "2026-12-12",
+      "lastSuccess": "2026-12-12",
       "ok": true
     },
     "Remotas": {
@@ -76,19 +76,23 @@
       "ok": true
     },
     "Software": {
-      "lastRun": "2026-12-11",
-      "lastSuccess": "2026-12-11",
+      "lastRun": "2026-12-12",
+      "lastSuccess": "2026-12-12",
       "ok": true
     },
     "Visas": {
-      "lastRun": "2026-12-11",
-      "lastSuccess": "2026-12-11",
+      "lastRun": "2026-12-12",
+      "lastSuccess": "2026-12-12",
       "ok": true
     }
   },
   "failing": {
     "Netlife": {
       "since": "2026-12-09",
+      "runs": 1
+    },
+    "Tigo (ex Movistar)": {
+      "since": "2026-12-12",
       "runs": 1
     }
   }

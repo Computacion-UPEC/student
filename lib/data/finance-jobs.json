@@ -2,6 +2,52 @@
   "collectedSince": "2026-10-16",
   "jobs": [
     {
+      "id": "pichincha-1337185762",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "JEFE COMERCIAL Y SERVICIOS - RIOBAMBA",
+      "province": "CHIMBORAZO",
+      "city": "RIOBAMBA",
+      "publishedAt": "2026-12-12",
+      "url": "https://vacantes.pichincha.com/job/RIOBAMBA-JEFE-COMERCIAL-Y-SERVICIOS-RIOBAMBA-RIOB-ZONA-SUR-O/1337185762/",
+      "isIT": false,
+      "firstSeen": "2026-10-16"
+    },
+    {
+      "id": "pichincha-1335371762",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "JEFE SISTEMAS SEGURIDAD IOTS - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-12",
+      "url": "https://vacantes.pichincha.com/job/QUITO-JEFE-SISTEMAS-SEGURIDAD-IOTS-QUITO-QUIT-SEGURIDAD/1335371762/",
+      "isIT": true,
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "pagueya-6b1c745b8622bf00b2d1e966",
+      "source": "pagueya",
+      "institution": "Pague Ya (Grupo Pichincha)",
+      "title": "ESCUELA CALL CENTER - DICIEMBRE 2026",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://pagueya.hiringroom.com/jobs/get_vacancy/6b1c745b8622bf00b2d1e966",
+      "isIT": false,
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "bce-6b1c7fd98622bf00b2d1ff6c",
+      "source": "bce",
+      "institution": "Banco Central del Ecuador",
+      "title": "ESPECIALISTA DE BIBLIOTECA",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://bancocentraldelecuador.hiringroom.com/jobs/get_vacancy/6b1c7fd98622bf00b2d1ff6c",
+      "isIT": false,
+      "firstSeen": "2026-12-12"
+    },
+    {
       "id": "bolivariano-6b1ab9562bcd372699780cb2",
       "source": "bolivariano",
       "institution": "Banco Bolivariano",
@@ -11,6 +57,30 @@
       "url": "https://bancobolivariano.hiringroom.com/jobs/get_vacancy/6b1ab9562bcd372699780cb2",
       "isIT": false,
       "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "pichincha-1338989762",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL NEGOCIOS REMEDIAL - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-11",
+      "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-NEGOCIOS-REMEDIAL-QUITO-QUIT-CREDITO-RE/1338989762/",
+      "isIT": false,
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "pichincha-1338988562",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ADMINISTRADOR COMERCIAL - AG. RIOBAMBA",
+      "province": "CHIMBORAZO",
+      "city": "RIOBAMBA",
+      "publishedAt": "2026-12-11",
+      "url": "https://vacantes.pichincha.com/job/RIOBAMBA-ADMINISTRADOR-COMERCIAL-AG_-RIOBAMBA-RIOB-ZONA-SUR-O/1338988562/",
+      "isIT": false,
+      "firstSeen": "2026-12-12"
     },
     {
       "id": "pichincha-1337418062",
@@ -238,18 +308,6 @@
       "firstSeen": "2026-12-08"
     },
     {
-      "id": "pichincha-1338903562",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "GESTOR BANCARIO DIGITAL - PUYO",
-      "province": "PASTAZA",
-      "city": "PASTAZA",
-      "publishedAt": "2026-12-08",
-      "url": "https://vacantes.pichincha.com/job/PASTAZA-GESTOR-BANCARIO-DIGITAL-PUYO-PUYO-ZONA-CENTR/1338903562/",
-      "isIT": false,
-      "firstSeen": "2026-12-08"
-    },
-    {
       "id": "pichincha-1338904862",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -270,18 +328,6 @@
       "city": "GUAYAQUIL",
       "publishedAt": "2026-12-08",
       "url": "https://vacantes.pichincha.com/job/GUAYAQUIL-ANALISTA-OPERACIONES-TALENTO-HUMANO-GUAY-SERVICIOS/1338909662/",
-      "isIT": false,
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "pichincha-1338903462",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "OFICIAL COMERCIAL Y SERVICIOS - HUAYNA CAPAC",
-      "province": "AZUAY",
-      "city": "CUENCA",
-      "publishedAt": "2026-12-08",
-      "url": "https://vacantes.pichincha.com/job/CUENCA-OFICIAL-COMERCIAL-Y-SERVICIOS-HUAYNA-CAPAC-CUEN-ZONA-AUSTR/1338903462/",
       "isIT": false,
       "firstSeen": "2026-12-08"
     },
@@ -637,18 +683,6 @@
       "firstSeen": "2026-12-01"
     },
     {
-      "id": "pichincha-1338632562",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "LIDER AUDIENCIAS Y MEDIOS - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-28",
-      "url": "https://vacantes.pichincha.com/job/QUITO-LIDER-AUDIENCIAS-Y-MEDIOS-QUITO-QUIT-CELULA-ADT/1338632562/",
-      "isIT": false,
-      "firstSeen": "2026-11-28"
-    },
-    {
       "id": "sanfra-6b0a119c6a2cc728647c57da",
       "source": "sanfra",
       "institution": "Cooperativa San Francisco",
@@ -733,17 +767,6 @@
       "city": "Guayaquil",
       "publishedAt": null,
       "url": "https://bancobolivariano.hiringroom.com/jobs/get_vacancy/6afc86e3c1b405003e39d99c",
-      "isIT": false,
-      "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "bolivariano-6af225a3534a2d9c44f3bb01",
-      "source": "bolivariano",
-      "institution": "Banco Bolivariano",
-      "title": "Pasante de Estructuras y Parámetros",
-      "city": "Guayaquil",
-      "publishedAt": null,
-      "url": "https://bancobolivariano.hiringroom.com/jobs/get_vacancy/6af225a3534a2d9c44f3bb01",
       "isIT": false,
       "firstSeen": "2026-11-28"
     },
@@ -876,17 +899,6 @@
       "city": "Guayaquil",
       "publishedAt": null,
       "url": "https://bancobolivariano.hiringroom.com/jobs/get_vacancy/6aa30bfb5a4dddc7340d92a0",
-      "isIT": false,
-      "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "bolivariano-6a9ec83e7d6d64fcff747f2c",
-      "source": "bolivariano",
-      "institution": "Banco Bolivariano",
-      "title": "Escuela de Caja - Quito",
-      "city": "Quito",
-      "publishedAt": null,
-      "url": "https://bancobolivariano.hiringroom.com/jobs/get_vacancy/6a9ec83e7d6d64fcff747f2c",
       "isIT": false,
       "firstSeen": "2026-11-28"
     },
@@ -1122,18 +1134,6 @@
       "firstSeen": "2026-11-28"
     },
     {
-      "id": "pichincha-1338605662",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "ARQUITECTO CIBERSEGURIDAD - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-27",
-      "url": "https://vacantes.pichincha.com/job/QUITO-ARQUITECTO-CIBERSEGURIDAD-QUITO-QUIT-ARQUITECTU/1338605662/",
-      "isIT": true,
-      "firstSeen": "2026-11-27"
-    },
-    {
       "id": "bce-6ac82cf60d32b3dd4834c7a7",
       "source": "bce",
       "institution": "Banco Central del Ecuador",
@@ -1155,18 +1155,6 @@
       "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-CREDITO-MICROFINANZAS-B-QUITO-QUIT-CREDITO-MI/1338574162/",
       "isIT": false,
       "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "pichincha-1335668362",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "LIDER TECNICO DE TRIBU / FINANZAS (QUITO)",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-25",
-      "url": "https://vacantes.pichincha.com/job/QUITO-LIDER-TECNICO-DE-TRIBU-FINANZAS-%28QUITO%29-QUIT-TRIBU-AREA/1335668362/",
-      "isIT": false,
-      "firstSeen": "2026-10-26"
     },
     {
       "id": "pichincha-1338549662",
@@ -1227,18 +1215,6 @@
       "firstSeen": "2026-11-24"
     },
     {
-      "id": "bancoguayaquil-3391",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "SW PLATFORM ENGINEER-MATRIZ-EDIFICIO PRINCIPAL-TECNOLOGIA-BG",
-      "city": null,
-      "province": "Guayas",
-      "publishedAt": "2026-11-24",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3391",
-      "isIT": true,
-      "firstSeen": "2026-11-28"
-    },
-    {
       "id": "coop29deoctubre-6ad8cea564a5b5c2607416f4",
       "source": "coop29deoctubre",
       "institution": "Cooperativa 29 de Octubre",
@@ -1279,17 +1255,6 @@
       "city": "Quito",
       "publishedAt": null,
       "url": "https://coop29deoctubre.hiringroom.com/jobs/get_vacancy/6a45135dc921fca701f9fa04",
-      "isIT": false,
-      "firstSeen": "2026-11-20"
-    },
-    {
-      "id": "sanfra-6afc8b56fb9852847a584524",
-      "source": "sanfra",
-      "institution": "Cooperativa San Francisco",
-      "title": "GESTOR INTEGRAL OPERATIVO – AGENCIA PUYO",
-      "city": "Puyo",
-      "publishedAt": null,
-      "url": "https://coacsanfra.hiringroom.com/jobs/get_vacancy/6afc8b56fb9852847a584524",
       "isIT": false,
       "firstSeen": "2026-11-20"
     },
@@ -1361,18 +1326,6 @@
       "firstSeen": "2026-11-20"
     },
     {
-      "id": "bancoguayaquil-3379",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "ANALISTA DE RELACION CORPORATIVA-MATRIZ-EDIFICIO PRINCIPAL-SOSTENIBILIDAD Y ASUNTOS CORPORATIVOS-BG",
-      "city": null,
-      "province": "Guayas",
-      "publishedAt": "2026-11-19",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3379",
-      "isIT": false,
-      "firstSeen": "2026-12-01"
-    },
-    {
       "id": "pichincha-1338389662",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -1383,30 +1336,6 @@
       "url": "https://vacantes.pichincha.com/job/QUITO-EXPERTO-OPERACIONES-MESA-HIPOTECARIO-QUITO-QUIT-HIPOTECARI/1338389662/",
       "isIT": false,
       "firstSeen": "2026-11-19"
-    },
-    {
-      "id": "pichincha-1338335962",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "OFICIAL COMERCIAL ALMACENAMIENTO B2B | COMERCIO EXTERIOR (QUITO)",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-18",
-      "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-COMERCIAL-ALMACENAMIENTO-B2B-COMERCIO-EXTERIOR-%28QUITO%29-QUIT-COMERCIAL/1338335962/",
-      "isIT": false,
-      "firstSeen": "2026-11-18"
-    },
-    {
-      "id": "pichincha-1338338962",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "TRAINEE DE MARKETING DIGITAL (EVENTUAL)",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-18",
-      "url": "https://vacantes.pichincha.com/job/QUITO-TRAINEE-DE-MARKETING-DIGITAL-%28EVENTUAL%29-QUIT-MARKETING/1338338962/",
-      "isIT": false,
-      "firstSeen": "2026-11-18"
     },
     {
       "id": "pichincha-1338358662",
@@ -1445,30 +1374,6 @@
       "firstSeen": "2026-10-16"
     },
     {
-      "id": "pichincha-1338323362",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "PASANTE MEDIOS DE PAGO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-17",
-      "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-MEDIOS-DE-PAGO-QUIT-CELULA-TAR/1338323362/",
-      "isIT": false,
-      "firstSeen": "2026-11-18"
-    },
-    {
-      "id": "pichincha-1338293162",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "ESPECIALISTA SEGUIMIENTO Y REFINANCIACION COBRANZA - IBARRA",
-      "province": "IMBABURA",
-      "city": "IBARRA",
-      "publishedAt": "2026-11-16",
-      "url": "https://vacantes.pichincha.com/job/IBARRA-ESPECIALISTA-SEGUIMIENTO-Y-REFINANCIACION-COBRANZA-IBARRA-IBAR-SEGUIMIENT/1338293162/",
-      "isIT": false,
-      "firstSeen": "2026-11-17"
-    },
-    {
       "id": "bancoguayaquil-3251",
       "source": "bancoguayaquil",
       "institution": "Banco Guayaquil",
@@ -1491,18 +1396,6 @@
       "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3387",
       "isIT": false,
       "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "pichincha-1337185762",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "JEFE COMERCIAL Y SERVICIOS - RIOBAMBA",
-      "province": "CHIMBORAZO",
-      "city": "RIOBAMBA",
-      "publishedAt": "2026-11-13",
-      "url": "https://vacantes.pichincha.com/job/RIOBAMBA-JEFE-COMERCIAL-Y-SERVICIOS-RIOBAMBA-RIOB-ZONA-SUR-O/1337185762/",
-      "isIT": false,
-      "firstSeen": "2026-10-16"
     },
     {
       "id": "bancoguayaquil-3376",
@@ -1585,17 +1478,6 @@
       "url": "https://pagueya.hiringroom.com/jobs/get_vacancy/6ae0c9e4a2045997eaee439c",
       "isIT": false,
       "firstSeen": "2026-10-27"
-    },
-    {
-      "id": "bancoloja-6ac7daeef7d65014043aa02a",
-      "source": "bancoloja",
-      "institution": "Banco de Loja",
-      "title": "Jefe de Segmentos y Oferta de Valor",
-      "city": "Loja",
-      "publishedAt": null,
-      "url": "https://bancoloja.hiringroom.com/jobs/get_vacancy/6ac7daeef7d65014043aa02a",
-      "isIT": false,
-      "firstSeen": "2026-10-26"
     },
     {
       "id": "pagueya-6ac565cf2ee2123a2d066740",
@@ -2081,18 +1963,6 @@
       "firstSeen": "2026-11-28"
     },
     {
-      "id": "bancoguayaquil-3153",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "ASESOR COMERCIAL - QUITO BACK UP",
-      "city": null,
-      "province": "Pichincha",
-      "publishedAt": "2026-07-31",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3153",
-      "isIT": false,
-      "firstSeen": "2026-11-28"
-    },
-    {
       "id": "bancoguayaquil-3071",
       "source": "bancoguayaquil",
       "institution": "Banco Guayaquil",
@@ -2161,6 +2031,32 @@
       "url": "https://quierolaburo.com/empresas/cacpeco",
       "isIT": false,
       "firstSeen": "2026-11-02"
+    },
+    {
+      "id": "pichincha-1338903562",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "GESTOR BANCARIO DIGITAL - PUYO",
+      "province": "PASTAZA",
+      "city": "PASTAZA",
+      "publishedAt": "2026-12-08",
+      "url": "https://vacantes.pichincha.com/job/PASTAZA-GESTOR-BANCARIO-DIGITAL-PUYO-PUYO-ZONA-CENTR/1338903562/",
+      "isIT": false,
+      "firstSeen": "2026-12-08",
+      "closedOn": "2026-12-12"
+    },
+    {
+      "id": "pichincha-1338903462",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL COMERCIAL Y SERVICIOS - HUAYNA CAPAC",
+      "province": "AZUAY",
+      "city": "CUENCA",
+      "publishedAt": "2026-12-08",
+      "url": "https://vacantes.pichincha.com/job/CUENCA-OFICIAL-COMERCIAL-Y-SERVICIOS-HUAYNA-CAPAC-CUEN-ZONA-AUSTR/1338903462/",
+      "isIT": false,
+      "firstSeen": "2026-12-08",
+      "closedOn": "2026-12-12"
     },
     {
       "id": "pichincha-1338125162",
@@ -2384,6 +2280,43 @@
       "closedOn": "2026-12-01"
     },
     {
+      "id": "pichincha-1338632562",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "LIDER AUDIENCIAS Y MEDIOS - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-28",
+      "url": "https://vacantes.pichincha.com/job/QUITO-LIDER-AUDIENCIAS-Y-MEDIOS-QUITO-QUIT-CELULA-ADT/1338632562/",
+      "isIT": false,
+      "firstSeen": "2026-11-28",
+      "closedOn": "2026-12-12"
+    },
+    {
+      "id": "bolivariano-6af225a3534a2d9c44f3bb01",
+      "source": "bolivariano",
+      "institution": "Banco Bolivariano",
+      "title": "Pasante de Estructuras y Parámetros",
+      "city": "Guayaquil",
+      "publishedAt": null,
+      "url": "https://bancobolivariano.hiringroom.com/jobs/get_vacancy/6af225a3534a2d9c44f3bb01",
+      "isIT": false,
+      "firstSeen": "2026-11-28",
+      "closedOn": "2026-12-12"
+    },
+    {
+      "id": "bolivariano-6a9ec83e7d6d64fcff747f2c",
+      "source": "bolivariano",
+      "institution": "Banco Bolivariano",
+      "title": "Escuela de Caja - Quito",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://bancobolivariano.hiringroom.com/jobs/get_vacancy/6a9ec83e7d6d64fcff747f2c",
+      "isIT": false,
+      "firstSeen": "2026-11-28",
+      "closedOn": "2026-12-12"
+    },
+    {
       "id": "bgr-6ae20c1aa3eb26b85703151a",
       "source": "bgr",
       "institution": "Banco General Rumiñahui",
@@ -2566,6 +2499,19 @@
       "closedOn": "2026-12-01"
     },
     {
+      "id": "pichincha-1338605662",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ARQUITECTO CIBERSEGURIDAD - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-27",
+      "url": "https://vacantes.pichincha.com/job/QUITO-ARQUITECTO-CIBERSEGURIDAD-QUITO-QUIT-ARQUITECTU/1338605662/",
+      "isIT": true,
+      "firstSeen": "2026-11-27",
+      "closedOn": "2026-12-12"
+    },
+    {
       "id": "pichincha-1338605462",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -2683,6 +2629,19 @@
       "closedOn": "2026-12-01"
     },
     {
+      "id": "pichincha-1335668362",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "LIDER TECNICO DE TRIBU / FINANZAS (QUITO)",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-25",
+      "url": "https://vacantes.pichincha.com/job/QUITO-LIDER-TECNICO-DE-TRIBU-FINANZAS-%28QUITO%29-QUIT-TRIBU-AREA/1335668362/",
+      "isIT": false,
+      "firstSeen": "2026-10-26",
+      "closedOn": "2026-12-12"
+    },
+    {
       "id": "bancoguayaquil-3398",
       "source": "bancoguayaquil",
       "institution": "Banco Guayaquil",
@@ -2759,6 +2718,19 @@
       "isIT": false,
       "firstSeen": "2026-11-24",
       "closedOn": "2026-11-27"
+    },
+    {
+      "id": "bancoguayaquil-3391",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "SW PLATFORM ENGINEER-MATRIZ-EDIFICIO PRINCIPAL-TECNOLOGIA-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-11-24",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3391",
+      "isIT": true,
+      "firstSeen": "2026-11-28",
+      "closedOn": "2026-12-12"
     },
     {
       "id": "bancoguayaquil-3390",
@@ -2852,6 +2824,18 @@
       "closedOn": "2026-11-26"
     },
     {
+      "id": "sanfra-6afc8b56fb9852847a584524",
+      "source": "sanfra",
+      "institution": "Cooperativa San Francisco",
+      "title": "GESTOR INTEGRAL OPERATIVO – AGENCIA PUYO",
+      "city": "Puyo",
+      "publishedAt": null,
+      "url": "https://coacsanfra.hiringroom.com/jobs/get_vacancy/6afc8b56fb9852847a584524",
+      "isIT": false,
+      "firstSeen": "2026-11-20",
+      "closedOn": "2026-12-12"
+    },
+    {
       "id": "pichincha-1335750862",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -2911,6 +2895,19 @@
       "isIT": false,
       "firstSeen": "2026-11-20",
       "closedOn": "2026-11-25"
+    },
+    {
+      "id": "bancoguayaquil-3379",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "ANALISTA DE RELACION CORPORATIVA-MATRIZ-EDIFICIO PRINCIPAL-SOSTENIBILIDAD Y ASUNTOS CORPORATIVOS-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-11-19",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3379",
+      "isIT": false,
+      "firstSeen": "2026-12-01",
+      "closedOn": "2026-12-12"
     },
     {
       "id": "pichincha-1335783562",
@@ -3029,6 +3026,32 @@
       "closedOn": "2026-11-19"
     },
     {
+      "id": "pichincha-1338335962",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL COMERCIAL ALMACENAMIENTO B2B | COMERCIO EXTERIOR (QUITO)",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-18",
+      "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-COMERCIAL-ALMACENAMIENTO-B2B-COMERCIO-EXTERIOR-%28QUITO%29-QUIT-COMERCIAL/1338335962/",
+      "isIT": false,
+      "firstSeen": "2026-11-18",
+      "closedOn": "2026-12-12"
+    },
+    {
+      "id": "pichincha-1338338962",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "TRAINEE DE MARKETING DIGITAL (EVENTUAL)",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-18",
+      "url": "https://vacantes.pichincha.com/job/QUITO-TRAINEE-DE-MARKETING-DIGITAL-%28EVENTUAL%29-QUIT-MARKETING/1338338962/",
+      "isIT": false,
+      "firstSeen": "2026-11-18",
+      "closedOn": "2026-12-12"
+    },
+    {
       "id": "pichincha-1338363062",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -3078,6 +3101,19 @@
       "isIT": false,
       "firstSeen": "2026-10-21",
       "closedOn": "2026-11-21"
+    },
+    {
+      "id": "pichincha-1338323362",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "PASANTE MEDIOS DE PAGO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-17",
+      "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-MEDIOS-DE-PAGO-QUIT-CELULA-TAR/1338323362/",
+      "isIT": false,
+      "firstSeen": "2026-11-18",
+      "closedOn": "2026-12-12"
     },
     {
       "id": "pichincha-1338322062",
@@ -3182,6 +3218,19 @@
       "isIT": false,
       "firstSeen": "2026-11-18",
       "closedOn": "2026-11-21"
+    },
+    {
+      "id": "pichincha-1338293162",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ESPECIALISTA SEGUIMIENTO Y REFINANCIACION COBRANZA - IBARRA",
+      "province": "IMBABURA",
+      "city": "IBARRA",
+      "publishedAt": "2026-11-16",
+      "url": "https://vacantes.pichincha.com/job/IBARRA-ESPECIALISTA-SEGUIMIENTO-Y-REFINANCIACION-COBRANZA-IBARRA-IBAR-SEGUIMIENT/1338293162/",
+      "isIT": false,
+      "firstSeen": "2026-11-17",
+      "closedOn": "2026-12-12"
     },
     {
       "id": "pichincha-1338292262",
@@ -4322,6 +4371,18 @@
       "isIT": false,
       "firstSeen": "2026-10-27",
       "closedOn": "2026-10-30"
+    },
+    {
+      "id": "bancoloja-6ac7daeef7d65014043aa02a",
+      "source": "bancoloja",
+      "institution": "Banco de Loja",
+      "title": "Jefe de Segmentos y Oferta de Valor",
+      "city": "Loja",
+      "publishedAt": null,
+      "url": "https://bancoloja.hiringroom.com/jobs/get_vacancy/6ac7daeef7d65014043aa02a",
+      "isIT": false,
+      "firstSeen": "2026-10-26",
+      "closedOn": "2026-12-12"
     },
     {
       "id": "pagueya-6adf733ff42c7d19476c1683",
@@ -5483,6 +5544,19 @@
       "isIT": true,
       "firstSeen": "2026-11-28",
       "closedOn": "2026-12-01"
+    },
+    {
+      "id": "bancoguayaquil-3153",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "ASESOR COMERCIAL - QUITO BACK UP",
+      "city": null,
+      "province": "Pichincha",
+      "publishedAt": "2026-07-31",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3153",
+      "isIT": false,
+      "firstSeen": "2026-11-28",
+      "closedOn": "2026-12-12"
     }
   ]
 }

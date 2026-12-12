@@ -2,6 +2,17 @@
   "collectedSince": "2026-10-22",
   "jobs": [
     {
+      "id": "pronaca-27311",
+      "source": "pronaca",
+      "company": "Pronaca",
+      "title": "ASIST. ASEG. CALIDAD (20002404)",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27311",
+      "isIT": false,
+      "firstSeen": "2026-12-12"
+    },
+    {
       "id": "nestle-1465287533",
       "source": "nestle",
       "company": "Nestlé Ecuador",
@@ -13,28 +24,6 @@
       "firstSeen": "2026-12-11"
     },
     {
-      "id": "arca-1449556900",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "ESTIBADOR | CEDI RIOBAMBA",
-      "city": null,
-      "publishedAt": "2026-12-11",
-      "url": "https://careers.arcacontal.com/job/ESTIBADOR-CEDI-RIOBAMBA/1449556900/",
-      "isIT": false,
-      "firstSeen": "2026-11-10"
-    },
-    {
-      "id": "arca-1448285900",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "PASANTE ESCUELA COMERCIAL | STAFF QUITO CALDERÓN",
-      "city": null,
-      "publishedAt": "2026-12-11",
-      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-PASANTE-ESCUELA-COMERCIAL-STAFF-QUITO-CALDER%C3%93N-00000/1448285900/",
-      "isIT": false,
-      "firstSeen": "2026-11-05"
-    },
-    {
       "id": "arca-1435623200",
       "source": "arca",
       "company": "Arca Continental",
@@ -44,6 +33,127 @@
       "url": "https://careers.arcacontal.com/job/PIC-Quito-ENTRENADOR-COMERCIAL-CEDI-QUITO-VALLE-Dip-Quit/1435623200/",
       "isIT": false,
       "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "arca-1457880900",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "VENDEDOR JUNIOR AVANCE | CEDI GUAYAQUIL SUR",
+      "city": null,
+      "publishedAt": "2026-12-11",
+      "url": "https://careers.arcacontal.com/job/VENDEDOR-JUNIOR-AVANCE-CEDI-GUAYAQUIL-SUR/1457880900/",
+      "isIT": false,
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "arca-1457923700",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "PREVENDEDOR A. UNIVERSAL | CEDI AMBATO",
+      "city": null,
+      "publishedAt": "2026-12-11",
+      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-A_-UNIVERSAL-CEDI-AMBATO/1457923700/",
+      "isIT": false,
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "arca-1458001200",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "PREVENDEDOR ASESOR UNIVERSAL | GUAYAQUIL SUR",
+      "city": null,
+      "publishedAt": "2026-12-11",
+      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-ASESOR-UNIVERSAL-GUAYAQUIL-SUR/1458001200/",
+      "isIT": false,
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "arca-1458002900",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "PREVENDEDOR ASESOR UNIVERSAL | CEDI GUAYAQUIL SUR",
+      "city": null,
+      "publishedAt": "2026-12-11",
+      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-ASESOR-UNIVERSAL-CEDI-GUAYAQUIL-SUR/1458002900/",
+      "isIT": false,
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "arca-1458022500",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "VENDEDOR | LA TRONCAL",
+      "city": null,
+      "publishedAt": "2026-12-11",
+      "url": "https://careers.arcacontal.com/job/VENDEDOR-LA-TRONCAL/1458022500/",
+      "isIT": false,
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "claro-1858",
+      "source": "claro",
+      "company": "Claro Ecuador",
+      "title": "VENDEDOR",
+      "city": null,
+      "publishedAt": "2026-12-11",
+      "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1858",
+      "isIT": false,
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "nestle-1465616233",
+      "source": "nestle",
+      "company": "Nestlé Ecuador",
+      "title": "Técnico/a Mecánico/a",
+      "city": "Guayaquil",
+      "publishedAt": "2026-12-11",
+      "url": "https://jobdetails.nestle.com/job/Guayaquil-T%C3%A9cnicoa-Mec%C3%A1nicoa-17-03-4574/1465616233/",
+      "isIT": false,
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "nestle-1465618133",
+      "source": "nestle",
+      "company": "Nestlé Ecuador",
+      "title": "Pasante de Impuestos",
+      "city": "Quito",
+      "publishedAt": "2026-12-11",
+      "url": "https://jobdetails.nestle.com/job/Quito-Pasante-de-Impuestos-17-03-4574/1465618133/",
+      "isIT": false,
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "nestle-1465623233",
+      "source": "nestle",
+      "company": "Nestlé Ecuador",
+      "title": "Supervisor/a de Producción",
+      "city": "Guayaquil",
+      "publishedAt": "2026-12-11",
+      "url": "https://jobdetails.nestle.com/job/Guayaquil-Supervisora-de-Producci%C3%B3n-17-03-4574/1465623233/",
+      "isIT": false,
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "nestle-1465659033",
+      "source": "nestle",
+      "company": "Nestlé Ecuador",
+      "title": "Especialista de Cuentas Clave",
+      "city": "GUAYAQUIL",
+      "publishedAt": "2026-12-11",
+      "url": "https://jobdetails.nestle.com/job/GUAYAQUIL-Especialista-de-Cuentas-Clave-17-03-4574/1465659033/",
+      "isIT": false,
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "nestle-1465621633",
+      "source": "nestle",
+      "company": "Nestlé Ecuador",
+      "title": "Técnico/a Eléctrico/a",
+      "city": "Guayaquil",
+      "publishedAt": "2026-12-11",
+      "url": "https://jobdetails.nestle.com/job/Guayaquil-T%C3%A9cnicoa-El%C3%A9ctricoa-17-03-4574/1465621633/",
+      "isIT": false,
+      "firstSeen": "2026-12-12"
     },
     {
       "id": "difare-asistente-de-capital-humano-gye-2",
@@ -88,17 +198,6 @@
       "url": "https://careers.arcacontal.com/job/PIC-Quito-Coordinador-de-Gobierno-de-Compras-1/1447653800/",
       "isIT": false,
       "firstSeen": "2026-11-04"
-    },
-    {
-      "id": "arca-1457550400",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "VENDEDOR JUNIOR | CEDI AMBATO",
-      "city": null,
-      "publishedAt": "2026-12-10",
-      "url": "https://careers.arcacontal.com/job/VENDEDOR-JUNIOR-CEDI-AMBATO/1457550400/",
-      "isIT": false,
-      "firstSeen": "2026-12-11"
     },
     {
       "id": "claro-1821",
@@ -240,17 +339,6 @@
       "city": "PICHINCHA",
       "publishedAt": null,
       "url": "https://difare.evaluar.com/trabajo/jefe-de-calidad-y-procesos-medilabor/",
-      "isIT": false,
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "claro-1810",
-      "source": "claro",
-      "company": "Claro Ecuador",
-      "title": "INGENIERO TSM",
-      "city": null,
-      "publishedAt": "2026-12-08",
-      "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1810",
       "isIT": false,
       "firstSeen": "2026-12-08"
     },
@@ -849,6 +937,17 @@
       "firstSeen": "2026-12-02"
     },
     {
+      "id": "pronaca-27208",
+      "source": "pronaca",
+      "company": "Pronaca",
+      "title": "ASIST. PROCESOS (NA) (20016727)",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27208",
+      "isIT": false,
+      "firstSeen": "2026-12-01"
+    },
+    {
       "id": "arca-1416828800",
       "source": "arca",
       "company": "Arca Continental",
@@ -867,6 +966,17 @@
       "city": null,
       "publishedAt": "2026-11-30",
       "url": "https://careers.arcacontal.com/job/PIC-Quito-SUPERVISOR-DE-VENTAS-CEDI-VALLE-Dip-Quit/1454466600/",
+      "isIT": false,
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "arca-1454505200",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "Coordinador Equipo de Frio (9870)",
+      "city": null,
+      "publishedAt": "2026-11-30",
+      "url": "https://careers.arcacontal.com/job/PIC-Quito-Coordinador-Equipo-de-Frio-%289870%29-1/1454505200/",
       "isIT": false,
       "firstSeen": "2026-12-01"
     },
@@ -915,17 +1025,6 @@
       "firstSeen": "2026-11-27"
     },
     {
-      "id": "arca-1454132900",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "PREVENDEDOR | CEDI RIOBAMBA",
-      "city": null,
-      "publishedAt": "2026-11-27",
-      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-CEDI-RIOBAMBA/1454132900/",
-      "isIT": false,
-      "firstSeen": "2026-11-27"
-    },
-    {
       "id": "gpf-6a8606ad48663582dbb8a621",
       "source": "gpf",
       "company": "FEMSA Salud (GPF)",
@@ -944,17 +1043,6 @@
       "city": null,
       "publishedAt": null,
       "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27192",
-      "isIT": false,
-      "firstSeen": "2026-11-27"
-    },
-    {
-      "id": "pronaca-27167",
-      "source": "pronaca",
-      "company": "Pronaca",
-      "title": "SUP. PRODUC. (VAL) (20013460)",
-      "city": null,
-      "publishedAt": null,
-      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27167",
       "isIT": false,
       "firstSeen": "2026-11-27"
     },
@@ -1113,17 +1201,6 @@
       "firstSeen": "2026-11-27"
     },
     {
-      "id": "nestle-1461049833",
-      "source": "nestle",
-      "company": "Nestlé Ecuador",
-      "title": "Brand Building Nestlé Way Manager",
-      "city": "Quito",
-      "publishedAt": "2026-11-26",
-      "url": "https://jobdetails.nestle.com/job/Quito-Brand-Building-Nestl%C3%A9-Way-Manager-17-03-4574/1461049833/",
-      "isIT": false,
-      "firstSeen": "2026-11-26"
-    },
-    {
       "id": "arca-1434465500",
       "source": "arca",
       "company": "Arca Continental",
@@ -1155,28 +1232,6 @@
       "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-AYUDANTE-DE-PRODUCCION-PLANTA-GUAYAQUIL-60000/1276630900/",
       "isIT": false,
       "firstSeen": "2026-10-22"
-    },
-    {
-      "id": "arca-1453792700",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "PREVENDEDOR A. UNIVERSAL | CEDI LOJA",
-      "city": null,
-      "publishedAt": "2026-11-25",
-      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-A_-UNIVERSAL-CEDI-LOJA/1453792700/",
-      "isIT": false,
-      "firstSeen": "2026-11-25"
-    },
-    {
-      "id": "arca-1453795000",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "PREVENDEDOR A. UNIVERSAL | CEDI MACHALA",
-      "city": null,
-      "publishedAt": "2026-11-25",
-      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-A_-UNIVERSAL-CEDI-MACHALA/1453795000/",
-      "isIT": false,
-      "firstSeen": "2026-11-25"
     },
     {
       "id": "gpf-6b06ed46c1e20976149b02b1",
@@ -1212,6 +1267,17 @@
       "firstSeen": "2026-11-26"
     },
     {
+      "id": "arca-1453841300",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "COORDINADOR REGIONAL DE LOGISTICA | CEDI AMBATO",
+      "city": null,
+      "publishedAt": "2026-11-25",
+      "url": "https://careers.arcacontal.com/job/COORDINADOR-REGIONAL-DE-LOGISTICA-CEDI-AMBATO/1453841300/",
+      "isIT": false,
+      "firstSeen": "2026-11-25"
+    },
+    {
       "id": "novacero-6b04b054af6d6050ee6cb257",
       "source": "novacero",
       "company": "Novacero",
@@ -1241,17 +1307,6 @@
       "city": "PICHINCHA",
       "publishedAt": null,
       "url": "https://difare.evaluar.com/trabajo/asesor-comercial-2/",
-      "isIT": false,
-      "firstSeen": "2026-11-24"
-    },
-    {
-      "id": "arca-1453447300",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "VENDEDOR | CEDI CHONE",
-      "city": null,
-      "publishedAt": "2026-11-24",
-      "url": "https://careers.arcacontal.com/job/VENDEDOR-CEDI-CHONE/1453447300/",
       "isIT": false,
       "firstSeen": "2026-11-24"
     },
@@ -5494,6 +5549,54 @@
       "firstSeen": "2026-11-02"
     },
     {
+      "id": "arca-1449556900",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "ESTIBADOR | CEDI RIOBAMBA",
+      "city": null,
+      "publishedAt": "2026-12-11",
+      "url": "https://careers.arcacontal.com/job/ESTIBADOR-CEDI-RIOBAMBA/1449556900/",
+      "isIT": false,
+      "firstSeen": "2026-11-10",
+      "closedOn": "2026-12-12"
+    },
+    {
+      "id": "arca-1448285900",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "PASANTE ESCUELA COMERCIAL | STAFF QUITO CALDERÓN",
+      "city": null,
+      "publishedAt": "2026-12-11",
+      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-PASANTE-ESCUELA-COMERCIAL-STAFF-QUITO-CALDER%C3%93N-00000/1448285900/",
+      "isIT": false,
+      "firstSeen": "2026-11-05",
+      "closedOn": "2026-12-12"
+    },
+    {
+      "id": "arca-1457550400",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "VENDEDOR JUNIOR | CEDI AMBATO",
+      "city": null,
+      "publishedAt": "2026-12-10",
+      "url": "https://careers.arcacontal.com/job/VENDEDOR-JUNIOR-CEDI-AMBATO/1457550400/",
+      "isIT": false,
+      "firstSeen": "2026-12-11",
+      "closedOn": "2026-12-12"
+    },
+    {
+      "id": "claro-1810",
+      "source": "claro",
+      "company": "Claro Ecuador",
+      "title": "INGENIERO TSM",
+      "city": null,
+      "publishedAt": "2026-12-08",
+      "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1810",
+      "isIT": false,
+      "firstSeen": "2026-12-08",
+      "closedOn": "2026-12-12"
+    },
+    {
       "id": "arca-1456759700",
       "source": "arca",
       "company": "Arca Continental",
@@ -5830,18 +5933,6 @@
       "closedOn": "2026-12-11"
     },
     {
-      "id": "pronaca-27208",
-      "source": "pronaca",
-      "company": "Pronaca",
-      "title": "ASIST. PROCESOS (NA) (20016727)",
-      "city": null,
-      "publishedAt": null,
-      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27208",
-      "isIT": false,
-      "firstSeen": "2026-12-01",
-      "closedOn": "2026-12-10"
-    },
-    {
       "id": "claro-1764",
       "source": "claro",
       "company": "Claro Ecuador",
@@ -5902,18 +5993,6 @@
       "closedOn": "2026-12-04"
     },
     {
-      "id": "arca-1454505200",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "Coordinador Equipo de Frio (9870)",
-      "city": null,
-      "publishedAt": "2026-11-30",
-      "url": "https://careers.arcacontal.com/job/PIC-Quito-Coordinador-Equipo-de-Frio-%289870%29-1/1454505200/",
-      "isIT": false,
-      "firstSeen": "2026-12-01",
-      "closedOn": "2026-12-04"
-    },
-    {
       "id": "arca-1454528200",
       "source": "arca",
       "company": "Arca Continental",
@@ -5960,6 +6039,30 @@
       "isIT": false,
       "firstSeen": "2026-10-30",
       "closedOn": "2026-12-02"
+    },
+    {
+      "id": "arca-1454132900",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "PREVENDEDOR | CEDI RIOBAMBA",
+      "city": null,
+      "publishedAt": "2026-11-27",
+      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-CEDI-RIOBAMBA/1454132900/",
+      "isIT": false,
+      "firstSeen": "2026-11-27",
+      "closedOn": "2026-12-12"
+    },
+    {
+      "id": "pronaca-27167",
+      "source": "pronaca",
+      "company": "Pronaca",
+      "title": "SUP. PRODUC. (VAL) (20013460)",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27167",
+      "isIT": false,
+      "firstSeen": "2026-11-27",
+      "closedOn": "2026-12-12"
     },
     {
       "id": "pronaca-27183",
@@ -6142,6 +6245,18 @@
       "closedOn": "2026-11-27"
     },
     {
+      "id": "nestle-1461049833",
+      "source": "nestle",
+      "company": "Nestlé Ecuador",
+      "title": "Brand Building Nestlé Way Manager",
+      "city": "Quito",
+      "publishedAt": "2026-11-26",
+      "url": "https://jobdetails.nestle.com/job/Quito-Brand-Building-Nestl%C3%A9-Way-Manager-17-03-4574/1461049833/",
+      "isIT": false,
+      "firstSeen": "2026-11-26",
+      "closedOn": "2026-12-12"
+    },
+    {
       "id": "claro-1842",
       "source": "claro",
       "company": "Claro Ecuador",
@@ -6226,6 +6341,30 @@
       "closedOn": "2026-11-26"
     },
     {
+      "id": "arca-1453792700",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "PREVENDEDOR A. UNIVERSAL | CEDI LOJA",
+      "city": null,
+      "publishedAt": "2026-11-25",
+      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-A_-UNIVERSAL-CEDI-LOJA/1453792700/",
+      "isIT": false,
+      "firstSeen": "2026-11-25",
+      "closedOn": "2026-12-12"
+    },
+    {
+      "id": "arca-1453795000",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "PREVENDEDOR A. UNIVERSAL | CEDI MACHALA",
+      "city": null,
+      "publishedAt": "2026-11-25",
+      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-A_-UNIVERSAL-CEDI-MACHALA/1453795000/",
+      "isIT": false,
+      "firstSeen": "2026-11-25",
+      "closedOn": "2026-12-12"
+    },
+    {
       "id": "arca-1453747000",
       "source": "arca",
       "company": "Arca Continental",
@@ -6272,18 +6411,6 @@
       "isIT": false,
       "firstSeen": "2026-11-25",
       "closedOn": "2026-12-04"
-    },
-    {
-      "id": "arca-1453841300",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "COORDINADOR REGIONAL DE LOGISTICA | CEDI AMBATO",
-      "city": null,
-      "publishedAt": "2026-11-25",
-      "url": "https://careers.arcacontal.com/job/COORDINADOR-REGIONAL-DE-LOGISTICA-CEDI-AMBATO/1453841300/",
-      "isIT": false,
-      "firstSeen": "2026-11-25",
-      "closedOn": "2026-12-03"
     },
     {
       "id": "arca-1444380700",
@@ -6344,6 +6471,18 @@
       "isIT": false,
       "firstSeen": "2026-11-25",
       "closedOn": "2026-11-26"
+    },
+    {
+      "id": "arca-1453447300",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "VENDEDOR | CEDI CHONE",
+      "city": null,
+      "publishedAt": "2026-11-24",
+      "url": "https://careers.arcacontal.com/job/VENDEDOR-CEDI-CHONE/1453447300/",
+      "isIT": false,
+      "firstSeen": "2026-11-24",
+      "closedOn": "2026-12-12"
     },
     {
       "id": "holcim-1378289257",

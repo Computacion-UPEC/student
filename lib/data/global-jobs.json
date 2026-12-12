@@ -2,6 +2,27 @@
   "collectedSince": "2026-11-05",
   "jobs": [
     {
+      "id": "greenhouse-affirm-8223056003",
+      "company": "Affirm",
+      "title": "Analytics Lead, Full Stack (Merchant Pricing)",
+      "location": "Remote Canada",
+      "route": "patrocinio",
+      "canadaLmia": 5,
+      "publishedAt": "2026-12-11",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8223056003",
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "greenhouse-canonical-8476430",
+      "company": "Canonical",
+      "title": "Senior Site Reliability Engineer - Public Cloud",
+      "location": "Home Based - Americas; Home based - EMEA",
+      "route": "remoto",
+      "publishedAt": "2026-12-11",
+      "url": "https://job-boards.greenhouse.io/canonical/jobs/8476430",
+      "firstSeen": "2026-12-12"
+    },
+    {
       "id": "greenhouse-stripe-8464634",
       "company": "Stripe",
       "title": "Design Engineer, Design AI",
@@ -367,7 +388,7 @@
     {
       "id": "greenhouse-affirm-8197327003",
       "company": "Affirm",
-      "title": "Senior Software Engineer, Backend (Consumer)",
+      "title": "Senior Software Engineer, Backend",
       "location": "Remote Canada",
       "route": "patrocinio",
       "canadaLmia": 5,
