@@ -13,6 +13,17 @@
       "firstSeen": "2026-12-12"
     },
     {
+      "id": "arca-1450560000",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "AYUDANTE DE BODEGA | CEDI BABAHOYO",
+      "city": null,
+      "publishedAt": "2026-12-12",
+      "url": "https://careers.arcacontal.com/job/RIO-Babahoyo-AYUDANTE-DE-BODEGA-CEDI-BABAHOYO-Dip-Baba/1450560000/",
+      "isIT": false,
+      "firstSeen": "2026-11-13"
+    },
+    {
       "id": "nestle-1465287533",
       "source": "nestle",
       "company": "Nestlé Ecuador",
@@ -1683,17 +1694,6 @@
       "url": "https://talentroom.ec/talent-public/portal/netlife/external/vacantes",
       "isIT": false,
       "firstSeen": "2026-11-14"
-    },
-    {
-      "id": "arca-1450560000",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "AYUDANTE DE BODEGA | CEDI BABAHOYO",
-      "city": null,
-      "publishedAt": "2026-11-13",
-      "url": "https://careers.arcacontal.com/job/RIO-Babahoyo-AYUDANTE-DE-BODEGA-CEDI-BABAHOYO-Dip-Baba/1450560000/",
-      "isIT": false,
-      "firstSeen": "2026-11-13"
     },
     {
       "id": "novacero-6af4d5c56973bc90e1c6b049",
