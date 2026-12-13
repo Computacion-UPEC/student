@@ -308,18 +308,6 @@
       "firstSeen": "2026-12-08"
     },
     {
-      "id": "pichincha-1338904862",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "OFICIAL COMERCIAL Y SERVICIOS - POLICENTRO",
-      "province": "GUAYAS",
-      "city": "GUAYAQUIL",
-      "publishedAt": "2026-12-08",
-      "url": "https://vacantes.pichincha.com/job/GUAYAQUIL-OFICIAL-COMERCIAL-Y-SERVICIOS-POLICENTRO-GUAY-ZONA-COSTA/1338904862/",
-      "isIT": false,
-      "firstSeen": "2026-12-08"
-    },
-    {
       "id": "pichincha-1338909662",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -376,18 +364,6 @@
       "url": "https://bancobolivariano.hiringroom.com/jobs/get_vacancy/6b182f5c842578b80f5ecf48",
       "isIT": false,
       "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "pichincha-1335559362",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "ARQUITECTO CIBERSEGURIDAD IA - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-12-04",
-      "url": "https://vacantes.pichincha.com/job/QUITO-ARQUITECTO-CIBERSEGURIDAD-IA-QUITO-QUIT-ARQUITECTU/1335559362/",
-      "isIT": true,
-      "firstSeen": "2026-12-03"
     },
     {
       "id": "pichincha-1337007962",
@@ -1169,18 +1145,6 @@
       "firstSeen": "2026-11-26"
     },
     {
-      "id": "pichincha-1335386162",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "DUENO DE PRODUCTO (IDENTIDADES) - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-25",
-      "url": "https://vacantes.pichincha.com/job/QUITO-DUENO-DE-PRODUCTO-%28IDENTIDADES%29-QUITO-QUIT-TRIBU-CIBE/1335386162/",
-      "isIT": false,
-      "firstSeen": "2026-11-24"
-    },
-    {
       "id": "sanfra-6b0715e6e5ab9eee9e95731b",
       "source": "sanfra",
       "institution": "Cooperativa San Francisco",
@@ -1311,18 +1275,6 @@
       "publishedAt": null,
       "url": "https://coacsanfra.hiringroom.com/jobs/get_vacancy/6af35e6ff81bbb1467df9e40",
       "isIT": false,
-      "firstSeen": "2026-11-20"
-    },
-    {
-      "id": "pichincha-1338406762",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "Trainee Tesorería y Analítica de Datos",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-19",
-      "url": "https://vacantes.pichincha.com/job/QUITO-Trainee-Tesorer%C3%ADa-y-Anal%C3%ADtica-de-Datos-QUIT-ANALISIS-Y/1338406762/",
-      "isIT": true,
       "firstSeen": "2026-11-20"
     },
     {
@@ -2033,6 +1985,19 @@
       "firstSeen": "2026-11-02"
     },
     {
+      "id": "pichincha-1338904862",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL COMERCIAL Y SERVICIOS - POLICENTRO",
+      "province": "GUAYAS",
+      "city": "GUAYAQUIL",
+      "publishedAt": "2026-12-08",
+      "url": "https://vacantes.pichincha.com/job/GUAYAQUIL-OFICIAL-COMERCIAL-Y-SERVICIOS-POLICENTRO-GUAY-ZONA-COSTA/1338904862/",
+      "isIT": false,
+      "firstSeen": "2026-12-08",
+      "closedOn": "2026-12-13"
+    },
+    {
       "id": "pichincha-1338903562",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -2096,6 +2061,19 @@
       "isIT": false,
       "firstSeen": "2026-12-05",
       "closedOn": "2026-12-09"
+    },
+    {
+      "id": "pichincha-1335559362",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ARQUITECTO CIBERSEGURIDAD IA - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-04",
+      "url": "https://vacantes.pichincha.com/job/QUITO-ARQUITECTO-CIBERSEGURIDAD-IA-QUITO-QUIT-ARQUITECTU/1335559362/",
+      "isIT": true,
+      "firstSeen": "2026-12-03",
+      "closedOn": "2026-12-13"
     },
     {
       "id": "pichincha-1338020062",
@@ -2629,6 +2607,19 @@
       "closedOn": "2026-12-01"
     },
     {
+      "id": "pichincha-1335386162",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "DUENO DE PRODUCTO (IDENTIDADES) - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-25",
+      "url": "https://vacantes.pichincha.com/job/QUITO-DUENO-DE-PRODUCTO-%28IDENTIDADES%29-QUITO-QUIT-TRIBU-CIBE/1335386162/",
+      "isIT": false,
+      "firstSeen": "2026-11-24",
+      "closedOn": "2026-12-13"
+    },
+    {
       "id": "pichincha-1335668362",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -2895,6 +2886,19 @@
       "isIT": false,
       "firstSeen": "2026-11-20",
       "closedOn": "2026-11-25"
+    },
+    {
+      "id": "pichincha-1338406762",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "Trainee Tesorería y Analítica de Datos",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-19",
+      "url": "https://vacantes.pichincha.com/job/QUITO-Trainee-Tesorer%C3%ADa-y-Anal%C3%ADtica-de-Datos-QUIT-ANALISIS-Y/1338406762/",
+      "isIT": true,
+      "firstSeen": "2026-11-20",
+      "closedOn": "2026-12-13"
     },
     {
       "id": "bancoguayaquil-3379",
