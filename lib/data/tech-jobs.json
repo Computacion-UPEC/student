@@ -2,17 +2,6 @@
   "collectedSince": "2026-10-16",
   "jobs": [
     {
-      "id": "devsu-4A72C5ADB0",
-      "company": "Devsu",
-      "title": "Asistente Contable Temporal",
-      "city": "",
-      "remote": true,
-      "publishedAt": "2026-12-11",
-      "url": "https://apply.workable.com/j/4A72C5ADB0",
-      "isIT": false,
-      "firstSeen": "2026-12-12"
-    },
-    {
       "id": "devsu-B9A9743D82",
       "company": "Devsu",
       "title": "Lider QA - Sector Financiero/Bancario",
@@ -264,6 +253,18 @@
       "url": "https://apply.workable.com/j/FCE05F5D8B",
       "isIT": true,
       "firstSeen": "2026-10-16"
+    },
+    {
+      "id": "devsu-4A72C5ADB0",
+      "company": "Devsu",
+      "title": "Asistente Contable Temporal",
+      "city": "",
+      "remote": true,
+      "publishedAt": "2026-12-11",
+      "url": "https://apply.workable.com/j/4A72C5ADB0",
+      "isIT": false,
+      "firstSeen": "2026-12-12",
+      "closedOn": "2026-12-13"
     },
     {
       "id": "devsu-9B914768B2",

@@ -132,16 +132,6 @@
       "firstSeen": "2026-12-02"
     },
     {
-      "id": "greenhouse-twilio-8405803",
-      "company": "Twilio",
-      "title": "Software Development Engineer 3",
-      "location": "Remote - US",
-      "route": "remoto",
-      "publishedAt": "2026-12-01",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8405803",
-      "firstSeen": "2026-12-02"
-    },
-    {
       "id": "ashby-supabase-d0d03493-8266-4cbc-ae78-cef4195e171d",
       "company": "Supabase",
       "title": "Software Engineer - Pipelines",
@@ -2017,6 +2007,17 @@
       "publishedAt": "2019-06-27",
       "url": "https://job-boards.greenhouse.io/canonical/jobs/1747487",
       "firstSeen": "2026-11-05"
+    },
+    {
+      "id": "greenhouse-twilio-8405803",
+      "company": "Twilio",
+      "title": "Software Development Engineer 3",
+      "location": "Remote - US",
+      "route": "remoto",
+      "publishedAt": "2026-12-01",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8405803",
+      "firstSeen": "2026-12-02",
+      "closedOn": "2026-12-13"
     },
     {
       "id": "ashby-supabase-30cc053e-33dc-4924-a870-2cf41c296b01",

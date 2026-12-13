@@ -464,17 +464,6 @@
       "firstSeen": "2026-12-06"
     },
     {
-      "id": "tigo-R136194",
-      "source": "tigo",
-      "company": "Tigo (ex Movistar)",
-      "title": "Gerente de Aseguramiento de Servicios",
-      "city": "Quito",
-      "publishedAt": "2026-12-04",
-      "url": "https://tigo.wd103.myworkdayjobs.com/tigocareers/job/Quito/Gerente-de-Aseguramiento-de-Servicios_R136194-1",
-      "isIT": false,
-      "firstSeen": "2026-12-07"
-    },
-    {
       "id": "holcim-1379338957",
       "source": "holcim",
       "company": "Holcim Ecuador",
@@ -5713,6 +5702,18 @@
       "isIT": false,
       "firstSeen": "2026-12-05",
       "closedOn": "2026-12-09"
+    },
+    {
+      "id": "tigo-R136194",
+      "source": "tigo",
+      "company": "Tigo (ex Movistar)",
+      "title": "Gerente de Aseguramiento de Servicios",
+      "city": "Quito",
+      "publishedAt": "2026-12-04",
+      "url": "https://tigo.wd103.myworkdayjobs.com/tigocareers/job/Quito/Gerente-de-Aseguramiento-de-Servicios_R136194-1",
+      "isIT": false,
+      "firstSeen": "2026-12-07",
+      "closedOn": "2026-12-13"
     },
     {
       "id": "tigo-R136119",
