@@ -2,6 +2,17 @@
   "collectedSince": "2026-10-22",
   "jobs": [
     {
+      "id": "tigo-R136194",
+      "source": "tigo",
+      "company": "Tigo (ex Movistar)",
+      "title": "Gerente de Aseguramiento de Servicios",
+      "city": "Quito",
+      "publishedAt": "2026-12-14",
+      "url": "https://tigo.wd103.myworkdayjobs.com/tigocareers/job/Quito/Gerente-de-Aseguramiento-de-Servicios_R136194-1",
+      "isIT": false,
+      "firstSeen": "2026-12-07"
+    },
+    {
       "id": "pronaca-27311",
       "source": "pronaca",
       "company": "Pronaca",
@@ -3250,17 +3261,6 @@
       "firstSeen": "2026-10-22"
     },
     {
-      "id": "difare-operador-de-montacarga-cde-guayaquil-2",
-      "source": "difare",
-      "company": "Difare",
-      "title": "OPERADOR DE MONTACARGA CDE – GUAYAQUIL",
-      "city": "GUAYAQUIL",
-      "publishedAt": null,
-      "url": "https://difare.evaluar.com/trabajo/operador-de-montacarga-cde-guayaquil-2/",
-      "isIT": false,
-      "firstSeen": "2026-10-22"
-    },
-    {
       "id": "difare-auxiliar-de-logistica-cde",
       "source": "difare",
       "company": "Difare",
@@ -5702,18 +5702,6 @@
       "isIT": false,
       "firstSeen": "2026-12-05",
       "closedOn": "2026-12-09"
-    },
-    {
-      "id": "tigo-R136194",
-      "source": "tigo",
-      "company": "Tigo (ex Movistar)",
-      "title": "Gerente de Aseguramiento de Servicios",
-      "city": "Quito",
-      "publishedAt": "2026-12-04",
-      "url": "https://tigo.wd103.myworkdayjobs.com/tigocareers/job/Quito/Gerente-de-Aseguramiento-de-Servicios_R136194-1",
-      "isIT": false,
-      "firstSeen": "2026-12-07",
-      "closedOn": "2026-12-13"
     },
     {
       "id": "tigo-R136119",
@@ -9782,6 +9770,18 @@
       "isIT": false,
       "firstSeen": "2026-10-23",
       "closedOn": "2026-10-24"
+    },
+    {
+      "id": "difare-operador-de-montacarga-cde-guayaquil-2",
+      "source": "difare",
+      "company": "Difare",
+      "title": "OPERADOR DE MONTACARGA CDE – GUAYAQUIL",
+      "city": "GUAYAQUIL",
+      "publishedAt": null,
+      "url": "https://difare.evaluar.com/trabajo/operador-de-montacarga-cde-guayaquil-2/",
+      "isIT": false,
+      "firstSeen": "2026-10-22",
+      "closedOn": "2026-12-14"
     },
     {
       "id": "holcim-1375133857",

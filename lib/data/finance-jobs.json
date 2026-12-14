@@ -2,6 +2,17 @@
   "collectedSince": "2026-10-16",
   "jobs": [
     {
+      "id": "pagueya-6b1edc3ac70d84547d6cbe65",
+      "source": "pagueya",
+      "institution": "Pague Ya (Grupo Pichincha)",
+      "title": "PASANTE CUMPLIMIENTO",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://pagueya.hiringroom.com/jobs/get_vacancy/6b1edc3ac70d84547d6cbe65",
+      "isIT": false,
+      "firstSeen": "2026-12-14"
+    },
+    {
       "id": "pichincha-1337185762",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -1483,17 +1494,6 @@
       "city": "Guayaquil",
       "publishedAt": null,
       "url": "https://pagueya.hiringroom.com/jobs/get_vacancy/6ac56bb70ba3c4c66e7b725c",
-      "isIT": false,
-      "firstSeen": "2026-10-22"
-    },
-    {
-      "id": "pagueya-6acd7c05bb9d54db293385c4",
-      "source": "pagueya",
-      "institution": "Pague Ya (Grupo Pichincha)",
-      "title": "PASANTE CUMPLIMIENTO",
-      "city": "Quito",
-      "publishedAt": null,
-      "url": "https://pagueya.hiringroom.com/jobs/get_vacancy/6acd7c05bb9d54db293385c4",
       "isIT": false,
       "firstSeen": "2026-10-22"
     },
@@ -4554,6 +4554,18 @@
       "isIT": false,
       "firstSeen": "2026-10-24",
       "closedOn": "2026-10-28"
+    },
+    {
+      "id": "pagueya-6acd7c05bb9d54db293385c4",
+      "source": "pagueya",
+      "institution": "Pague Ya (Grupo Pichincha)",
+      "title": "PASANTE CUMPLIMIENTO",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://pagueya.hiringroom.com/jobs/get_vacancy/6acd7c05bb9d54db293385c4",
+      "isIT": false,
+      "firstSeen": "2026-10-22",
+      "closedOn": "2026-12-14"
     },
     {
       "id": "bancoloja-6ad273a36118d36ade436997",
