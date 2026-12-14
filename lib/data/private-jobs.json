@@ -123,17 +123,6 @@
       "firstSeen": "2026-12-12"
     },
     {
-      "id": "arca-1458002900",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "PREVENDEDOR ASESOR UNIVERSAL | CEDI GUAYAQUIL SUR",
-      "city": null,
-      "publishedAt": "2026-12-11",
-      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-ASESOR-UNIVERSAL-CEDI-GUAYAQUIL-SUR/1458002900/",
-      "isIT": false,
-      "firstSeen": "2026-12-12"
-    },
-    {
       "id": "arca-1458022500",
       "source": "arca",
       "company": "Arca Continental",
@@ -297,17 +286,6 @@
       "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1834",
       "isIT": false,
       "firstSeen": "2026-11-11"
-    },
-    {
-      "id": "arca-1456917800",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "SUPERVISOR DE VENTAS | CEDI GUAYAQUIL SUR",
-      "city": null,
-      "publishedAt": "2026-12-08",
-      "url": "https://careers.arcacontal.com/job/SUPERVISOR-DE-VENTAS-CEDI-GUAYAQUIL-SUR/1456917800/",
-      "isIT": false,
-      "firstSeen": "2026-12-08"
     },
     {
       "id": "arca-1457019600",
@@ -614,17 +592,6 @@
       "city": "GUAYAQUIL",
       "publishedAt": null,
       "url": "https://difare.evaluar.com/trabajo/kae-key-account-executive/",
-      "isIT": false,
-      "firstSeen": "2026-12-03"
-    },
-    {
-      "id": "pronaca-27243",
-      "source": "pronaca",
-      "company": "Pronaca",
-      "title": "PASANTE (20008764)",
-      "city": null,
-      "publishedAt": null,
-      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27243",
       "isIT": false,
       "firstSeen": "2026-12-03"
     },
@@ -2002,17 +1969,6 @@
       "url": "https://puntonet.teamtailor.com/jobs/8684685-tecnico-de-instalacion-masiva-ambato",
       "isIT": false,
       "firstSeen": "2026-11-07"
-    },
-    {
-      "id": "pronaca-26617",
-      "source": "pronaca",
-      "company": "Pronaca",
-      "title": "PASANTE TALENTO Y CULTURA",
-      "city": null,
-      "publishedAt": null,
-      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=26617",
-      "isIT": false,
-      "firstSeen": "2026-11-06"
     },
     {
       "id": "difare-auxiliar-de-punto-de-venta-2026-sierra",
@@ -5560,6 +5516,18 @@
       "firstSeen": "2026-11-02"
     },
     {
+      "id": "arca-1458002900",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "PREVENDEDOR ASESOR UNIVERSAL | CEDI GUAYAQUIL SUR",
+      "city": null,
+      "publishedAt": "2026-12-11",
+      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-ASESOR-UNIVERSAL-CEDI-GUAYAQUIL-SUR/1458002900/",
+      "isIT": false,
+      "firstSeen": "2026-12-12",
+      "closedOn": "2026-12-14"
+    },
+    {
       "id": "arca-1449556900",
       "source": "arca",
       "company": "Arca Continental",
@@ -5594,6 +5562,18 @@
       "isIT": false,
       "firstSeen": "2026-12-11",
       "closedOn": "2026-12-12"
+    },
+    {
+      "id": "arca-1456917800",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "SUPERVISOR DE VENTAS | CEDI GUAYAQUIL SUR",
+      "city": null,
+      "publishedAt": "2026-12-08",
+      "url": "https://careers.arcacontal.com/job/SUPERVISOR-DE-VENTAS-CEDI-GUAYAQUIL-SUR/1456917800/",
+      "isIT": false,
+      "firstSeen": "2026-12-08",
+      "closedOn": "2026-12-14"
     },
     {
       "id": "claro-1810",
@@ -5774,6 +5754,18 @@
       "isIT": false,
       "firstSeen": "2026-11-05",
       "closedOn": "2026-12-04"
+    },
+    {
+      "id": "pronaca-27243",
+      "source": "pronaca",
+      "company": "Pronaca",
+      "title": "PASANTE (20008764)",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27243",
+      "isIT": false,
+      "firstSeen": "2026-12-03",
+      "closedOn": "2026-12-14"
     },
     {
       "id": "arca-1455557500",
@@ -8198,6 +8190,18 @@
       "isIT": false,
       "firstSeen": "2026-11-06",
       "closedOn": "2026-11-13"
+    },
+    {
+      "id": "pronaca-26617",
+      "source": "pronaca",
+      "company": "Pronaca",
+      "title": "PASANTE TALENTO Y CULTURA",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=26617",
+      "isIT": false,
+      "firstSeen": "2026-11-06",
+      "closedOn": "2026-12-14"
     },
     {
       "id": "holcim-1376946257",
