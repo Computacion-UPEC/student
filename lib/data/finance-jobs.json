@@ -36,6 +36,42 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "pichincha-1339066662",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL COMERCIAL Y SERVICIOS PREFERENCIAL - IBARRA",
+      "province": "IMBABURA",
+      "city": "IBARRA",
+      "publishedAt": "2026-12-15",
+      "url": "https://vacantes.pichincha.com/job/IBARRA-OFICIAL-COMERCIAL-Y-SERVICIOS-PREFERENCIAL-IBARRA-IBAR-ZONA-NORTE/1339066662/",
+      "isIT": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "pichincha-1339067862",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "PASANTE - CONTROL Y GESTIÓN TI (QUITO)",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-15",
+      "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-CONTROL-Y-GESTI%C3%93N-TI-%28QUITO%29-QUIT-CONTROL-Y/1339067862/",
+      "isIT": true,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "pichincha-1339067562",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "PASANTE ATRACCION DE TALENTO - GUAYAQUIL",
+      "province": "GUAYAS",
+      "city": "GUAYAQUIL",
+      "publishedAt": "2026-12-15",
+      "url": "https://vacantes.pichincha.com/job/GUAYAQUIL-PASANTE-ATRACCION-DE-TALENTO-GUAYAQUIL-GUAY-ATRACCION/1339067562/",
+      "isIT": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "pagueya-6b1edc3ac70d84547d6cbe65",
       "source": "pagueya",
       "institution": "Pague Ya (Grupo Pichincha)",
@@ -433,18 +469,6 @@
       "city": "QUITO",
       "publishedAt": "2026-12-08",
       "url": "https://vacantes.pichincha.com/job/QUITO-ESPECIALISTA-OPERACIONES-EMPRESAS-QUIT-OPERACIONE/1338912562/",
-      "isIT": false,
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "pichincha-1338912362",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "ESPECIALISTA OPERACIONES EMPRESAS",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-12-08",
-      "url": "https://vacantes.pichincha.com/job/QUITO-ESPECIALISTA-OPERACIONES-EMPRESAS-QUIT-OPERACIONE/1338912362/",
       "isIT": false,
       "firstSeen": "2026-12-08"
     },
@@ -1432,18 +1456,6 @@
       "firstSeen": "2026-11-28"
     },
     {
-      "id": "bancoguayaquil-3380",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "PASANTE-EDIFICIO MULTIPARQUEO BG-PRODUCTOS E INNOVACIÓN-BG",
-      "city": null,
-      "province": "Guayas",
-      "publishedAt": "2026-11-11",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3380",
-      "isIT": false,
-      "firstSeen": "2026-11-28"
-    },
-    {
       "id": "bancoloja-6a7f80a7b46faf095c50f0c4",
       "source": "bancoloja",
       "institution": "Banco de Loja",
@@ -2020,6 +2032,19 @@
       "url": "https://vacantes.pichincha.com/job/IBARRA-EJECUTIVO-DE-CREDITO-AG_-ATAHUALPA-IBARRA-IBAR-ZONA-SIERR/1338934962/",
       "isIT": false,
       "firstSeen": "2026-12-10",
+      "closedOn": "2026-12-15"
+    },
+    {
+      "id": "pichincha-1338912362",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ESPECIALISTA OPERACIONES EMPRESAS",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-08",
+      "url": "https://vacantes.pichincha.com/job/QUITO-ESPECIALISTA-OPERACIONES-EMPRESAS-QUIT-OPERACIONE/1338912362/",
+      "isIT": false,
+      "firstSeen": "2026-12-08",
       "closedOn": "2026-12-15"
     },
     {
@@ -3532,6 +3557,19 @@
       "isIT": false,
       "firstSeen": "2026-10-16",
       "closedOn": "2026-11-14"
+    },
+    {
+      "id": "bancoguayaquil-3380",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-EDIFICIO MULTIPARQUEO BG-PRODUCTOS E INNOVACIÓN-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-11-11",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3380",
+      "isIT": false,
+      "firstSeen": "2026-11-28",
+      "closedOn": "2026-12-15"
     },
     {
       "id": "bancoguayaquil-3376",

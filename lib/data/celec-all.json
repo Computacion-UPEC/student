@@ -2,6 +2,30 @@
   "source": "https://www.celec.gob.ec",
   "calls": [
     {
+      "unit": "Termopichincha",
+      "role": "Convocatoria para el Proceso de Selección Especialista De Programación Y Control De Mantenimiento Central Térmica",
+      "eligibility": "No aplica",
+      "publishedAt": "2026-12-15",
+      "closesAt": "2026-12-15",
+      "url": "https://www.celec.gob.ec/termopichincha/uncategorized/convocatoria-para-el-proceso-de-seleccion-especialista-de-programacion-y-control-de-mantenimiento-central-termica/"
+    },
+    {
+      "unit": "Termopichincha",
+      "role": "Convocatoria para el Proceso de Selección Asistente de Mantenimiento Central Térmica",
+      "eligibility": "No aplica",
+      "publishedAt": "2026-12-15",
+      "closesAt": "2026-12-15",
+      "url": "https://www.celec.gob.ec/termopichincha/uncategorized/convocatoria-para-el-proceso-de-seleccion-asistente-de-mantenimiento-central-termica/"
+    },
+    {
+      "unit": "Termopichincha",
+      "role": "Convocatoria para el Proceso de Selección Asistente de Servicios Generales",
+      "eligibility": "No aplica",
+      "publishedAt": "2026-12-15",
+      "closesAt": "2026-12-15",
+      "url": "https://www.celec.gob.ec/termopichincha/uncategorized/convocatoria-para-el-proceso-de-seleccion-asistente-de-servicios-generales/"
+    },
+    {
       "unit": "Termogas Machala",
       "role": "ESPECIALISTA DE INGENIERIA EN ESTUDIOS ELÉCTRICOS",
       "eligibility": "No aplica",

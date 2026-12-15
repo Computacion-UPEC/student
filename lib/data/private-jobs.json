@@ -68,6 +68,50 @@
       "firstSeen": "2026-12-15"
     },
     {
+      "id": "holcim-1380227057",
+      "source": "holcim",
+      "company": "Holcim Ecuador",
+      "title": "Operador/a de Equipo Pesado - Cantera (Tanquero) - Guayaquil",
+      "city": "Guayaquil",
+      "publishedAt": null,
+      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Operadora-de-Equipo-Pesado-Cantera-%28Tanquero%29-Guayaquil/1380227057/",
+      "isIT": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "arca-1458713900",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "VENDEDOR | CEDI EL COCA",
+      "city": null,
+      "publishedAt": "2026-12-15",
+      "url": "https://careers.arcacontal.com/job/VENDEDOR-CEDI-EL-COCA/1458713900/",
+      "isIT": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "arca-1458745000",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "PASANTE | PLANTA SANTO DOMINGO",
+      "city": null,
+      "publishedAt": "2026-12-15",
+      "url": "https://careers.arcacontal.com/job/SDO-Santo-Domingo-PASANTE-PLANTA-SANTO-DOMINGO-230101/1458745000/",
+      "isIT": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "farmaenlace-1339061862",
+      "source": "farmaenlace",
+      "company": "Farmaenlace",
+      "title": "COSMETOLOGA",
+      "city": "Guayaquil",
+      "publishedAt": null,
+      "url": "https://trabajaconnosotros.farmaenlace.com/job/Guayaquil-COSMETOLOGA/1339061862/",
+      "isIT": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "tigo-R136194",
       "source": "tigo",
       "company": "Tigo (ex Movistar)",
@@ -176,17 +220,6 @@
       "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27311",
       "isIT": false,
       "firstSeen": "2026-12-12"
-    },
-    {
-      "id": "arca-1450560000",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "AYUDANTE DE BODEGA | CEDI BABAHOYO",
-      "city": null,
-      "publishedAt": "2026-12-12",
-      "url": "https://careers.arcacontal.com/job/RIO-Babahoyo-AYUDANTE-DE-BODEGA-CEDI-BABAHOYO-Dip-Baba/1450560000/",
-      "isIT": false,
-      "firstSeen": "2026-11-13"
     },
     {
       "id": "netlife-pasante-de-selección-quito",
@@ -5514,6 +5547,18 @@
       "url": "https://empleo.elrosado.com/Postulante/frmAplicacionSociedad",
       "isIT": false,
       "firstSeen": "2026-11-02"
+    },
+    {
+      "id": "arca-1450560000",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "AYUDANTE DE BODEGA | CEDI BABAHOYO",
+      "city": null,
+      "publishedAt": "2026-12-12",
+      "url": "https://careers.arcacontal.com/job/RIO-Babahoyo-AYUDANTE-DE-BODEGA-CEDI-BABAHOYO-Dip-Baba/1450560000/",
+      "isIT": false,
+      "firstSeen": "2026-11-13",
+      "closedOn": "2026-12-15"
     },
     {
       "id": "arca-1457880900",
