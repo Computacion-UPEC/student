@@ -1,6 +1,6 @@
 {
   "source": "https://www.celec.gob.ec",
-  "exportedAt": "2026-12-11",
+  "exportedAt": "2026-12-15",
   "jobs": [
     {
       "id": "celec-e0d13a5510",
@@ -320,7 +320,7 @@
       "openings": "",
       "publishedAt": "2026-12-10",
       "closesAt": "2026-12-14",
-      "statusAtScrape": "Abierta",
+      "statusAtScrape": "Cerrada",
       "code": "",
       "url": "https://www.celec.gob.ec/cocacodo/wp-content/uploads/2026/12/CONVOCATORIA_PROCESOS_AMAZONICOS.pdf",
       "firstSeen": "2026-12-11"

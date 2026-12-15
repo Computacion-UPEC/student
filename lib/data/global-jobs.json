@@ -2,6 +2,28 @@
   "collectedSince": "2026-11-05",
   "jobs": [
     {
+      "id": "greenhouse-databricks-8980152002",
+      "company": "Databricks",
+      "title": "Forward Deployed Engineer- Montreal, CA",
+      "location": "Montréal, Canada",
+      "route": "patrocinio",
+      "canadaLmia": 3,
+      "publishedAt": "2026-12-14",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980152002",
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "greenhouse-databricks-8980150002",
+      "company": "Databricks",
+      "title": "Forward Deployed Engineer- Toronto, CA",
+      "location": "Toronto, Canada",
+      "route": "patrocinio",
+      "canadaLmia": 3,
+      "publishedAt": "2026-12-14",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980150002",
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "greenhouse-affirm-8223056003",
       "company": "Affirm",
       "title": "Analytics Lead, Full Stack (Merchant Pricing)",
@@ -384,17 +406,6 @@
       "canadaLmia": 5,
       "publishedAt": "2026-11-09",
       "url": "https://job-boards.greenhouse.io/affirm/jobs/8197327003",
-      "firstSeen": "2026-11-09"
-    },
-    {
-      "id": "greenhouse-affirm-8197336003",
-      "company": "Affirm",
-      "title": "Senior Software Engineer, Backend (Trust & Safety)",
-      "location": "Remote Canada",
-      "route": "patrocinio",
-      "canadaLmia": 5,
-      "publishedAt": "2026-11-09",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8197336003",
       "firstSeen": "2026-11-09"
     },
     {
@@ -925,17 +936,6 @@
       "firstSeen": "2026-11-05"
     },
     {
-      "id": "greenhouse-stripe-8155002",
-      "company": "Stripe",
-      "title": "Product Designer, Link",
-      "location": "US / Canada",
-      "route": "patrocinio",
-      "canadaLmia": 17,
-      "publishedAt": "2026-08-24",
-      "url": "https://stripe.com/jobs/search?gh_jid=8155002",
-      "firstSeen": "2026-11-05"
-    },
-    {
       "id": "greenhouse-affirm-7927799003",
       "company": "Affirm",
       "title": "Senior Software Engineer, Frontend (App Experience)",
@@ -1137,17 +1137,6 @@
       "canadaLmia": 5,
       "publishedAt": "2026-05-07",
       "url": "https://job-boards.greenhouse.io/affirm/jobs/7719649003",
-      "firstSeen": "2026-11-05"
-    },
-    {
-      "id": "greenhouse-affirm-7701911003",
-      "company": "Affirm",
-      "title": "Manager, Software Engineering (Resilience Engineering)",
-      "location": "Remote Canada",
-      "route": "patrocinio",
-      "canadaLmia": 5,
-      "publishedAt": "2026-04-30",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/7701911003",
       "firstSeen": "2026-11-05"
     },
     {
@@ -2125,6 +2114,18 @@
       "closedOn": "2026-12-08"
     },
     {
+      "id": "greenhouse-affirm-8197336003",
+      "company": "Affirm",
+      "title": "Senior Software Engineer, Backend (Trust & Safety)",
+      "location": "Remote Canada",
+      "route": "patrocinio",
+      "canadaLmia": 5,
+      "publishedAt": "2026-11-09",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8197336003",
+      "firstSeen": "2026-11-09",
+      "closedOn": "2026-12-15"
+    },
+    {
       "id": "greenhouse-affirm-8196114003",
       "company": "Affirm",
       "title": "Software Engineer II, Backend",
@@ -2466,6 +2467,18 @@
       "closedOn": "2026-11-10"
     },
     {
+      "id": "greenhouse-stripe-8155002",
+      "company": "Stripe",
+      "title": "Product Designer, Link",
+      "location": "US / Canada",
+      "route": "patrocinio",
+      "canadaLmia": 17,
+      "publishedAt": "2026-08-24",
+      "url": "https://stripe.com/jobs/search?gh_jid=8155002",
+      "firstSeen": "2026-11-05",
+      "closedOn": "2026-12-15"
+    },
+    {
       "id": "greenhouse-affirm-7819451003",
       "company": "Affirm",
       "title": "Staff CIAM Software Engineer",
@@ -2617,6 +2630,18 @@
       "url": "https://stripe.com/jobs/search?gh_jid=7913700",
       "firstSeen": "2026-11-05",
       "closedOn": "2026-11-25"
+    },
+    {
+      "id": "greenhouse-affirm-7701911003",
+      "company": "Affirm",
+      "title": "Manager, Software Engineering (Resilience Engineering)",
+      "location": "Remote Canada",
+      "route": "patrocinio",
+      "canadaLmia": 5,
+      "publishedAt": "2026-04-30",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7701911003",
+      "firstSeen": "2026-11-05",
+      "closedOn": "2026-12-15"
     },
     {
       "id": "greenhouse-affirm-7663436003",

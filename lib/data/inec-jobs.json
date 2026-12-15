@@ -2,6 +2,20 @@
   "source": "https://www.ecuadorencifras.gob.ec/institucional/trabaja-con-nosotros/",
   "jobs": [
     {
+      "id": "Convocatoria_Especialista_dean_ac_14_dic.pdf#Especialista en Procesamiento de Datos y Homologación de Campos de Educación",
+      "title": "Especialista en Procesamiento de Datos y Homologación de Campos de Educación",
+      "group": "Civil",
+      "contract": "Servicios Profesionales",
+      "project": "Dirección de Estudios y Análisis de la Información",
+      "place": "Administración Central",
+      "deadlineText": "Hasta las 17h00 del 16 de diciembre de 2026",
+      "closesAt": "2026-12-16T17:00:00-05:00",
+      "url": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Trabaja_con_Nosotros/2026/Convocatoria_Especialista_dean_ac_14_dic.pdf",
+      "isIT": true,
+      "firstSeen": "2026-12-15",
+      "applyUrl": "https://aplicaciones2.ecuadorencifras.gob.ec/encuestas/index.php/752424?lang=es"
+    },
+    {
       "id": "CONVOCATORIA_dean_ac_08_dic.pdf#Analista de Procesamiento y Homologación de Datos",
       "title": "Analista de Procesamiento y Homologación de Datos",
       "group": "Civil",

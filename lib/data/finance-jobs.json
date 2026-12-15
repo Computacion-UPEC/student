@@ -2,6 +2,40 @@
   "collectedSince": "2026-10-16",
   "jobs": [
     {
+      "id": "pichincha-1337753162",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "EJECUTIVO DE CREDITO C - AG. EL ANGEL",
+      "province": "CARCHI",
+      "city": "ESPEJO",
+      "publishedAt": "2026-12-15",
+      "url": "https://vacantes.pichincha.com/job/ESPEJO-EJECUTIVO-DE-CREDITO-C-AG_-EL-ANGEL-TULC-ZONA-SIERR/1337753162/",
+      "isIT": false,
+      "firstSeen": "2026-10-27"
+    },
+    {
+      "id": "pagueya-6b1c72dc035d0bfdb53431f7",
+      "source": "pagueya",
+      "institution": "Pague Ya (Grupo Pichincha)",
+      "title": "JEFE SERVICIO AL CLIENTE QUITO",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://pagueya.hiringroom.com/jobs/get_vacancy/6b1c72dc035d0bfdb53431f7",
+      "isIT": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "bolivariano-6b20059393cb5e7d9a138a4a",
+      "source": "bolivariano",
+      "institution": "Banco Bolivariano",
+      "title": "Pasante Operaciones Centrales",
+      "city": "Guayaquil",
+      "publishedAt": null,
+      "url": "https://bancobolivariano.hiringroom.com/jobs/get_vacancy/6b20059393cb5e7d9a138a4a",
+      "isIT": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
       "id": "pagueya-6b1edc3ac70d84547d6cbe65",
       "source": "pagueya",
       "institution": "Pague Ya (Grupo Pichincha)",
@@ -11,6 +45,102 @@
       "url": "https://pagueya.hiringroom.com/jobs/get_vacancy/6b1edc3ac70d84547d6cbe65",
       "isIT": false,
       "firstSeen": "2026-12-14"
+    },
+    {
+      "id": "pichincha-1339017462",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "TEAM COACH - QUITO (PRESENCIAL)",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-14",
+      "url": "https://vacantes.pichincha.com/job/QUITO-TEAM-COACH-QUITO-%28PRESENCIAL%29-QUIT-COE-LEAN-A/1339017462/",
+      "isIT": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "pichincha-1339022262",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "PASANTE - ARQUITECTURA DE PLATAFORMA (QUITO)",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-14",
+      "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-ARQUITECTURA-DE-PLATAFORMA-%28QUITO%29-QUIT-ARQUITECTU/1339022262/",
+      "isIT": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "pichincha-1339027262",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "PASANTE DE ATRACCION DE TALENTO - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-14",
+      "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-DE-ATRACCION-DE-TALENTO-QUITO-QUIT-ATRACCION/1339027262/",
+      "isIT": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "pichincha-1339039262",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ESPECIALISTA GESTION FINANCIERA - TEMPORAL QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-14",
+      "url": "https://vacantes.pichincha.com/job/QUITO-ESPECIALISTA-GESTION-FINANCIERA-TEMPORAL-QUITO-QUIT-GESTION-CO/1339039262/",
+      "isIT": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "bancoguayaquil-3408",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-EDIFICIO MULTIPARQUEO BG-SEGMENTO EMPRESAS-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-14",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3408",
+      "isIT": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "bancoguayaquil-3419",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "DEVELOPER SR-MATRIZ-EDIFICIO PRINCIPAL-TECNOLOGIA-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-14",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3419",
+      "isIT": true,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "bancoguayaquil-3420",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "APPLICATION ARCHITECT-MATRIZ-EDIFICIO PRINCIPAL-TECNOLOGIA-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-14",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3420",
+      "isIT": false,
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "bancoguayaquil-3421",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "TECHNICAL OWNER - HABILITADORA-MATRIZ-EDIFICIO PRINCIPAL-TECNOLOGIA-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-14",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3421",
+      "isIT": true,
+      "firstSeen": "2026-12-15"
     },
     {
       "id": "pichincha-1337185762",
@@ -212,6 +342,18 @@
       "firstSeen": "2026-12-11"
     },
     {
+      "id": "bancoguayaquil-3418",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "EJECUTIVO DE ESTABLECIMIENTOS-MATRIZ-EDIFICIO PRINCIPAL-MEDIOS DE PAGO-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-10",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3418",
+      "isIT": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "pichincha-1334907762",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -221,18 +363,6 @@
       "publishedAt": "2026-12-09",
       "url": "https://vacantes.pichincha.com/job/QUITO-ARQUITECTO-EMPRESARIAL-QUITO-QUIT-ARQUITECTU/1334907762/",
       "isIT": true,
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "pichincha-1332605362",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "OFICIAL COMERCIAL Y SERVICIOS - TENA",
-      "province": "NAPO",
-      "city": "TENA",
-      "publishedAt": "2026-12-09",
-      "url": "https://vacantes.pichincha.com/job/TENA-OFICIAL-COMERCIAL-Y-SERVICIOS-TENA-TENA-REGION-CEN/1332605362/",
-      "isIT": false,
       "firstSeen": "2026-12-08"
     },
     {
@@ -248,14 +378,14 @@
       "firstSeen": "2026-12-10"
     },
     {
-      "id": "pichincha-1338934962",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "EJECUTIVO DE CREDITO - AG. ATAHUALPA IBARRA",
-      "province": "IMBABURA",
-      "city": "IBARRA",
+      "id": "bancoguayaquil-3417",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-MATRIZ- EDIFICIO ANEXO-SEGURIDAD INTEGRAL-BG",
+      "city": null,
+      "province": "Guayas",
       "publishedAt": "2026-12-09",
-      "url": "https://vacantes.pichincha.com/job/IBARRA-EJECUTIVO-DE-CREDITO-AG_-ATAHUALPA-IBARRA-IBAR-ZONA-SIERR/1338934962/",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3417",
       "isIT": false,
       "firstSeen": "2026-12-10"
     },
@@ -422,18 +552,6 @@
       "firstSeen": "2026-12-03"
     },
     {
-      "id": "pichincha-1338779662",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "EXPERTO MINERIA Y TRANSFORMACION PROCESOS",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-12-03",
-      "url": "https://vacantes.pichincha.com/job/QUITO-EXPERTO-MINERIA-Y-TRANSFORMACION-PROCESOS-QUIT-TRANSFORMA/1338779662/",
-      "isIT": false,
-      "firstSeen": "2026-12-03"
-    },
-    {
       "id": "pichincha-1338787462",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -469,14 +587,14 @@
       "firstSeen": "2026-12-03"
     },
     {
-      "id": "pichincha-1338782962",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "EJECUTIVO SERVICIOS TRANSACCIONALES - ESMERALDAS",
-      "province": "ESMERALDAS",
-      "city": "ESMERALDAS",
+      "id": "bancoguayaquil-3413",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-EDIFICIO MULTIPARQUEO BG-PRODUCTOS E INNOVACIÓN-BG",
+      "city": null,
+      "province": "Guayas",
       "publishedAt": "2026-12-03",
-      "url": "https://vacantes.pichincha.com/job/ESMERALDAS-EJECUTIVO-SERVICIOS-TRANSACCIONALES-ESMERALDAS-ESME-ZONA-ESMER/1338782962/",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3413",
       "isIT": false,
       "firstSeen": "2026-12-03"
     },
@@ -524,6 +642,18 @@
       "city": "QUITO",
       "publishedAt": "2026-12-02",
       "url": "https://vacantes.pichincha.com/job/QUITO-EXPERTO-MARCA-BANCO-PICHINCHA-QUITO-QUIT-MARCA/1338756962/",
+      "isIT": false,
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "bancoguayaquil-3412",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-EDIFICIO MULTIPARQUEO BG-PRODUCTOS E INNOVACIÓN-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-02",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3412",
       "isIT": false,
       "firstSeen": "2026-12-03"
     },
@@ -962,17 +1092,6 @@
       "firstSeen": "2026-11-28"
     },
     {
-      "id": "bgr-6ae4df16f91bb793abdf5574",
-      "source": "bgr",
-      "institution": "Banco General Rumiñahui",
-      "title": "Abogado Junior",
-      "city": "Quito",
-      "publishedAt": null,
-      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6ae4df16f91bb793abdf5574",
-      "isIT": false,
-      "firstSeen": "2026-11-28"
-    },
-    {
       "id": "bgr-6adbb97dd60ada0abfef039a",
       "source": "bgr",
       "institution": "Banco General Rumiñahui",
@@ -1241,6 +1360,18 @@
       "firstSeen": "2026-11-19"
     },
     {
+      "id": "bancoguayaquil-3379",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "ANALISTA DE RELACION CORPORATIVA-MATRIZ-EDIFICIO PRINCIPAL-SOSTENIBILIDAD Y ASUNTOS CORPORATIVOS-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-11-19",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3379",
+      "isIT": false,
+      "firstSeen": "2026-12-01"
+    },
+    {
       "id": "pichincha-1338358662",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -1265,16 +1396,52 @@
       "firstSeen": "2026-11-19"
     },
     {
-      "id": "pichincha-1332558062",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "LIDER REDES Y COMUNICACIONES",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-17",
-      "url": "https://vacantes.pichincha.com/job/QUITO-LIDER-REDES-Y-COMUNICACIONES-QUIT-INFRAESTRU/1332558062/",
-      "isIT": true,
-      "firstSeen": "2026-10-16"
+      "id": "bancoguayaquil-3251",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PRODUCT ANALYST EVERYDAY BANKING - SELF Y FULL SERVICE-SUCURSAL MAYOR QUITO-PRODUCTOS E INNOVACION-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-11-16",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3251",
+      "isIT": false,
+      "firstSeen": "2026-11-28"
+    },
+    {
+      "id": "bancoguayaquil-3387",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-MATRIZ-EDIFICIO PRINCIPAL-TECNOLOGIA-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-11-16",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3387",
+      "isIT": false,
+      "firstSeen": "2026-11-28"
+    },
+    {
+      "id": "bancoguayaquil-3377",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-SUCURSAL MAYOR QUITO-BANCA EMPRESAS Y CADENA DE VALOR-BG",
+      "city": null,
+      "province": "Pichincha",
+      "publishedAt": "2026-11-11",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3377",
+      "isIT": false,
+      "firstSeen": "2026-11-28"
+    },
+    {
+      "id": "bancoguayaquil-3380",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-EDIFICIO MULTIPARQUEO BG-PRODUCTOS E INNOVACIÓN-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-11-11",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3380",
+      "isIT": false,
+      "firstSeen": "2026-11-28"
     },
     {
       "id": "bancoloja-6a7f80a7b46faf095c50f0c4",
@@ -1286,6 +1453,30 @@
       "url": "https://bancoloja.hiringroom.com/jobs/get_vacancy/6a7f80a7b46faf095c50f0c4",
       "isIT": false,
       "firstSeen": "2026-11-09"
+    },
+    {
+      "id": "bancoguayaquil-3366",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-EDIFICIO MULTIPARQUEO BG-PRODUCTOS E INNOVACION-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-11-06",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3366",
+      "isIT": false,
+      "firstSeen": "2026-11-28"
+    },
+    {
+      "id": "bancoguayaquil-3368",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "ASESOR COMERCIAL-AGENCIA AZOGUEZ",
+      "city": null,
+      "province": "Cañar",
+      "publishedAt": "2026-11-06",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3368",
+      "isIT": false,
+      "firstSeen": "2026-11-28"
     },
     {
       "id": "pagueya-6ae0c9e4a2045997eaee439c",
@@ -1675,6 +1866,102 @@
       "firstSeen": "2026-10-16"
     },
     {
+      "id": "bancoguayaquil-3291",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "DATA ARCHITECT - CUSTOMER CARE-MATRIZ-EDIFICIO PRINCIPAL-TECNOLOGIA-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-09-29",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3291",
+      "isIT": true,
+      "firstSeen": "2026-11-28"
+    },
+    {
+      "id": "bancoguayaquil-3286",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-MATRIZ-EDIFICIO PRINCIPAL-BANCA EMPRESAS Y CADENA DE VALOR-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-09-23",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3286",
+      "isIT": false,
+      "firstSeen": "2026-11-28"
+    },
+    {
+      "id": "bancoguayaquil-3178",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "UX DESIGNER-EDIFICIO MULTIPARQUEO BG-PRODUCTOS E INNOVACIÓN-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-09-22",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3178",
+      "isIT": true,
+      "firstSeen": "2026-11-28"
+    },
+    {
+      "id": "bancoguayaquil-3260",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-MATRIZ-EDIFICIO PRINCIPAL-TRIBU ANALITICA Y DATA-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-09-17",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3260",
+      "isIT": true,
+      "firstSeen": "2026-11-28"
+    },
+    {
+      "id": "bancoguayaquil-3191",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-MATRIZ-EDIFICIO PRINCIPAL-BANCA EMPRESAS Y CADENA DE VALOR-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-08-20",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3191",
+      "isIT": false,
+      "firstSeen": "2026-11-28"
+    },
+    {
+      "id": "bancoguayaquil-3071",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-MATRIZ-EDIFICIO PRINCIPAL-SEGMENTO PERSONAS-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-06-30",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3071",
+      "isIT": false,
+      "firstSeen": "2026-11-28"
+    },
+    {
+      "id": "bancoguayaquil-2762",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "DATA ARCHITECT-MATRIZ-EDIFICIO PRINCIPAL-TECNOLOGIA-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-03-17",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/2762",
+      "isIT": true,
+      "firstSeen": "2026-11-28"
+    },
+    {
+      "id": "bancoguayaquil-2763",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "DATA ENGINEER LEAD-MATRIZ-EDIFICIO PRINCIPAL-TECNOLOGIA-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-03-17",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/2763",
+      "isIT": true,
+      "firstSeen": "2026-11-28"
+    },
+    {
       "id": "cacpeco-699f09b7dfa11bade63b0e4f",
       "source": "cacpeco",
       "institution": "CACPECO",
@@ -1710,30 +1997,30 @@
       "closedOn": "2026-12-14"
     },
     {
-      "id": "bancoguayaquil-3418",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "EJECUTIVO DE ESTABLECIMIENTOS-MATRIZ-EDIFICIO PRINCIPAL-MEDIOS DE PAGO-BG",
-      "city": null,
-      "province": "Guayas",
-      "publishedAt": "2026-12-10",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3418",
+      "id": "pichincha-1332605362",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL COMERCIAL Y SERVICIOS - TENA",
+      "province": "NAPO",
+      "city": "TENA",
+      "publishedAt": "2026-12-09",
+      "url": "https://vacantes.pichincha.com/job/TENA-OFICIAL-COMERCIAL-Y-SERVICIOS-TENA-TENA-REGION-CEN/1332605362/",
       "isIT": false,
-      "firstSeen": "2026-12-11",
-      "closedOn": "2026-12-14"
+      "firstSeen": "2026-12-08",
+      "closedOn": "2026-12-15"
     },
     {
-      "id": "bancoguayaquil-3417",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "PASANTE-MATRIZ- EDIFICIO ANEXO-SEGURIDAD INTEGRAL-BG",
-      "city": null,
-      "province": "Guayas",
+      "id": "pichincha-1338934962",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "EJECUTIVO DE CREDITO - AG. ATAHUALPA IBARRA",
+      "province": "IMBABURA",
+      "city": "IBARRA",
       "publishedAt": "2026-12-09",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3417",
+      "url": "https://vacantes.pichincha.com/job/IBARRA-EJECUTIVO-DE-CREDITO-AG_-ATAHUALPA-IBARRA-IBAR-ZONA-SIERR/1338934962/",
       "isIT": false,
       "firstSeen": "2026-12-10",
-      "closedOn": "2026-12-14"
+      "closedOn": "2026-12-15"
     },
     {
       "id": "pichincha-1338904862",
@@ -1892,17 +2179,30 @@
       "closedOn": "2026-12-08"
     },
     {
-      "id": "bancoguayaquil-3413",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "PASANTE-EDIFICIO MULTIPARQUEO BG-PRODUCTOS E INNOVACIÓN-BG",
-      "city": null,
-      "province": "Guayas",
+      "id": "pichincha-1338779662",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "EXPERTO MINERIA Y TRANSFORMACION PROCESOS",
+      "province": "PICHINCHA",
+      "city": "QUITO",
       "publishedAt": "2026-12-03",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3413",
+      "url": "https://vacantes.pichincha.com/job/QUITO-EXPERTO-MINERIA-Y-TRANSFORMACION-PROCESOS-QUIT-TRANSFORMA/1338779662/",
       "isIT": false,
       "firstSeen": "2026-12-03",
-      "closedOn": "2026-12-14"
+      "closedOn": "2026-12-15"
+    },
+    {
+      "id": "pichincha-1338782962",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "EJECUTIVO SERVICIOS TRANSACCIONALES - ESMERALDAS",
+      "province": "ESMERALDAS",
+      "city": "ESMERALDAS",
+      "publishedAt": "2026-12-03",
+      "url": "https://vacantes.pichincha.com/job/ESMERALDAS-EJECUTIVO-SERVICIOS-TRANSACCIONALES-ESMERALDAS-ESME-ZONA-ESMER/1338782962/",
+      "isIT": false,
+      "firstSeen": "2026-12-03",
+      "closedOn": "2026-12-15"
     },
     {
       "id": "pichincha-1337457762",
@@ -1942,19 +2242,6 @@
       "isIT": false,
       "firstSeen": "2026-12-03",
       "closedOn": "2026-12-04"
-    },
-    {
-      "id": "bancoguayaquil-3412",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "PASANTE-EDIFICIO MULTIPARQUEO BG-PRODUCTOS E INNOVACIÓN-BG",
-      "city": null,
-      "province": "Guayas",
-      "publishedAt": "2026-12-02",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3412",
-      "isIT": false,
-      "firstSeen": "2026-12-03",
-      "closedOn": "2026-12-14"
     },
     {
       "id": "bancoguayaquil-3411",
@@ -2033,6 +2320,18 @@
       "isIT": false,
       "firstSeen": "2026-12-01",
       "closedOn": "2026-12-01"
+    },
+    {
+      "id": "bgr-6ae4df16f91bb793abdf5574",
+      "source": "bgr",
+      "institution": "Banco General Rumiñahui",
+      "title": "Abogado Junior",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6ae4df16f91bb793abdf5574",
+      "isIT": false,
+      "firstSeen": "2026-11-28",
+      "closedOn": "2026-12-15"
     },
     {
       "id": "pichincha-1338632562",
@@ -2678,19 +2977,6 @@
       "closedOn": "2026-12-13"
     },
     {
-      "id": "bancoguayaquil-3379",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "ANALISTA DE RELACION CORPORATIVA-MATRIZ-EDIFICIO PRINCIPAL-SOSTENIBILIDAD Y ASUNTOS CORPORATIVOS-BG",
-      "city": null,
-      "province": "Guayas",
-      "publishedAt": "2026-11-19",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3379",
-      "isIT": false,
-      "firstSeen": "2026-12-01",
-      "closedOn": "2026-12-12"
-    },
-    {
       "id": "pichincha-1335783562",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -2884,6 +3170,19 @@
       "closedOn": "2026-11-21"
     },
     {
+      "id": "pichincha-1332558062",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "LIDER REDES Y COMUNICACIONES",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-17",
+      "url": "https://vacantes.pichincha.com/job/QUITO-LIDER-REDES-Y-COMUNICACIONES-QUIT-INFRAESTRU/1332558062/",
+      "isIT": true,
+      "firstSeen": "2026-10-16",
+      "closedOn": "2026-12-15"
+    },
+    {
       "id": "pichincha-1338323362",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -2999,32 +3298,6 @@
       "isIT": false,
       "firstSeen": "2026-11-18",
       "closedOn": "2026-11-21"
-    },
-    {
-      "id": "bancoguayaquil-3251",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "PRODUCT ANALYST EVERYDAY BANKING - SELF Y FULL SERVICE-SUCURSAL MAYOR QUITO-PRODUCTOS E INNOVACION-BG",
-      "city": null,
-      "province": "Guayas",
-      "publishedAt": "2026-11-16",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3251",
-      "isIT": false,
-      "firstSeen": "2026-11-28",
-      "closedOn": "2026-12-14"
-    },
-    {
-      "id": "bancoguayaquil-3387",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "PASANTE-MATRIZ-EDIFICIO PRINCIPAL-TECNOLOGIA-BG",
-      "city": null,
-      "province": "Guayas",
-      "publishedAt": "2026-11-16",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3387",
-      "isIT": false,
-      "firstSeen": "2026-11-28",
-      "closedOn": "2026-12-14"
     },
     {
       "id": "pichincha-1338293162",
@@ -3274,32 +3547,6 @@
       "closedOn": "2026-12-14"
     },
     {
-      "id": "bancoguayaquil-3377",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "PASANTE-SUCURSAL MAYOR QUITO-BANCA EMPRESAS Y CADENA DE VALOR-BG",
-      "city": null,
-      "province": "Pichincha",
-      "publishedAt": "2026-11-11",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3377",
-      "isIT": false,
-      "firstSeen": "2026-11-28",
-      "closedOn": "2026-12-14"
-    },
-    {
-      "id": "bancoguayaquil-3380",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "PASANTE-EDIFICIO MULTIPARQUEO BG-PRODUCTOS E INNOVACIÓN-BG",
-      "city": null,
-      "province": "Guayas",
-      "publishedAt": "2026-11-11",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3380",
-      "isIT": false,
-      "firstSeen": "2026-11-28",
-      "closedOn": "2026-12-14"
-    },
-    {
       "id": "bancoguayaquil-3375",
       "source": "bancoguayaquil",
       "institution": "Banco Guayaquil",
@@ -3541,32 +3788,6 @@
       "isIT": false,
       "firstSeen": "2026-10-26",
       "closedOn": "2026-11-07"
-    },
-    {
-      "id": "bancoguayaquil-3366",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "PASANTE-EDIFICIO MULTIPARQUEO BG-PRODUCTOS E INNOVACION-BG",
-      "city": null,
-      "province": "Guayas",
-      "publishedAt": "2026-11-06",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3366",
-      "isIT": false,
-      "firstSeen": "2026-11-28",
-      "closedOn": "2026-12-14"
-    },
-    {
-      "id": "bancoguayaquil-3368",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "ASESOR COMERCIAL-AGENCIA AZOGUEZ",
-      "city": null,
-      "province": "Cañar",
-      "publishedAt": "2026-11-06",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3368",
-      "isIT": false,
-      "firstSeen": "2026-11-28",
-      "closedOn": "2026-12-14"
     },
     {
       "id": "bancoguayaquil-3367",
@@ -4342,19 +4563,6 @@
       "city": "MILAGRO",
       "publishedAt": "2026-10-26",
       "url": "https://vacantes.pichincha.com/job/MILAGRO-EJECUTIVO-SERVICIOS-TRANSACCIONALES-MILAGRO-GUAY-REGION-COS/1337742862/",
-      "isIT": false,
-      "firstSeen": "2026-10-27",
-      "closedOn": "2026-10-31"
-    },
-    {
-      "id": "pichincha-1337753162",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "EJECUTIVO DE CREDITO C - AG. EL ANGEL",
-      "province": "CARCHI",
-      "city": "ESPEJO",
-      "publishedAt": "2026-10-26",
-      "url": "https://vacantes.pichincha.com/job/ESPEJO-EJECUTIVO-DE-CREDITO-C-AG_-EL-ANGEL-TULC-ZONA-SIERR/1337753162/",
       "isIT": false,
       "firstSeen": "2026-10-27",
       "closedOn": "2026-10-31"
@@ -5352,19 +5560,6 @@
       "closedOn": "2026-10-20"
     },
     {
-      "id": "bancoguayaquil-3291",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "DATA ARCHITECT - CUSTOMER CARE-MATRIZ-EDIFICIO PRINCIPAL-TECNOLOGIA-BG",
-      "city": null,
-      "province": "Guayas",
-      "publishedAt": "2026-09-29",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3291",
-      "isIT": true,
-      "firstSeen": "2026-11-28",
-      "closedOn": "2026-12-14"
-    },
-    {
       "id": "bancoguayaquil-3292",
       "source": "bancoguayaquil",
       "institution": "Banco Guayaquil",
@@ -5417,32 +5612,6 @@
       "closedOn": "2026-10-17"
     },
     {
-      "id": "bancoguayaquil-3286",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "PASANTE-MATRIZ-EDIFICIO PRINCIPAL-BANCA EMPRESAS Y CADENA DE VALOR-BG",
-      "city": null,
-      "province": "Guayas",
-      "publishedAt": "2026-09-23",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3286",
-      "isIT": false,
-      "firstSeen": "2026-11-28",
-      "closedOn": "2026-12-14"
-    },
-    {
-      "id": "bancoguayaquil-3178",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "UX DESIGNER-EDIFICIO MULTIPARQUEO BG-PRODUCTOS E INNOVACIÓN-BG",
-      "city": null,
-      "province": "Guayas",
-      "publishedAt": "2026-09-22",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3178",
-      "isIT": true,
-      "firstSeen": "2026-11-28",
-      "closedOn": "2026-12-14"
-    },
-    {
       "id": "bancoguayaquil-3277",
       "source": "bancoguayaquil",
       "institution": "Banco Guayaquil",
@@ -5482,19 +5651,6 @@
       "closedOn": "2026-12-08"
     },
     {
-      "id": "bancoguayaquil-3260",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "PASANTE-MATRIZ-EDIFICIO PRINCIPAL-TRIBU ANALITICA Y DATA-BG",
-      "city": null,
-      "province": "Guayas",
-      "publishedAt": "2026-09-17",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3260",
-      "isIT": true,
-      "firstSeen": "2026-11-28",
-      "closedOn": "2026-12-14"
-    },
-    {
       "id": "bancoguayaquil-3269",
       "source": "bancoguayaquil",
       "institution": "Banco Guayaquil",
@@ -5506,19 +5662,6 @@
       "isIT": false,
       "firstSeen": "2026-11-28",
       "closedOn": "2026-12-01"
-    },
-    {
-      "id": "bancoguayaquil-3191",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "PASANTE-MATRIZ-EDIFICIO PRINCIPAL-BANCA EMPRESAS Y CADENA DE VALOR-BG",
-      "city": null,
-      "province": "Guayas",
-      "publishedAt": "2026-08-20",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3191",
-      "isIT": false,
-      "firstSeen": "2026-11-28",
-      "closedOn": "2026-12-14"
     },
     {
       "id": "bancoguayaquil-2569",
@@ -5545,45 +5688,6 @@
       "isIT": false,
       "firstSeen": "2026-11-28",
       "closedOn": "2026-12-12"
-    },
-    {
-      "id": "bancoguayaquil-3071",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "PASANTE-MATRIZ-EDIFICIO PRINCIPAL-SEGMENTO PERSONAS-BG",
-      "city": null,
-      "province": "Guayas",
-      "publishedAt": "2026-06-30",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3071",
-      "isIT": false,
-      "firstSeen": "2026-11-28",
-      "closedOn": "2026-12-14"
-    },
-    {
-      "id": "bancoguayaquil-2762",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "DATA ARCHITECT-MATRIZ-EDIFICIO PRINCIPAL-TECNOLOGIA-BG",
-      "city": null,
-      "province": "Guayas",
-      "publishedAt": "2026-03-17",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/2762",
-      "isIT": true,
-      "firstSeen": "2026-11-28",
-      "closedOn": "2026-12-14"
-    },
-    {
-      "id": "bancoguayaquil-2763",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "DATA ENGINEER LEAD-MATRIZ-EDIFICIO PRINCIPAL-TECNOLOGIA-BG",
-      "city": null,
-      "province": "Guayas",
-      "publishedAt": "2026-03-17",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/2763",
-      "isIT": true,
-      "firstSeen": "2026-11-28",
-      "closedOn": "2026-12-14"
     },
     {
       "id": "bancoguayaquil-2688",
