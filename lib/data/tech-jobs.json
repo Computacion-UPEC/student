@@ -2,6 +2,17 @@
   "collectedSince": "2026-10-16",
   "jobs": [
     {
+      "id": "stackbuilders-0B8A1429C6",
+      "company": "Stack Builders",
+      "title": "Administrative Coordinator (Quito - English Required)",
+      "city": "Quito",
+      "remote": false,
+      "publishedAt": "2026-12-16",
+      "url": "https://apply.workable.com/j/0B8A1429C6",
+      "isIT": false,
+      "firstSeen": "2026-12-16"
+    },
+    {
       "id": "devsu-C2E7021654",
       "company": "Devsu",
       "title": "Lider de MarTech & CRM (Salesforce)",

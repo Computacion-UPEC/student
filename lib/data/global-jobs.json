@@ -636,16 +636,6 @@
       "firstSeen": "2026-11-05"
     },
     {
-      "id": "ashby-supabase-b65287c7-2071-4bc6-8717-58c090e2a372",
-      "company": "Supabase",
-      "title": "SDK Engineer - Python",
-      "location": "Remote, Global",
-      "route": "remoto",
-      "publishedAt": "2026-10-16",
-      "url": "https://jobs.ashbyhq.com/supabase/b65287c7-2071-4bc6-8717-58c090e2a372",
-      "firstSeen": "2026-11-05"
-    },
-    {
       "id": "greenhouse-affirm-8033261003",
       "company": "Affirm",
       "title": "Machine Learning Engineer II (ROA + LTV ML)",
@@ -711,7 +701,7 @@
     {
       "id": "greenhouse-affirm-8013444003",
       "company": "Affirm",
-      "title": "Senior Software Engineer, Backend (Lakehouse Infra)",
+      "title": "Senior Software Engineer",
       "location": "Remote Canada",
       "route": "patrocinio",
       "canadaLmia": 5,
@@ -2238,6 +2228,17 @@
       "url": "https://job-boards.greenhouse.io/affirm/jobs/8017509003",
       "firstSeen": "2026-11-05",
       "closedOn": "2026-11-06"
+    },
+    {
+      "id": "ashby-supabase-b65287c7-2071-4bc6-8717-58c090e2a372",
+      "company": "Supabase",
+      "title": "SDK Engineer - Python",
+      "location": "Remote, Global",
+      "route": "remoto",
+      "publishedAt": "2026-10-16",
+      "url": "https://jobs.ashbyhq.com/supabase/b65287c7-2071-4bc6-8717-58c090e2a372",
+      "firstSeen": "2026-11-05",
+      "closedOn": "2026-12-16"
     },
     {
       "id": "greenhouse-affirm-8017342003",

@@ -48,6 +48,111 @@
       "firstSeen": "2026-12-16"
     },
     {
+      "id": "pichincha-1339112062",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ARQUITECTO DE DATOS - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-16",
+      "url": "https://vacantes.pichincha.com/job/QUITO-ARQUITECTO-DE-DATOS-QUITO-QUIT-ARQUITECTU/1339112062/",
+      "isIT": true,
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "pagueya-6b22b57e081161160bc3494f",
+      "source": "pagueya",
+      "institution": "Pague Ya (Grupo Pichincha)",
+      "title": "INGENIERO DE SOLUCIONES TI",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://pagueya.hiringroom.com/jobs/get_vacancy/6b22b57e081161160bc3494f",
+      "isIT": true,
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "sanfra-6b22a961109a91fdc10ec52a",
+      "source": "sanfra",
+      "institution": "Cooperativa San Francisco",
+      "title": "CAJERO - AGENCIA PELILEO",
+      "city": "Pelileo",
+      "publishedAt": null,
+      "url": "https://coacsanfra.hiringroom.com/jobs/get_vacancy/6b22a961109a91fdc10ec52a",
+      "isIT": false,
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "bancoguayaquil-3423",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "DEVELOPER-MATRIZ-EDIFICIO PRINCIPAL-TECNOLOGIA-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-16",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3423",
+      "isIT": true,
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "bancoguayaquil-3422",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "DEVELOPER-MATRIZ-EDIFICIO PRINCIPAL-TECNOLOGIA-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-16",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3422",
+      "isIT": true,
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "bancoguayaquil-3424",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "TECHNICAL OWNER - HABILITADORA-MATRIZ-EDIFICIO PRINCIPAL-TECNOLOGIA-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-16",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3424",
+      "isIT": true,
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "bancoguayaquil-3425",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "SW PLATFORM ENGINEER-MATRIZ-EDIFICIO PRINCIPAL-TECNOLOGIA-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-16",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3425",
+      "isIT": true,
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "bancoguayaquil-3426",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "DEVELOPER-EDIFICIO MULTIPARQUEO BG-TECNOLOGIA-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-16",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3426",
+      "isIT": true,
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "bgr-6b22fc1619736cd47dc6fd9d",
+      "source": "bgr",
+      "institution": "Banco General Rumiñahui",
+      "title": "Experto en Comercio Exterior Banca Empresarial",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6b22fc1619736cd47dc6fd9d",
+      "isIT": false,
+      "firstSeen": "2026-12-16"
+    },
+    {
       "id": "pichincha-1337753162",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -1072,17 +1177,6 @@
       "firstSeen": "2026-11-28"
     },
     {
-      "id": "bgr-6b02547486dfa545d84a725a",
-      "source": "bgr",
-      "institution": "Banco General Rumiñahui",
-      "title": "Analista de Proveedores Estándar",
-      "city": "Quito",
-      "publishedAt": null,
-      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6b02547486dfa545d84a725a",
-      "isIT": false,
-      "firstSeen": "2026-11-28"
-    },
-    {
       "id": "bgr-6af64e915126f395a3a61d6f",
       "source": "bgr",
       "institution": "Banco General Rumiñahui",
@@ -1223,6 +1317,18 @@
       "publishedAt": null,
       "url": "https://bancocentraldelecuador.hiringroom.com/jobs/get_vacancy/6ac82cf60d32b3dd4834c7a7",
       "isIT": false,
+      "firstSeen": "2026-11-26"
+    },
+    {
+      "id": "pichincha-1338574162",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL CREDITO MICROFINANZAS B (ANALIS DE DATOS Y CREDITO) - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-26",
+      "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-CREDITO-MICROFINANZAS-B-%28ANALIS-DE-DATOS-Y-CREDITO%29-QUITO-QUIT-CREDITO-MI/1338574162/",
+      "isIT": true,
       "firstSeen": "2026-11-26"
     },
     {
@@ -2412,6 +2518,18 @@
       "closedOn": "2026-12-01"
     },
     {
+      "id": "bgr-6b02547486dfa545d84a725a",
+      "source": "bgr",
+      "institution": "Banco General Rumiñahui",
+      "title": "Analista de Proveedores Estándar",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6b02547486dfa545d84a725a",
+      "isIT": false,
+      "firstSeen": "2026-11-28",
+      "closedOn": "2026-12-16"
+    },
+    {
       "id": "bgr-6ae4df16f91bb793abdf5574",
       "source": "bgr",
       "institution": "Banco General Rumiñahui",
@@ -2693,19 +2811,6 @@
       "isIT": false,
       "firstSeen": "2026-11-28",
       "closedOn": "2026-12-01"
-    },
-    {
-      "id": "pichincha-1338574162",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "OFICIAL CREDITO MICROFINANZAS B - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-26",
-      "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-CREDITO-MICROFINANZAS-B-QUITO-QUIT-CREDITO-MI/1338574162/",
-      "isIT": false,
-      "firstSeen": "2026-11-26",
-      "closedOn": "2026-12-16"
     },
     {
       "id": "pichincha-1338584962",
