@@ -2,6 +2,33 @@
   "source": "https://empleo.cnt.gob.ec/",
   "jobs": [
     {
+      "id": "cnt-ps-2026-022-supervisor-de-operacion-outsourcing-quito-temporal",
+      "title": "SUPERVISOR DE OPERACIÓN OUTSOURCING QUITO (TEMPORAL)",
+      "url": "https://empleo.cnt.gob.ec/concursos/cnt-ps-2026-022-supervisor-de-operacion-outsourcing-quito-temporal",
+      "publishedOn": "2026-12-16",
+      "closesOn": "2026-12-18",
+      "isIT": false,
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "cnt-ps-2026-021-operador-de-operacion-outsourcing-guayaquil-temporal",
+      "title": "OPERADOR DE OPERACIÓN OUTSOURCING GUAYAQUIL (TEMPORAL)",
+      "url": "https://empleo.cnt.gob.ec/concursos/cnt-ps-2026-021-operador-de-operacion-outsourcing-guayaquil-temporal",
+      "publishedOn": "2026-12-16",
+      "closesOn": "2026-12-18",
+      "isIT": false,
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "cnt-ps-2026-020-operador-de-operacion-outsourcing-quito-temporal",
+      "title": "OPERADOR DE OPERACIÓN OUTSOURCING QUITO (TEMPORAL)",
+      "url": "https://empleo.cnt.gob.ec/concursos/cnt-ps-2026-020-operador-de-operacion-outsourcing-quito-temporal",
+      "publishedOn": "2026-12-16",
+      "closesOn": "2026-12-18",
+      "isIT": false,
+      "firstSeen": "2026-12-16"
+    },
+    {
       "id": "cnt-cmo-2026-019-analista-de-staff-quito",
       "title": "ANALISTA DE STAFF - QUITO",
       "url": "https://empleo.cnt.gob.ec/concursos/cnt-cmo-2026-019-analista-de-staff-quito",
