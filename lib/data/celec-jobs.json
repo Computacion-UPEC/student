@@ -1,6 +1,6 @@
 {
   "source": "https://www.celec.gob.ec",
-  "exportedAt": "2026-12-15",
+  "exportedAt": "2026-12-16",
   "jobs": [
     {
       "id": "celec-e0d13a5510",
@@ -305,6 +305,25 @@
       "code": "",
       "url": "https://www.celec.gob.ec/hidrotoapi/uncategorized/celec-ep-hidrotoapi-invita-a-participar-en-el-proceso-de-seleccion-simple-para-ocupar-el-puesto-de-ayudante-electrico-generacion-hidraulica-asistente-tecnico-6/",
       "firstSeen": "2026-10-16"
+    },
+    {
+      "id": "celec-2d3ff5d975",
+      "unit": "Termogas Machala",
+      "role": "ASISTENTE DE BODEGA E INVENTARIOS",
+      "fit": "Directa",
+      "isIT": false,
+      "fitDetail": "Directa (Computación/Sistemas/TI)",
+      "minExperienceMonths": 24,
+      "experience": "Alternativa 1: 2 años en cargos similares Alternativa 2. 3 años en cargos de Ayudantes / Auxiliares",
+      "education": "Tercer Nivel Tecnológico: Tecnológico Superior ó más de 2 años en título de Tercer Nivel de Grado Mínimo 4 semestres Administración de Empresas, Contabilidad, Economista, Comercial, Industrial, Sistemas, Eléctrica, Electrónica, Electromecánica; Mecatrónica; Telecomunicación, Mecánica. O carreras afines en función de la formación.",
+      "salary": "$1,170.00",
+      "openings": "",
+      "publishedAt": "2026-12-15",
+      "closesAt": "2026-12-16",
+      "statusAtScrape": "Abierta",
+      "code": "",
+      "url": "https://www.celec.gob.ec/termogasmachala/wp-content/uploads/2026/12/M15.P01.S02-F03-Convocatoria-Asistente-de-Bodega-e-Inventarios.pdf",
+      "firstSeen": "2026-12-16"
     },
     {
       "id": "celec-e34193dc60",

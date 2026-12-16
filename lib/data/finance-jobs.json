@@ -2,6 +2,52 @@
   "collectedSince": "2026-10-16",
   "jobs": [
     {
+      "id": "pichincha-1336821262",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ESPECIALISTA REQUERIMIENTOS ORGANISMOS DE CONTROL",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-16",
+      "url": "https://vacantes.pichincha.com/job/QUITO-ESPECIALISTA-REQUERIMIENTOS-ORGANISMOS-DE-CONTROL-QUIT-SERVICIO-A/1336821262/",
+      "isIT": false,
+      "firstSeen": "2026-11-13"
+    },
+    {
+      "id": "pichincha-1337805362",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL RIESGO TECNOLOGICO - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-16",
+      "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-RIESGO-TECNOLOGICO-QUITO-QUIT-RIESGO-TEC/1337805362/",
+      "isIT": false,
+      "firstSeen": "2026-10-28"
+    },
+    {
+      "id": "sanfra-6b219867bd2959fd3f3dc6d6",
+      "source": "sanfra",
+      "institution": "Cooperativa San Francisco",
+      "title": "GESTOR DE NEGOCIOS - AGENCIA LORETO",
+      "city": "Tena",
+      "publishedAt": null,
+      "url": "https://coacsanfra.hiringroom.com/jobs/get_vacancy/6b219867bd2959fd3f3dc6d6",
+      "isIT": false,
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "sanfra-6b2198165d229fb842735613",
+      "source": "sanfra",
+      "institution": "Cooperativa San Francisco",
+      "title": "GESTOR DE NEGOCIOS - AGENCIA PELILEO",
+      "city": "Pelileo",
+      "publishedAt": null,
+      "url": "https://coacsanfra.hiringroom.com/jobs/get_vacancy/6b2198165d229fb842735613",
+      "isIT": false,
+      "firstSeen": "2026-12-16"
+    },
+    {
       "id": "pichincha-1337753162",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -60,16 +106,40 @@
       "firstSeen": "2026-12-15"
     },
     {
-      "id": "pichincha-1339067562",
+      "id": "pichincha-1339095362",
       "source": "pichincha",
       "institution": "Banco Pichincha",
-      "title": "PASANTE ATRACCION DE TALENTO - GUAYAQUIL",
+      "title": "ANALISTA ATRACCION TALENTO HUMANO - EVENTUAL (QUITO)",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-15",
+      "url": "https://vacantes.pichincha.com/job/QUITO-ANALISTA-ATRACCION-TALENTO-HUMANO-EVENTUAL-%28QUITO%29-QUIT-ATRACCION/1339095362/",
+      "isIT": false,
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "pichincha-1339096662",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "PASANTE - ESTRUCTURA Y COMPENSACION (QUITO)",
       "province": "GUAYAS",
       "city": "GUAYAQUIL",
       "publishedAt": "2026-12-15",
-      "url": "https://vacantes.pichincha.com/job/GUAYAQUIL-PASANTE-ATRACCION-DE-TALENTO-GUAYAQUIL-GUAY-ATRACCION/1339067562/",
+      "url": "https://vacantes.pichincha.com/job/GUAYAQUIL-PASANTE-ESTRUCTURA-Y-COMPENSACION-%28QUITO%29-GUAY-ESTRUCTURA/1339096662/",
       "isIT": false,
-      "firstSeen": "2026-12-15"
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "pichincha-1339078962",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ESPECIALISTA OPERACIONES EMPRESAS - CASH MANAGEMENT - GUAYAQUIL",
+      "province": "GUAYAS",
+      "city": "GUAYAQUIL",
+      "publishedAt": "2026-12-15",
+      "url": "https://vacantes.pichincha.com/job/GUAYAQUIL-ESPECIALISTA-OPERACIONES-EMPRESAS-CASH-MANAGEMENT-GUAYAQUIL-GUAY-OPERACIONE/1339078962/",
+      "isIT": false,
+      "firstSeen": "2026-12-16"
     },
     {
       "id": "pagueya-6b1edc3ac70d84547d6cbe65",
@@ -214,17 +284,6 @@
       "firstSeen": "2026-12-12"
     },
     {
-      "id": "bce-6b1c7fd98622bf00b2d1ff6c",
-      "source": "bce",
-      "institution": "Banco Central del Ecuador",
-      "title": "ESPECIALISTA DE BIBLIOTECA",
-      "city": "Quito",
-      "publishedAt": null,
-      "url": "https://bancocentraldelecuador.hiringroom.com/jobs/get_vacancy/6b1c7fd98622bf00b2d1ff6c",
-      "isIT": false,
-      "firstSeen": "2026-12-12"
-    },
-    {
       "id": "bolivariano-6b1ab9562bcd372699780cb2",
       "source": "bolivariano",
       "institution": "Banco Bolivariano",
@@ -244,18 +303,6 @@
       "city": "QUITO",
       "publishedAt": "2026-12-11",
       "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-NEGOCIOS-REMEDIAL-QUITO-QUIT-CREDITO-RE/1338989762/",
-      "isIT": false,
-      "firstSeen": "2026-12-12"
-    },
-    {
-      "id": "pichincha-1338988562",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "ADMINISTRADOR COMERCIAL - AG. RIOBAMBA",
-      "province": "CHIMBORAZO",
-      "city": "RIOBAMBA",
-      "publishedAt": "2026-12-11",
-      "url": "https://vacantes.pichincha.com/job/RIOBAMBA-ADMINISTRADOR-COMERCIAL-AG_-RIOBAMBA-RIOB-ZONA-SUR-O/1338988562/",
       "isIT": false,
       "firstSeen": "2026-12-12"
     },
@@ -402,30 +449,6 @@
       "firstSeen": "2026-12-08"
     },
     {
-      "id": "pichincha-1338940062",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "JEFE SISTEMATICA COMERCIAL - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-12-09",
-      "url": "https://vacantes.pichincha.com/job/QUITO-JEFE-SISTEMATICA-COMERCIAL-QUITO-QUIT-SISTEMATIC/1338940062/",
-      "isIT": false,
-      "firstSeen": "2026-12-10"
-    },
-    {
-      "id": "bancoguayaquil-3417",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "PASANTE-MATRIZ- EDIFICIO ANEXO-SEGURIDAD INTEGRAL-BG",
-      "city": null,
-      "province": "Guayas",
-      "publishedAt": "2026-12-09",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3417",
-      "isIT": false,
-      "firstSeen": "2026-12-10"
-    },
-    {
       "id": "bolivariano-6b17103aaacbfc18ba7209a0",
       "source": "bolivariano",
       "institution": "Banco Bolivariano",
@@ -433,18 +456,6 @@
       "city": "Guayaquil",
       "publishedAt": null,
       "url": "https://bancobolivariano.hiringroom.com/jobs/get_vacancy/6b17103aaacbfc18ba7209a0",
-      "isIT": false,
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "pichincha-1338896362",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "EJECUTIVO DE CREDITO C - SAN MIGUEL DE BOLIVAR",
-      "province": "BOLIVAR",
-      "city": "SAN MIGUEL",
-      "publishedAt": "2026-12-08",
-      "url": "https://vacantes.pichincha.com/job/SAN-MIGUEL-EJECUTIVO-DE-CREDITO-C-SAN-MIGUEL-DE-BOLIVAR-GUAR-ZONA-SUR-O/1338896362/",
       "isIT": false,
       "firstSeen": "2026-12-08"
     },
@@ -491,6 +502,18 @@
       "city": "Guayaquil",
       "publishedAt": null,
       "url": "https://bancobolivariano.hiringroom.com/jobs/get_vacancy/6b182f5c842578b80f5ecf48",
+      "isIT": false,
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "pichincha-1338912362",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ESPECIALISTA OPERACIONES EMPRESAS",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-08",
+      "url": "https://vacantes.pichincha.com/job/QUITO-ESPECIALISTA-OPERACIONES-EMPRESAS-QUIT-OPERACIONE/1338912362/",
       "isIT": false,
       "firstSeen": "2026-12-08"
     },
@@ -738,18 +761,6 @@
       "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6b0dfaa12d1b8429480c7e18",
       "isIT": false,
       "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "pichincha-1338691362",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "OFICIAL COMERCIAL EMPRESARIAL B - AMBATO",
-      "province": "TUNGURAHUA",
-      "city": "AMBATO",
-      "publishedAt": "2026-12-01",
-      "url": "https://vacantes.pichincha.com/job/AMBATO-OFICIAL-COMERCIAL-EMPRESARIAL-B-AMBATO-AMBA-BANCA-EMPR/1338691362/",
-      "isIT": false,
-      "firstSeen": "2026-12-02"
     },
     {
       "id": "pichincha-1338656862",
@@ -1215,18 +1226,6 @@
       "firstSeen": "2026-11-26"
     },
     {
-      "id": "pichincha-1338574162",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "OFICIAL CREDITO MICROFINANZAS B - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-26",
-      "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-CREDITO-MICROFINANZAS-B-QUITO-QUIT-CREDITO-MI/1338574162/",
-      "isIT": false,
-      "firstSeen": "2026-11-26"
-    },
-    {
       "id": "pichincha-1338549662",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -1260,17 +1259,6 @@
       "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-COMERCIAL-Y-SERVICIOS-AGENCIA-VIRTUAL-QUIT-OFICINA-VI/1338528662/",
       "isIT": false,
       "firstSeen": "2026-11-25"
-    },
-    {
-      "id": "bancoloja-6b05beaa8294f6a68cc41f4f",
-      "source": "bancoloja",
-      "institution": "Banco de Loja",
-      "title": "Jefe de Agencia",
-      "city": "Quito",
-      "publishedAt": null,
-      "url": "https://bancoloja.hiringroom.com/jobs/get_vacancy/6b05beaa8294f6a68cc41f4f",
-      "isIT": false,
-      "firstSeen": "2026-11-24"
     },
     {
       "id": "coop29deoctubre-6ad8cea564a5b5c2607416f4",
@@ -1996,6 +1984,44 @@
       "firstSeen": "2026-11-02"
     },
     {
+      "id": "pichincha-1339067562",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "PASANTE ATRACCION DE TALENTO - GUAYAQUIL",
+      "province": "GUAYAS",
+      "city": "GUAYAQUIL",
+      "publishedAt": "2026-12-15",
+      "url": "https://vacantes.pichincha.com/job/GUAYAQUIL-PASANTE-ATRACCION-DE-TALENTO-GUAYAQUIL-GUAY-ATRACCION/1339067562/",
+      "isIT": false,
+      "firstSeen": "2026-12-15",
+      "closedOn": "2026-12-16"
+    },
+    {
+      "id": "bce-6b1c7fd98622bf00b2d1ff6c",
+      "source": "bce",
+      "institution": "Banco Central del Ecuador",
+      "title": "ESPECIALISTA DE BIBLIOTECA",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://bancocentraldelecuador.hiringroom.com/jobs/get_vacancy/6b1c7fd98622bf00b2d1ff6c",
+      "isIT": false,
+      "firstSeen": "2026-12-12",
+      "closedOn": "2026-12-16"
+    },
+    {
+      "id": "pichincha-1338988562",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ADMINISTRADOR COMERCIAL - AG. RIOBAMBA",
+      "province": "CHIMBORAZO",
+      "city": "RIOBAMBA",
+      "publishedAt": "2026-12-11",
+      "url": "https://vacantes.pichincha.com/job/RIOBAMBA-ADMINISTRADOR-COMERCIAL-AG_-RIOBAMBA-RIOB-ZONA-SUR-O/1338988562/",
+      "isIT": false,
+      "firstSeen": "2026-12-12",
+      "closedOn": "2026-12-16"
+    },
+    {
       "id": "pichincha-1337418062",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -2007,6 +2033,32 @@
       "isIT": true,
       "firstSeen": "2026-10-16",
       "closedOn": "2026-12-14"
+    },
+    {
+      "id": "pichincha-1338940062",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "JEFE SISTEMATICA COMERCIAL - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-09",
+      "url": "https://vacantes.pichincha.com/job/QUITO-JEFE-SISTEMATICA-COMERCIAL-QUITO-QUIT-SISTEMATIC/1338940062/",
+      "isIT": false,
+      "firstSeen": "2026-12-10",
+      "closedOn": "2026-12-16"
+    },
+    {
+      "id": "bancoguayaquil-3417",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-MATRIZ- EDIFICIO ANEXO-SEGURIDAD INTEGRAL-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-09",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3417",
+      "isIT": false,
+      "firstSeen": "2026-12-10",
+      "closedOn": "2026-12-16"
     },
     {
       "id": "pichincha-1332605362",
@@ -2035,17 +2087,17 @@
       "closedOn": "2026-12-15"
     },
     {
-      "id": "pichincha-1338912362",
+      "id": "pichincha-1338896362",
       "source": "pichincha",
       "institution": "Banco Pichincha",
-      "title": "ESPECIALISTA OPERACIONES EMPRESAS",
-      "province": "PICHINCHA",
-      "city": "QUITO",
+      "title": "EJECUTIVO DE CREDITO C - SAN MIGUEL DE BOLIVAR",
+      "province": "BOLIVAR",
+      "city": "SAN MIGUEL",
       "publishedAt": "2026-12-08",
-      "url": "https://vacantes.pichincha.com/job/QUITO-ESPECIALISTA-OPERACIONES-EMPRESAS-QUIT-OPERACIONE/1338912362/",
+      "url": "https://vacantes.pichincha.com/job/SAN-MIGUEL-EJECUTIVO-DE-CREDITO-C-SAN-MIGUEL-DE-BOLIVAR-GUAR-ZONA-SUR-O/1338896362/",
       "isIT": false,
       "firstSeen": "2026-12-08",
-      "closedOn": "2026-12-15"
+      "closedOn": "2026-12-16"
     },
     {
       "id": "pichincha-1338904862",
@@ -2293,6 +2345,19 @@
       "isIT": true,
       "firstSeen": "2026-12-03",
       "closedOn": "2026-12-11"
+    },
+    {
+      "id": "pichincha-1338691362",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL COMERCIAL EMPRESARIAL B - AMBATO",
+      "province": "TUNGURAHUA",
+      "city": "AMBATO",
+      "publishedAt": "2026-12-01",
+      "url": "https://vacantes.pichincha.com/job/AMBATO-OFICIAL-COMERCIAL-EMPRESARIAL-B-AMBATO-AMBA-BANCA-EMPR/1338691362/",
+      "isIT": false,
+      "firstSeen": "2026-12-02",
+      "closedOn": "2026-12-16"
     },
     {
       "id": "pichincha-1338692362",
@@ -2630,6 +2695,19 @@
       "closedOn": "2026-12-01"
     },
     {
+      "id": "pichincha-1338574162",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL CREDITO MICROFINANZAS B - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-26",
+      "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-CREDITO-MICROFINANZAS-B-QUITO-QUIT-CREDITO-MI/1338574162/",
+      "isIT": false,
+      "firstSeen": "2026-11-26",
+      "closedOn": "2026-12-16"
+    },
+    {
       "id": "pichincha-1338584962",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -2810,6 +2888,18 @@
       "isIT": false,
       "firstSeen": "2026-11-24",
       "closedOn": "2026-11-27"
+    },
+    {
+      "id": "bancoloja-6b05beaa8294f6a68cc41f4f",
+      "source": "bancoloja",
+      "institution": "Banco de Loja",
+      "title": "Jefe de Agencia",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://bancoloja.hiringroom.com/jobs/get_vacancy/6b05beaa8294f6a68cc41f4f",
+      "isIT": false,
+      "firstSeen": "2026-11-24",
+      "closedOn": "2026-12-16"
     },
     {
       "id": "bancoguayaquil-3391",
@@ -3400,19 +3490,6 @@
       "url": "https://vacantes.pichincha.com/job/QUITO-ASISTENTE-SERVICIOS-COMPARTIDOS-RRHH-EVENTUAL-%28UIO%29-QUIT-SERVICIOS/1337283362/",
       "isIT": false,
       "firstSeen": "2026-10-16",
-      "closedOn": "2026-12-01"
-    },
-    {
-      "id": "pichincha-1336821262",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "ESPECIALISTA REQUERIMIENTOS ORGANISMOS DE CONTROL",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-13",
-      "url": "https://vacantes.pichincha.com/job/QUITO-ESPECIALISTA-REQUERIMIENTOS-ORGANISMOS-DE-CONTROL-QUIT-SERVICIO-A/1336821262/",
-      "isIT": false,
-      "firstSeen": "2026-11-13",
       "closedOn": "2026-12-01"
     },
     {
@@ -4398,19 +4475,6 @@
       "isIT": false,
       "firstSeen": "2026-10-21",
       "closedOn": "2026-11-01"
-    },
-    {
-      "id": "pichincha-1337805362",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "OFICIAL RIESGO TECNOLOGICO - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-10-28",
-      "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-RIESGO-TECNOLOGICO-QUITO-QUIT-RIESGO-TEC/1337805362/",
-      "isIT": false,
-      "firstSeen": "2026-10-28",
-      "closedOn": "2026-11-12"
     },
     {
       "id": "pichincha-1337799362",

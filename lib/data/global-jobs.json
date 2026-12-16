@@ -2,6 +2,17 @@
   "collectedSince": "2026-11-05",
   "jobs": [
     {
+      "id": "greenhouse-affirm-8228625003",
+      "company": "Affirm",
+      "title": "Manager, Software Engineering (Servicing Platforms)",
+      "location": "Remote Canada",
+      "route": "patrocinio",
+      "canadaLmia": 5,
+      "publishedAt": "2026-12-15",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8228625003",
+      "firstSeen": "2026-12-16"
+    },
+    {
       "id": "greenhouse-databricks-8980152002",
       "company": "Databricks",
       "title": "Forward Deployed Engineer- Montreal, CA",
@@ -204,17 +215,6 @@
       "publishedAt": "2026-11-25",
       "url": "https://jobs.ashbyhq.com/supabase/da282b12-4c4a-4eb1-b983-58543ed58ec5",
       "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "greenhouse-databricks-8906869002",
-      "company": "Databricks",
-      "title": "Sr. Solutions Engineer",
-      "location": "Toronto, Canada",
-      "route": "patrocinio",
-      "canadaLmia": 3,
-      "publishedAt": "2026-11-20",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8906869002",
-      "firstSeen": "2026-11-20"
     },
     {
       "id": "greenhouse-stripe-8406660",
@@ -2038,6 +2038,18 @@
       "url": "https://jobs.ashbyhq.com/supabase/30cc053e-33dc-4924-a870-2cf41c296b01",
       "firstSeen": "2026-11-24",
       "closedOn": "2026-11-26"
+    },
+    {
+      "id": "greenhouse-databricks-8906869002",
+      "company": "Databricks",
+      "title": "Sr. Solutions Engineer",
+      "location": "Toronto, Canada",
+      "route": "patrocinio",
+      "canadaLmia": 3,
+      "publishedAt": "2026-11-20",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8906869002",
+      "firstSeen": "2026-11-20",
+      "closedOn": "2026-12-16"
     },
     {
       "id": "greenhouse-affirm-8201471003",

@@ -2,6 +2,14 @@
   "source": "https://www.celec.gob.ec",
   "calls": [
     {
+      "unit": "Termogas Machala",
+      "role": "ASISTENTE DE BODEGA E INVENTARIOS",
+      "eligibility": "Directa (Computación/Sistemas/TI)",
+      "publishedAt": "2026-12-15",
+      "closesAt": "2026-12-16",
+      "url": "https://www.celec.gob.ec/termogasmachala/wp-content/uploads/2026/12/M15.P01.S02-F03-Convocatoria-Asistente-de-Bodega-e-Inventarios.pdf"
+    },
+    {
       "unit": "Termopichincha",
       "role": "Convocatoria para el Proceso de Selección Especialista De Programación Y Control De Mantenimiento Central Térmica",
       "eligibility": "No aplica",
