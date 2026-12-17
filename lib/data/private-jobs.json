@@ -13,6 +13,61 @@
       "firstSeen": "2026-12-16"
     },
     {
+      "id": "holcim-1380488957",
+      "source": "holcim",
+      "company": "Holcim Ecuador",
+      "title": "Pasante Comercial - Pifo",
+      "city": "Quito, EC, 150951",
+      "publishedAt": null,
+      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Quito-Pasante-Comercial-Pifo-150951/1380488957/",
+      "isIT": false,
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "holcim-1380486757",
+      "source": "holcim",
+      "company": "Holcim Ecuador",
+      "title": "Ingeniero/a mecánico industrial",
+      "city": "Guayaquil",
+      "publishedAt": null,
+      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Guayaquil-Ingenieroa-mec%C3%A1nico-industrial-G-90902/1380486757/",
+      "isIT": false,
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "farmaenlace-1339140562",
+      "source": "farmaenlace",
+      "company": "Farmaenlace",
+      "title": "PASANTE",
+      "city": "Distrito",
+      "publishedAt": null,
+      "url": "https://trabajaconnosotros.farmaenlace.com/job/Distrito-Metropolitano-De-Quit-PASANTE-PICH/1339140562/",
+      "isIT": false,
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "novacero-6b2418770490ce6dd4e1fd54",
+      "source": "novacero",
+      "company": "Novacero",
+      "title": "Pasante de Reclutamiento y Selección - Lasso",
+      "city": "Latacunga",
+      "publishedAt": null,
+      "url": "https://novaceroseleccion.hiringroom.com/jobs/get_vacancy/6b2418770490ce6dd4e1fd54",
+      "isIT": false,
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "novacero-6b24056fd2950a23449eb184",
+      "source": "novacero",
+      "company": "Novacero",
+      "title": "Pasante de Reclutamiento y Selección",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://novaceroseleccion.hiringroom.com/jobs/get_vacancy/6b24056fd2950a23449eb184",
+      "isIT": false,
+      "firstSeen": "2026-12-17"
+    },
+    {
       "id": "difare-demand-planning-and-business-intelligence",
       "source": "difare",
       "company": "Difare",
@@ -86,17 +141,6 @@
       "city": null,
       "publishedAt": "2026-12-16",
       "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-T%C3%89CNICO-DE-MANTENIMIENTO-ELECTR%C3%93NICO-PLANTA-GUAYAQUIL-00000/1459212500/",
-      "isIT": false,
-      "firstSeen": "2026-12-16"
-    },
-    {
-      "id": "arca-1459357400",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "ESTIBADOR | PLANTA SANTO DOMINGO",
-      "city": null,
-      "publishedAt": "2026-12-16",
-      "url": "https://careers.arcacontal.com/job/SDO-Santo-Domingo-ESTIBADOR-PLANTA-SANTO-DOMINGO-230101/1459357400/",
       "isIT": false,
       "firstSeen": "2026-12-16"
     },
@@ -317,17 +361,6 @@
       "city": "Guayaquil",
       "publishedAt": null,
       "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Operadora-de-Equipo-Pesado-Cantera-%28Tanquero%29-Guayaquil/1380227057/",
-      "isIT": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "arca-1458713900",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "VENDEDOR | CEDI EL COCA",
-      "city": null,
-      "publishedAt": "2026-12-15",
-      "url": "https://careers.arcacontal.com/job/VENDEDOR-CEDI-EL-COCA/1458713900/",
       "isIT": false,
       "firstSeen": "2026-12-15"
     },
@@ -563,17 +596,6 @@
       "firstSeen": "2026-12-12"
     },
     {
-      "id": "claro-1858",
-      "source": "claro",
-      "company": "Claro Ecuador",
-      "title": "VENDEDOR",
-      "city": null,
-      "publishedAt": "2026-12-11",
-      "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1858",
-      "isIT": false,
-      "firstSeen": "2026-12-12"
-    },
-    {
       "id": "nestle-1465616233",
       "source": "nestle",
       "company": "Nestlé Ecuador",
@@ -662,17 +684,6 @@
       "firstSeen": "2026-12-10"
     },
     {
-      "id": "arca-1447653800",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "Coordinador de Gobierno de Compras",
-      "city": null,
-      "publishedAt": "2026-12-10",
-      "url": "https://careers.arcacontal.com/job/PIC-Quito-Coordinador-de-Gobierno-de-Compras-1/1447653800/",
-      "isIT": false,
-      "firstSeen": "2026-11-04"
-    },
-    {
       "id": "claro-1834",
       "source": "claro",
       "company": "Claro Ecuador",
@@ -713,17 +724,6 @@
       "city": "Quito",
       "publishedAt": null,
       "url": "https://novaceroseleccion.hiringroom.com/jobs/get_vacancy/6b185f32d2197f520a5c5ba1",
-      "isIT": false,
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "novacero-6b185dadd2197f520a5c5871",
-      "source": "novacero",
-      "company": "Novacero",
-      "title": "PASANTE DE COMPRAS",
-      "city": "Quito",
-      "publishedAt": null,
-      "url": "https://novaceroseleccion.hiringroom.com/jobs/get_vacancy/6b185dadd2197f520a5c5871",
       "isIT": false,
       "firstSeen": "2026-12-08"
     },
@@ -1190,17 +1190,6 @@
       "firstSeen": "2026-11-25"
     },
     {
-      "id": "arca-1455387000",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "VENDEDOR JUNIOR | CEDI ESMERALDAS",
-      "city": null,
-      "publishedAt": "2026-12-02",
-      "url": "https://careers.arcacontal.com/job/VENDEDOR-JUNIOR-CEDI-ESMERALDAS/1455387000/",
-      "isIT": false,
-      "firstSeen": "2026-12-03"
-    },
-    {
       "id": "arca-1455336500",
       "source": "arca",
       "company": "Arca Continental",
@@ -1287,17 +1276,6 @@
       "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-JEFE-DE-SEGURIDAD-INDUSTRIAL-PLANTA-GUAYAQUIL-60000/1416828800/",
       "isIT": false,
       "firstSeen": "2026-10-22"
-    },
-    {
-      "id": "arca-1454505200",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "Coordinador Equipo de Frio (9870)",
-      "city": null,
-      "publishedAt": "2026-11-30",
-      "url": "https://careers.arcacontal.com/job/PIC-Quito-Coordinador-Equipo-de-Frio-%289870%29-1/1454505200/",
-      "isIT": false,
-      "firstSeen": "2026-12-01"
     },
     {
       "id": "arca-1435618500",
@@ -1465,17 +1443,6 @@
       "firstSeen": "2026-11-26"
     },
     {
-      "id": "claro-1704",
-      "source": "claro",
-      "company": "Claro Ecuador",
-      "title": "CONSULTOR CORPORATIVO",
-      "city": null,
-      "publishedAt": "2026-11-26",
-      "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1704",
-      "isIT": false,
-      "firstSeen": "2026-11-27"
-    },
-    {
       "id": "nestle-1461049833",
       "source": "nestle",
       "company": "Nestlé Ecuador",
@@ -1531,17 +1498,6 @@
       "firstSeen": "2026-11-25"
     },
     {
-      "id": "novacero-6b06e36e02f8dbcb789713d7",
-      "source": "novacero",
-      "company": "Novacero",
-      "title": "PASANTE DE TALENTO HUMANO - PLANTA LASSO",
-      "city": "Latacunga",
-      "publishedAt": null,
-      "url": "https://novaceroseleccion.hiringroom.com/jobs/get_vacancy/6b06e36e02f8dbcb789713d7",
-      "isIT": false,
-      "firstSeen": "2026-11-25"
-    },
-    {
       "id": "claro-1848",
       "source": "claro",
       "company": "Claro Ecuador",
@@ -1573,6 +1529,17 @@
       "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-CHOFER-DE-TRAILER-CEDI-GUAYAQUIL-Dip-Guay/1444380700/",
       "isIT": false,
       "firstSeen": "2026-10-28"
+    },
+    {
+      "id": "arca-1453747000",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "PREVENDEDOR | CEDI LATACUNGA",
+      "city": null,
+      "publishedAt": "2026-11-25",
+      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-CEDI-LATACUNGA/1453747000/",
+      "isIT": false,
+      "firstSeen": "2026-11-25"
     },
     {
       "id": "novacero-6b04b054af6d6050ee6cb257",
@@ -2451,17 +2418,6 @@
       "city": null,
       "publishedAt": null,
       "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=21654",
-      "isIT": false,
-      "firstSeen": "2026-11-02"
-    },
-    {
-      "id": "pronaca-26920",
-      "source": "pronaca",
-      "company": "Pronaca",
-      "title": "COORD. INFORMACION COMERCIAL",
-      "city": null,
-      "publishedAt": null,
-      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=26920",
       "isIT": false,
       "firstSeen": "2026-11-02"
     },
@@ -5659,6 +5615,30 @@
       "firstSeen": "2026-11-02"
     },
     {
+      "id": "arca-1459357400",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "ESTIBADOR | PLANTA SANTO DOMINGO",
+      "city": null,
+      "publishedAt": "2026-12-16",
+      "url": "https://careers.arcacontal.com/job/SDO-Santo-Domingo-ESTIBADOR-PLANTA-SANTO-DOMINGO-230101/1459357400/",
+      "isIT": false,
+      "firstSeen": "2026-12-16",
+      "closedOn": "2026-12-17"
+    },
+    {
+      "id": "arca-1458713900",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "VENDEDOR | CEDI EL COCA",
+      "city": null,
+      "publishedAt": "2026-12-15",
+      "url": "https://careers.arcacontal.com/job/VENDEDOR-CEDI-EL-COCA/1458713900/",
+      "isIT": false,
+      "firstSeen": "2026-12-15",
+      "closedOn": "2026-12-17"
+    },
+    {
       "id": "farmaenlace-1339061862",
       "source": "farmaenlace",
       "company": "Farmaenlace",
@@ -5705,6 +5685,18 @@
       "isIT": false,
       "firstSeen": "2026-11-13",
       "closedOn": "2026-12-15"
+    },
+    {
+      "id": "claro-1858",
+      "source": "claro",
+      "company": "Claro Ecuador",
+      "title": "VENDEDOR",
+      "city": null,
+      "publishedAt": "2026-12-11",
+      "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1858",
+      "isIT": false,
+      "firstSeen": "2026-12-12",
+      "closedOn": "2026-12-17"
     },
     {
       "id": "arca-1457880900",
@@ -5767,6 +5759,18 @@
       "closedOn": "2026-12-12"
     },
     {
+      "id": "arca-1447653800",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "Coordinador de Gobierno de Compras",
+      "city": null,
+      "publishedAt": "2026-12-10",
+      "url": "https://careers.arcacontal.com/job/PIC-Quito-Coordinador-de-Gobierno-de-Compras-1/1447653800/",
+      "isIT": false,
+      "firstSeen": "2026-11-04",
+      "closedOn": "2026-12-17"
+    },
+    {
       "id": "claro-1821",
       "source": "claro",
       "company": "Claro Ecuador",
@@ -5813,6 +5817,18 @@
       "isIT": false,
       "firstSeen": "2026-10-30",
       "closedOn": "2026-12-16"
+    },
+    {
+      "id": "novacero-6b185dadd2197f520a5c5871",
+      "source": "novacero",
+      "company": "Novacero",
+      "title": "PASANTE DE COMPRAS",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://novaceroseleccion.hiringroom.com/jobs/get_vacancy/6b185dadd2197f520a5c5871",
+      "isIT": false,
+      "firstSeen": "2026-12-08",
+      "closedOn": "2026-12-17"
     },
     {
       "id": "arca-1457019600",
@@ -6127,6 +6143,18 @@
       "closedOn": "2026-12-04"
     },
     {
+      "id": "arca-1455387000",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "VENDEDOR JUNIOR | CEDI ESMERALDAS",
+      "city": null,
+      "publishedAt": "2026-12-02",
+      "url": "https://careers.arcacontal.com/job/VENDEDOR-JUNIOR-CEDI-ESMERALDAS/1455387000/",
+      "isIT": false,
+      "firstSeen": "2026-12-03",
+      "closedOn": "2026-12-17"
+    },
+    {
       "id": "pronaca-27180",
       "source": "pronaca",
       "company": "Pronaca",
@@ -6305,6 +6333,18 @@
       "isIT": false,
       "firstSeen": "2026-12-02",
       "closedOn": "2026-12-03"
+    },
+    {
+      "id": "arca-1454505200",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "Coordinador Equipo de Frio (9870)",
+      "city": null,
+      "publishedAt": "2026-11-30",
+      "url": "https://careers.arcacontal.com/job/PIC-Quito-Coordinador-Equipo-de-Frio-%289870%29-1/1454505200/",
+      "isIT": false,
+      "firstSeen": "2026-12-01",
+      "closedOn": "2026-12-17"
     },
     {
       "id": "arca-1454466600",
@@ -6607,6 +6647,18 @@
       "closedOn": "2026-11-27"
     },
     {
+      "id": "claro-1704",
+      "source": "claro",
+      "company": "Claro Ecuador",
+      "title": "CONSULTOR CORPORATIVO",
+      "city": null,
+      "publishedAt": "2026-11-26",
+      "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1704",
+      "isIT": false,
+      "firstSeen": "2026-11-27",
+      "closedOn": "2026-12-17"
+    },
+    {
       "id": "difare-pasante-de-mercadeo",
       "source": "difare",
       "company": "Difare",
@@ -6727,6 +6779,18 @@
       "closedOn": "2026-11-26"
     },
     {
+      "id": "novacero-6b06e36e02f8dbcb789713d7",
+      "source": "novacero",
+      "company": "Novacero",
+      "title": "PASANTE DE TALENTO HUMANO - PLANTA LASSO",
+      "city": "Latacunga",
+      "publishedAt": null,
+      "url": "https://novaceroseleccion.hiringroom.com/jobs/get_vacancy/6b06e36e02f8dbcb789713d7",
+      "isIT": false,
+      "firstSeen": "2026-11-25",
+      "closedOn": "2026-12-17"
+    },
+    {
       "id": "arca-1453792700",
       "source": "arca",
       "company": "Arca Continental",
@@ -6749,18 +6813,6 @@
       "isIT": false,
       "firstSeen": "2026-11-25",
       "closedOn": "2026-12-12"
-    },
-    {
-      "id": "arca-1453747000",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "PREVENDEDOR | CEDI LATACUNGA",
-      "city": null,
-      "publishedAt": "2026-11-25",
-      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-CEDI-LATACUNGA/1453747000/",
-      "isIT": false,
-      "firstSeen": "2026-11-25",
-      "closedOn": "2026-12-11"
     },
     {
       "id": "arca-1453775600",
@@ -9365,6 +9417,18 @@
       "isIT": false,
       "firstSeen": "2026-11-03",
       "closedOn": "2026-11-04"
+    },
+    {
+      "id": "pronaca-26920",
+      "source": "pronaca",
+      "company": "Pronaca",
+      "title": "COORD. INFORMACION COMERCIAL",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=26920",
+      "isIT": false,
+      "firstSeen": "2026-11-02",
+      "closedOn": "2026-12-17"
     },
     {
       "id": "pronaca-26861",

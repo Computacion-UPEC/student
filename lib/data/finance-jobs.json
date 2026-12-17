@@ -25,6 +25,53 @@
       "firstSeen": "2026-12-17"
     },
     {
+      "id": "pichincha-1339140462",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "PASANTE - INTELIGENCIA DE NEGOCIOS (QUITO)",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-17",
+      "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-INTELIGENCIA-DE-NEGOCIOS-%28QUITO%29-QUIT-INTELIGENC/1339140462/",
+      "isIT": true,
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "pichincha-1339143762",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "EXPERTO RIESGO MODELOS - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-17",
+      "url": "https://vacantes.pichincha.com/job/QUITO-EXPERTO-RIESGO-MODELOS-QUITO-QUIT-RIESGO-MER/1339143762/",
+      "isIT": false,
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "pichincha-1339140862",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "GERENTE CIBERSEGURIDAD - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-17",
+      "url": "https://vacantes.pichincha.com/job/QUITO-GERENTE-CIBERSEGURIDAD-QUITO-QUIT-CIBERSEGUR/1339140862/",
+      "isIT": true,
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "bancoloja-6b23ff9ba8b48db0ed3a535f",
+      "source": "bancoloja",
+      "institution": "Banco de Loja",
+      "title": "Gerente de TI",
+      "city": "Loja",
+      "publishedAt": null,
+      "url": "https://bancoloja.hiringroom.com/jobs/get_vacancy/6b23ff9ba8b48db0ed3a535f",
+      "isIT": true,
+      "firstSeen": "2026-12-17"
+    },
+    {
       "id": "pichincha-1336821262",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -325,18 +372,6 @@
       "city": "QUITO",
       "publishedAt": "2026-12-14",
       "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-ARQUITECTURA-DE-PLATAFORMA-%28QUITO%29-QUIT-ARQUITECTU/1339022262/",
-      "isIT": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "pichincha-1339027262",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "PASANTE DE ATRACCION DE TALENTO - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-12-14",
-      "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-DE-ATRACCION-DE-TALENTO-QUITO-QUIT-ATRACCION/1339027262/",
       "isIT": false,
       "firstSeen": "2026-12-15"
     },
@@ -819,30 +854,6 @@
       "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6b0eec764a1aa4333b4ec6c3",
       "isIT": false,
       "firstSeen": "2026-12-02"
-    },
-    {
-      "id": "pichincha-1338759062",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "EXPERTO RIESGO TECNOLOGICO - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-12-02",
-      "url": "https://vacantes.pichincha.com/job/QUITO-EXPERTO-RIESGO-TECNOLOGICO-QUITO-QUIT-RIESGO-TEC/1338759062/",
-      "isIT": false,
-      "firstSeen": "2026-12-03"
-    },
-    {
-      "id": "pichincha-1338756962",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "EXPERTO MARCA BANCO PICHINCHA - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-12-02",
-      "url": "https://vacantes.pichincha.com/job/QUITO-EXPERTO-MARCA-BANCO-PICHINCHA-QUITO-QUIT-MARCA/1338756962/",
-      "isIT": false,
-      "firstSeen": "2026-12-03"
     },
     {
       "id": "bancoguayaquil-3412",
@@ -2138,6 +2149,19 @@
       "closedOn": "2026-12-16"
     },
     {
+      "id": "pichincha-1339027262",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "PASANTE DE ATRACCION DE TALENTO - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-14",
+      "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-DE-ATRACCION-DE-TALENTO-QUITO-QUIT-ATRACCION/1339027262/",
+      "isIT": false,
+      "firstSeen": "2026-12-15",
+      "closedOn": "2026-12-17"
+    },
+    {
       "id": "bce-6b1c7fd98622bf00b2d1ff6c",
       "source": "bce",
       "institution": "Banco Central del Ecuador",
@@ -2460,6 +2484,32 @@
       "isIT": false,
       "firstSeen": "2026-12-03",
       "closedOn": "2026-12-04"
+    },
+    {
+      "id": "pichincha-1338759062",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "EXPERTO RIESGO TECNOLOGICO - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-02",
+      "url": "https://vacantes.pichincha.com/job/QUITO-EXPERTO-RIESGO-TECNOLOGICO-QUITO-QUIT-RIESGO-TEC/1338759062/",
+      "isIT": false,
+      "firstSeen": "2026-12-03",
+      "closedOn": "2026-12-17"
+    },
+    {
+      "id": "pichincha-1338756962",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "EXPERTO MARCA BANCO PICHINCHA - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-02",
+      "url": "https://vacantes.pichincha.com/job/QUITO-EXPERTO-MARCA-BANCO-PICHINCHA-QUITO-QUIT-MARCA/1338756962/",
+      "isIT": false,
+      "firstSeen": "2026-12-03",
+      "closedOn": "2026-12-17"
     },
     {
       "id": "bancoguayaquil-3411",
