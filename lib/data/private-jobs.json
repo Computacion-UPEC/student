@@ -2,6 +2,17 @@
   "collectedSince": "2026-10-22",
   "jobs": [
     {
+      "id": "tigo-R136243",
+      "source": "tigo",
+      "company": "Tigo (ex Movistar)",
+      "title": "Experto IT Control Interno & ERM",
+      "city": "Quito",
+      "publishedAt": "2026-12-17",
+      "url": "https://tigo.wd103.myworkdayjobs.com/tigocareers/job/Quito/Experto-IT-Control-Interno---ERM_R136243",
+      "isIT": true,
+      "firstSeen": "2026-12-16"
+    },
+    {
       "id": "difare-demand-planning-and-business-intelligence",
       "source": "difare",
       "company": "Difare",
@@ -156,17 +167,6 @@
       "firstSeen": "2026-12-16"
     },
     {
-      "id": "tigo-R136243",
-      "source": "tigo",
-      "company": "Tigo (ex Movistar)",
-      "title": "Experto IT Control Interno & ERM",
-      "city": "Quito",
-      "publishedAt": "2026-12-16",
-      "url": "https://tigo.wd103.myworkdayjobs.com/tigocareers/job/Quito/Experto-IT-Control-Interno---ERM_R136243",
-      "isIT": true,
-      "firstSeen": "2026-12-16"
-    },
-    {
       "id": "nestle-1466901733",
       "source": "nestle",
       "company": "Nestlé Ecuador",
@@ -198,6 +198,50 @@
       "url": "https://talentroom.ec/talent-public/portal/netlife/external/vacantes",
       "isIT": false,
       "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "arca-1459400800",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "Vendedor Junior (12425)",
+      "city": null,
+      "publishedAt": "2026-12-16",
+      "url": "https://careers.arcacontal.com/job/Vendedor-Junior-%2812425%29/1459400800/",
+      "isIT": false,
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "puntonet-8899308",
+      "source": "puntonet",
+      "company": "PuntoNet",
+      "title": "ASESOR DE VENTAS DIRECTAS AMBATO",
+      "city": "Ambato",
+      "publishedAt": "2026-12-16",
+      "url": "https://puntonet.teamtailor.com/jobs/8899308-asesor-de-ventas-directas-ambato",
+      "isIT": false,
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "puntonet-8899303",
+      "source": "puntonet",
+      "company": "PuntoNet",
+      "title": "AYUDANTE DE INSTALACION MASIVA GYE",
+      "city": "Guayaquil",
+      "publishedAt": "2026-12-16",
+      "url": "https://puntonet.teamtailor.com/jobs/8899303-ayudante-de-instalacion-masiva-gye",
+      "isIT": false,
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "nestle-1467034433",
+      "source": "nestle",
+      "company": "Nestlé Ecuador",
+      "title": "Trabajador/a Social",
+      "city": "Guayaquil",
+      "publishedAt": "2026-12-16",
+      "url": "https://jobdetails.nestle.com/job/Guayaquil-Trabajadora-Social-17-03-4574/1467034433/",
+      "isIT": false,
+      "firstSeen": "2026-12-17"
     },
     {
       "id": "arca-1451001100",
@@ -284,17 +328,6 @@
       "city": null,
       "publishedAt": "2026-12-15",
       "url": "https://careers.arcacontal.com/job/VENDEDOR-CEDI-EL-COCA/1458713900/",
-      "isIT": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "farmaenlace-1339061862",
-      "source": "farmaenlace",
-      "company": "Farmaenlace",
-      "title": "COSMETOLOGA",
-      "city": "Guayaquil",
-      "publishedAt": null,
-      "url": "https://trabajaconnosotros.farmaenlace.com/job/Guayaquil-COSMETOLOGA/1339061862/",
       "isIT": false,
       "firstSeen": "2026-12-15"
     },
@@ -436,7 +469,7 @@
       "company": "Tigo (ex Movistar)",
       "title": "Gerente de Aseguramiento de Servicios",
       "city": "Quito",
-      "publishedAt": "2026-12-13",
+      "publishedAt": "2026-12-14",
       "url": "https://tigo.wd103.myworkdayjobs.com/tigocareers/job/Quito/Gerente-de-Aseguramiento-de-Servicios_R136194-1",
       "isIT": false,
       "firstSeen": "2026-12-07"
@@ -812,6 +845,17 @@
       "city": null,
       "publishedAt": null,
       "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27222",
+      "isIT": false,
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "holcim-1379338957",
+      "source": "holcim",
+      "company": "Holcim Ecuador",
+      "title": "Operador De Producción - Guayaquil",
+      "city": "EC",
+      "publishedAt": null,
+      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Operador-De-Producci%C3%B3n-Guayaquil/1379338957/",
       "isIT": false,
       "firstSeen": "2026-12-04"
     },
@@ -1351,39 +1395,6 @@
       "city": "Cuenca",
       "publishedAt": null,
       "url": "https://novaceroseleccion.hiringroom.com/jobs/get_vacancy/6b08549da148578da5ac8470",
-      "isIT": false,
-      "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "difare-pasante-de-mercadeo",
-      "source": "difare",
-      "company": "Difare",
-      "title": "PASANTE DE MERCADEO",
-      "city": "GUAYAQUIL",
-      "publishedAt": null,
-      "url": "https://difare.evaluar.com/trabajo/pasante-de-mercadeo/",
-      "isIT": false,
-      "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "difare-asistente-de-inventarios-cuenca",
-      "source": "difare",
-      "company": "Difare",
-      "title": "ASISTENTE DE INVENTARIOS – CUENCA",
-      "city": "GUAYAQUIL",
-      "publishedAt": null,
-      "url": "https://difare.evaluar.com/trabajo/asistente-de-inventarios-cuenca/",
-      "isIT": false,
-      "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "difare-pasante-de-compras",
-      "source": "difare",
-      "company": "Difare",
-      "title": "PASANTE DE COMPRAS",
-      "city": "GUAYAQUIL",
-      "publishedAt": null,
-      "url": "https://difare.evaluar.com/trabajo/pasante-de-compras/",
       "isIT": false,
       "firstSeen": "2026-11-26"
     },
@@ -2015,17 +2026,6 @@
       "firstSeen": "2026-11-10"
     },
     {
-      "id": "holcim-1377069957",
-      "source": "holcim",
-      "company": "Holcim Ecuador",
-      "title": "Pasante H&S - Latacunga",
-      "city": "Latacunga",
-      "publishedAt": null,
-      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Latacunga-Pasante-H&amp;S-Latacunga-X-50101/1377069957/",
-      "isIT": false,
-      "firstSeen": "2026-11-09"
-    },
-    {
       "id": "holcim-1377069157",
       "source": "holcim",
       "company": "Holcim Ecuador",
@@ -2077,17 +2077,6 @@
       "city": "QUITO",
       "publishedAt": null,
       "url": "https://difare.evaluar.com/trabajo/tecnico-para-seguridad-electronica-2/",
-      "isIT": false,
-      "firstSeen": "2026-11-06"
-    },
-    {
-      "id": "difare-asesor-de-aplicaciones-4",
-      "source": "difare",
-      "company": "Difare",
-      "title": "ASESOR DE APLICACIONES",
-      "city": "PICHINCHA",
-      "publishedAt": null,
-      "url": "https://difare.evaluar.com/trabajo/asesor-de-aplicaciones-4/",
       "isIT": false,
       "firstSeen": "2026-11-06"
     },
@@ -3480,6 +3469,17 @@
       "city": "GUAYAQUIL",
       "publishedAt": null,
       "url": "https://difare.evaluar.com/trabajo/auxiliar-de-punto-de-venta-ph-2026-guayas-sta-elena-manabi/",
+      "isIT": false,
+      "firstSeen": "2026-10-22"
+    },
+    {
+      "id": "difare-evaluacion-auxiliar-de-farmacias-manabi-5",
+      "source": "difare",
+      "company": "Difare",
+      "title": "EVALUACIÓN AUXILIAR DE FARMACIAS MANABI",
+      "city": "MANABI",
+      "publishedAt": null,
+      "url": "https://difare.evaluar.com/trabajo/evaluacion-auxiliar-de-farmacias-manabi-5/",
       "isIT": false,
       "firstSeen": "2026-10-22"
     },
@@ -4903,17 +4903,6 @@
       "firstSeen": "2026-11-02"
     },
     {
-      "id": "puntonet-4216377",
-      "source": "puntonet",
-      "company": "PuntoNet",
-      "title": "ASESOR COMERCIAL CAMPO",
-      "city": "Ambato",
-      "publishedAt": "2024-04-26",
-      "url": "https://puntonet.teamtailor.com/jobs/4216377-asesor-comercial-campo",
-      "isIT": false,
-      "firstSeen": "2026-11-03"
-    },
-    {
       "id": "elrosado-11876",
       "source": "elrosado",
       "company": "Corporación El Rosado",
@@ -5670,6 +5659,18 @@
       "firstSeen": "2026-11-02"
     },
     {
+      "id": "farmaenlace-1339061862",
+      "source": "farmaenlace",
+      "company": "Farmaenlace",
+      "title": "COSMETOLOGA",
+      "city": "Guayaquil",
+      "publishedAt": null,
+      "url": "https://trabajaconnosotros.farmaenlace.com/job/Guayaquil-COSMETOLOGA/1339061862/",
+      "isIT": false,
+      "firstSeen": "2026-12-15",
+      "closedOn": "2026-12-17"
+    },
+    {
       "id": "arca-1459004000",
       "source": "arca",
       "company": "Arca Continental",
@@ -5956,18 +5957,6 @@
       "isIT": false,
       "firstSeen": "2026-12-05",
       "closedOn": "2026-12-09"
-    },
-    {
-      "id": "holcim-1379338957",
-      "source": "holcim",
-      "company": "Holcim Ecuador",
-      "title": "Operador De Producción - Guayaquil",
-      "city": "EC",
-      "publishedAt": null,
-      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Operador-De-Producci%C3%B3n-Guayaquil/1379338957/",
-      "isIT": false,
-      "firstSeen": "2026-12-04",
-      "closedOn": "2026-12-16"
     },
     {
       "id": "pronaca-27231",
@@ -6616,6 +6605,42 @@
       "isIT": false,
       "firstSeen": "2026-11-03",
       "closedOn": "2026-11-27"
+    },
+    {
+      "id": "difare-pasante-de-mercadeo",
+      "source": "difare",
+      "company": "Difare",
+      "title": "PASANTE DE MERCADEO",
+      "city": "GUAYAQUIL",
+      "publishedAt": null,
+      "url": "https://difare.evaluar.com/trabajo/pasante-de-mercadeo/",
+      "isIT": false,
+      "firstSeen": "2026-11-26",
+      "closedOn": "2026-12-17"
+    },
+    {
+      "id": "difare-asistente-de-inventarios-cuenca",
+      "source": "difare",
+      "company": "Difare",
+      "title": "ASISTENTE DE INVENTARIOS – CUENCA",
+      "city": "GUAYAQUIL",
+      "publishedAt": null,
+      "url": "https://difare.evaluar.com/trabajo/asistente-de-inventarios-cuenca/",
+      "isIT": false,
+      "firstSeen": "2026-11-26",
+      "closedOn": "2026-12-17"
+    },
+    {
+      "id": "difare-pasante-de-compras",
+      "source": "difare",
+      "company": "Difare",
+      "title": "PASANTE DE COMPRAS",
+      "city": "GUAYAQUIL",
+      "publishedAt": null,
+      "url": "https://difare.evaluar.com/trabajo/pasante-de-compras/",
+      "isIT": false,
+      "firstSeen": "2026-11-26",
+      "closedOn": "2026-12-17"
     },
     {
       "id": "claro-1842",
@@ -8358,6 +8383,18 @@
       "closedOn": "2026-11-10"
     },
     {
+      "id": "holcim-1377069957",
+      "source": "holcim",
+      "company": "Holcim Ecuador",
+      "title": "Pasante H&S - Latacunga",
+      "city": "Latacunga",
+      "publishedAt": null,
+      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Latacunga-Pasante-H&amp;S-Latacunga-X-50101/1377069957/",
+      "isIT": false,
+      "firstSeen": "2026-11-09",
+      "closedOn": "2026-12-17"
+    },
+    {
       "id": "arca-1448882600",
       "source": "arca",
       "company": "Arca Continental",
@@ -8608,6 +8645,18 @@
       "isIT": false,
       "firstSeen": "2026-11-06",
       "closedOn": "2026-11-13"
+    },
+    {
+      "id": "difare-asesor-de-aplicaciones-4",
+      "source": "difare",
+      "company": "Difare",
+      "title": "ASESOR DE APLICACIONES",
+      "city": "PICHINCHA",
+      "publishedAt": null,
+      "url": "https://difare.evaluar.com/trabajo/asesor-de-aplicaciones-4/",
+      "isIT": false,
+      "firstSeen": "2026-11-06",
+      "closedOn": "2026-12-17"
     },
     {
       "id": "holcim-1376946257",
@@ -10225,18 +10274,6 @@
       "city": "Guayaquil",
       "publishedAt": null,
       "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Guayaquil-Pasante-de-Control-de-Calidad-Guayaquil-G-90902/1375133857/",
-      "isIT": false,
-      "firstSeen": "2026-10-22",
-      "closedOn": "2026-12-11"
-    },
-    {
-      "id": "difare-evaluacion-auxiliar-de-farmacias-manabi-5",
-      "source": "difare",
-      "company": "Difare",
-      "title": "EVALUACIÓN AUXILIAR DE FARMACIAS MANABI",
-      "city": "MANABI",
-      "publishedAt": null,
-      "url": "https://difare.evaluar.com/trabajo/evaluacion-auxiliar-de-farmacias-manabi-5/",
       "isIT": false,
       "firstSeen": "2026-10-22",
       "closedOn": "2026-12-11"
@@ -12136,6 +12173,18 @@
       "isIT": false,
       "firstSeen": "2026-10-24",
       "closedOn": "2026-12-03"
+    },
+    {
+      "id": "puntonet-4216377",
+      "source": "puntonet",
+      "company": "PuntoNet",
+      "title": "ASESOR COMERCIAL CAMPO",
+      "city": "Ambato",
+      "publishedAt": "2024-04-26",
+      "url": "https://puntonet.teamtailor.com/jobs/4216377-asesor-comercial-campo",
+      "isIT": false,
+      "firstSeen": "2026-11-03",
+      "closedOn": "2026-12-17"
     }
   ]
 }

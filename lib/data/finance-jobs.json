@@ -2,6 +2,29 @@
   "collectedSince": "2026-10-16",
   "jobs": [
     {
+      "id": "pichincha-1338363562",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "PASANTE - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-17",
+      "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-QUITO-QUIT-SERVICIOS/1338363562/",
+      "isIT": false,
+      "firstSeen": "2026-11-19"
+    },
+    {
+      "id": "sanfra-6b23104406c6c144d7d43cf7",
+      "source": "sanfra",
+      "institution": "Cooperativa San Francisco",
+      "title": "GESTOR DEL CLIENTE (MEDIO TIEMPO) - AGENCIA PATATE",
+      "city": "Patate",
+      "publishedAt": null,
+      "url": "https://coacsanfra.hiringroom.com/jobs/get_vacancy/6b23104406c6c144d7d43cf7",
+      "isIT": false,
+      "firstSeen": "2026-12-17"
+    },
+    {
       "id": "pichincha-1336821262",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -151,6 +174,30 @@
       "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6b22fc1619736cd47dc6fd9d",
       "isIT": false,
       "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "pichincha-1339130962",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "EJECUTIVO DE CREDITO C - GUALACEO",
+      "province": "AZUAY",
+      "city": "GUALACEO",
+      "publishedAt": "2026-12-16",
+      "url": "https://vacantes.pichincha.com/job/GUALACEO-EJECUTIVO-DE-CREDITO-C-GUALACEO-CUEN-ZONA-AUSTR/1339130962/",
+      "isIT": false,
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "pichincha-1339130662",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "PASANTE - MICROFINANZAS (UIO)",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-16",
+      "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-MICROFINANZAS-%28UIO%29-QUIT-MODELO-GES/1339130662/",
+      "isIT": false,
+      "firstSeen": "2026-12-17"
     },
     {
       "id": "pichincha-1337753162",
@@ -1500,18 +1547,6 @@
       "url": "https://vacantes.pichincha.com/job/QUITO-EXPERTO-MODELO-DE-ATENCION-QUITO-QUIT-MODELO-DE/1338358662/",
       "isIT": false,
       "firstSeen": "2026-11-18"
-    },
-    {
-      "id": "pichincha-1338363562",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "PASANTE - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-18",
-      "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-QUITO-QUIT-SERVICIOS/1338363562/",
-      "isIT": false,
-      "firstSeen": "2026-11-19"
     },
     {
       "id": "bancoguayaquil-3251",

@@ -2,6 +2,48 @@
   "source": "https://www.ecuadorencifras.gob.ec/institucional/trabaja-con-nosotros/",
   "jobs": [
     {
+      "id": "Convocatoria_ocasionales_Modernizacion_CZ6S_16_dic.pdf#Analista de Operación de Campo 1 Zonal",
+      "title": "Analista de Operación de Campo 1 Zonal",
+      "group": "Ocasional",
+      "contract": "Contrato de Servicios Ocasionales",
+      "project": "Modernización de la Producción de Estadísticas Económicas Oficiales del Ecuador – MODERNIZACIÓN_EC – Componente 4: Índice Nacional de Precios Productor (INPP)",
+      "place": "Provincias: Azuay, Cañar, Morona Santiago, Loja, Zamora Chinchipe",
+      "deadlineText": "Hasta el 18 de diciembre de 2026",
+      "closesAt": "2026-12-18T23:59:00-05:00",
+      "url": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Trabaja_con_Nosotros/2026/Convocatoria_ocasionales_Modernizacion_CZ6S_16_dic.pdf",
+      "isIT": false,
+      "firstSeen": "2026-12-17",
+      "applyUrl": null
+    },
+    {
+      "id": "Convocatoria_ocasionales_Modernizacion_CZ6S_16_dic.pdf#Analista de Operación de Campo 2 Zonal",
+      "title": "Analista de Operación de Campo 2 Zonal",
+      "group": "Ocasional",
+      "contract": "Contrato de Servicios Ocasionales",
+      "project": "Modernización de la Producción de Estadísticas Económicas Oficiales del Ecuador – MODERNIZACIÓN_EC – Componente 2: Encuesta Estructural Empresarial (ENESEM)",
+      "place": "Provincias: Azuay, Cañar, Morona Santiago, Loja, Zamora Chinchipe",
+      "deadlineText": "Hasta el 18 de diciembre de 2026",
+      "closesAt": "2026-12-18T23:59:00-05:00",
+      "url": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Trabaja_con_Nosotros/2026/Convocatoria_ocasionales_Modernizacion_CZ6S_16_dic.pdf",
+      "isIT": false,
+      "firstSeen": "2026-12-17",
+      "applyUrl": null
+    },
+    {
+      "id": "Convocatoria_ocasionales_Modernizacion_CZ6S_16_dic.pdf#Asistente Estadístico Zonal",
+      "title": "Asistente Estadístico Zonal",
+      "group": "Ocasional",
+      "contract": "Contrato de Servicios Ocasionales",
+      "project": "Modernización de la Producción de Estadísticas Económicas Oficiales del Ecuador – MODERNIZACIÓN_EC – Componente 4: Índice Nacional de Precios Productor (INPP)",
+      "place": "Provincias: Azuay, Cañar, Morona Santiago, Loja, Zamora Chinchipe",
+      "deadlineText": "Hasta el 18 de diciembre de 2026",
+      "closesAt": "2026-12-18T23:59:00-05:00",
+      "url": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Trabaja_con_Nosotros/2026/Convocatoria_ocasionales_Modernizacion_CZ6S_16_dic.pdf",
+      "isIT": false,
+      "firstSeen": "2026-12-17",
+      "applyUrl": null
+    },
+    {
       "id": "CONVOCATORIA_ENDI_2C_ac_16_dic.PDF#Analista del sistema de registros administrativos 2",
       "title": "Analista del sistema de registros administrativos 2",
       "group": "Civil",

@@ -1,6 +1,6 @@
 {
   "source": "https://www.celec.gob.ec",
-  "exportedAt": "2026-12-16",
+  "exportedAt": "2026-12-17",
   "jobs": [
     {
       "id": "celec-e0d13a5510",
@@ -320,7 +320,7 @@
       "openings": "",
       "publishedAt": "2026-12-15",
       "closesAt": "2026-12-16",
-      "statusAtScrape": "Abierta",
+      "statusAtScrape": "Cerrada",
       "code": "",
       "url": "https://www.celec.gob.ec/termogasmachala/wp-content/uploads/2026/12/M15.P01.S02-F03-Convocatoria-Asistente-de-Bodega-e-Inventarios.pdf",
       "firstSeen": "2026-12-16"
