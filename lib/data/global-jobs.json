@@ -2,6 +2,27 @@
   "collectedSince": "2026-11-05",
   "jobs": [
     {
+      "id": "greenhouse-affirm-8040406003",
+      "company": "Affirm",
+      "title": "Senior Software Engineer, Backend (PBA - Core)",
+      "location": "Remote Canada",
+      "route": "patrocinio",
+      "canadaLmia": 5,
+      "publishedAt": "2026-12-18",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8040406003",
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "greenhouse-canonical-8456286",
+      "company": "Canonical",
+      "title": "Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu",
+      "location": "Home based - Worldwide",
+      "route": "remoto",
+      "publishedAt": "2026-12-18",
+      "url": "https://job-boards.greenhouse.io/canonical/jobs/8456286",
+      "firstSeen": "2026-12-18"
+    },
+    {
       "id": "greenhouse-affirm-8228625003",
       "company": "Affirm",
       "title": "Manager, Software Engineering (Purchase Protection)",
@@ -300,16 +321,6 @@
       "publishedAt": "2026-11-17",
       "url": "https://job-boards.greenhouse.io/affirm/jobs/8207671003",
       "firstSeen": "2026-11-18"
-    },
-    {
-      "id": "greenhouse-canonical-8379825",
-      "company": "Canonical",
-      "title": "Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu",
-      "location": "Home based - Worldwide",
-      "route": "remoto",
-      "publishedAt": "2026-11-16",
-      "url": "https://job-boards.greenhouse.io/canonical/jobs/8379825",
-      "firstSeen": "2026-11-16"
     },
     {
       "id": "greenhouse-stripe-8360332",
@@ -1029,17 +1040,6 @@
       "route": "remoto",
       "publishedAt": "2026-07-28",
       "url": "https://jobs.ashbyhq.com/supabase/11beb619-0c25-4b11-9818-3f18e278c65b",
-      "firstSeen": "2026-11-05"
-    },
-    {
-      "id": "greenhouse-affirm-7808386003",
-      "company": "Affirm",
-      "title": "Senior Software Engineer",
-      "location": "Remote Canada",
-      "route": "patrocinio",
-      "canadaLmia": 5,
-      "publishedAt": "2026-07-24",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/7808386003",
       "firstSeen": "2026-11-05"
     },
     {
@@ -2101,6 +2101,17 @@
       "closedOn": "2026-12-02"
     },
     {
+      "id": "greenhouse-canonical-8379825",
+      "company": "Canonical",
+      "title": "Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu",
+      "location": "Home based - Worldwide",
+      "route": "remoto",
+      "publishedAt": "2026-11-16",
+      "url": "https://job-boards.greenhouse.io/canonical/jobs/8379825",
+      "firstSeen": "2026-11-16",
+      "closedOn": "2026-12-18"
+    },
+    {
       "id": "greenhouse-lyft-8940409002",
       "company": "Lyft",
       "title": "Data Engineer, Marketplace",
@@ -2604,6 +2615,18 @@
       "url": "https://job-boards.greenhouse.io/affirm/jobs/7796530003",
       "firstSeen": "2026-11-05",
       "closedOn": "2026-11-17"
+    },
+    {
+      "id": "greenhouse-affirm-7808386003",
+      "company": "Affirm",
+      "title": "Senior Software Engineer",
+      "location": "Remote Canada",
+      "route": "patrocinio",
+      "canadaLmia": 5,
+      "publishedAt": "2026-07-24",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7808386003",
+      "firstSeen": "2026-11-05",
+      "closedOn": "2026-12-18"
     },
     {
       "id": "ashby-supabase-b75ba81e-54cc-4393-a575-bc41776b0113",

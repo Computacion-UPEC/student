@@ -13,6 +13,39 @@
       "firstSeen": "2026-12-18"
     },
     {
+      "id": "arca-1452388600",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "TECNICO DE CENTRO DE ACOPIO | RIOBAMBA",
+      "city": null,
+      "publishedAt": "2026-12-18",
+      "url": "https://careers.arcacontal.com/job/SDO-Santo-Domingo-TECNICO-DE-CENTRO-DE-ACOPIO-RIOBAMBA-Ton-Sant/1452388600/",
+      "isIT": false,
+      "firstSeen": "2026-11-20"
+    },
+    {
+      "id": "holcim-1380621357",
+      "source": "holcim",
+      "company": "Holcim Ecuador",
+      "title": "Pasante en Inteligencia Artificial y Automatización - Caiman",
+      "city": "EC",
+      "publishedAt": null,
+      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Pasante-en-Inteligencia-Artificial-y-Automatizaci%C3%B3n-Caiman/1380621357/",
+      "isIT": true,
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "novacero-6b25468d1cc95bdbea2b0cf3",
+      "source": "novacero",
+      "company": "Novacero",
+      "title": "Asistente logístico",
+      "city": "Cuenca",
+      "publishedAt": null,
+      "url": "https://novaceroseleccion.hiringroom.com/jobs/get_vacancy/6b25468d1cc95bdbea2b0cf3",
+      "isIT": false,
+      "firstSeen": "2026-12-18"
+    },
+    {
       "id": "tigo-R136243",
       "source": "tigo",
       "company": "Tigo (ex Movistar)",
@@ -31,17 +64,6 @@
       "city": "Quito, EC, 150951",
       "publishedAt": null,
       "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Quito-Pasante-Comercial-Pifo-150951/1380488957/",
-      "isIT": false,
-      "firstSeen": "2026-12-17"
-    },
-    {
-      "id": "farmaenlace-1339140562",
-      "source": "farmaenlace",
-      "company": "Farmaenlace",
-      "title": "PASANTE",
-      "city": "Distrito",
-      "publishedAt": null,
-      "url": "https://trabajaconnosotros.farmaenlace.com/job/Distrito-Metropolitano-De-Quit-PASANTE-PICH/1339140562/",
       "isIT": false,
       "firstSeen": "2026-12-17"
     },
@@ -66,17 +88,6 @@
       "url": "https://novaceroseleccion.hiringroom.com/jobs/get_vacancy/6b24056fd2950a23449eb184",
       "isIT": false,
       "firstSeen": "2026-12-17"
-    },
-    {
-      "id": "arca-1459666000",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "VENDEDOR JUNIOR | SANTO DOMINGO",
-      "city": null,
-      "publishedAt": "2026-12-17",
-      "url": "https://careers.arcacontal.com/job/VENDEDOR-JUNIOR-SANTO-DOMINGO/1459666000/",
-      "isIT": false,
-      "firstSeen": "2026-12-18"
     },
     {
       "id": "arca-1459753800",
@@ -288,17 +299,6 @@
       "firstSeen": "2026-12-16"
     },
     {
-      "id": "arca-1459400800",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "Vendedor Junior (12425)",
-      "city": null,
-      "publishedAt": "2026-12-16",
-      "url": "https://careers.arcacontal.com/job/Vendedor-Junior-%2812425%29/1459400800/",
-      "isIT": false,
-      "firstSeen": "2026-12-17"
-    },
-    {
       "id": "puntonet-8899308",
       "source": "puntonet",
       "company": "PuntoNet",
@@ -482,17 +482,6 @@
       "city": null,
       "publishedAt": "2026-12-14",
       "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-ADMINISTRADOR-DE-TIENDA-CEDI-CALDER%C3%93N-00000/1458478600/",
-      "isIT": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "arca-1458253000",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "VENDEDOR BASE | CEDI LAGO AGRIO",
-      "city": null,
-      "publishedAt": "2026-12-14",
-      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-VENDEDOR-BASE-CEDI-LAGO-AGRIO-Dip-Lago/1458253000/",
       "isIT": false,
       "firstSeen": "2026-12-15"
     },
@@ -1311,17 +1300,6 @@
       "firstSeen": "2026-10-22"
     },
     {
-      "id": "arca-1454530900",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "VENDEDOR JUNIOR | SANTO DOMINGO",
-      "city": null,
-      "publishedAt": "2026-11-30",
-      "url": "https://careers.arcacontal.com/job/VENDEDOR-JUNIOR-SANTO-DOMINGO/1454530900/",
-      "isIT": false,
-      "firstSeen": "2026-12-01"
-    },
-    {
       "id": "arca-1435618500",
       "source": "arca",
       "company": "Arca Continental",
@@ -1674,17 +1652,6 @@
       "firstSeen": "2026-11-24"
     },
     {
-      "id": "arca-1442520200",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "AYUDANTE DE BODEGA | CEDI VALLE",
-      "city": null,
-      "publishedAt": "2026-11-24",
-      "url": "https://careers.arcacontal.com/job/PIC-Quito-AYUDANTE-DE-BODEGA-CEDI-VALLE-Dip-Quit/1442520200/",
-      "isIT": false,
-      "firstSeen": "2026-10-22"
-    },
-    {
       "id": "puntonet-8785100",
       "source": "puntonet",
       "company": "PuntoNet",
@@ -1727,17 +1694,6 @@
       "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-ASESOR-MEDICO-PLANTA-GUAYAQUIL-60000/1422820300/",
       "isIT": false,
       "firstSeen": "2026-10-22"
-    },
-    {
-      "id": "arca-1452388600",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "TECNICO DE CENTRO DE ACOPIO | RIOBAMBA",
-      "city": null,
-      "publishedAt": "2026-11-19",
-      "url": "https://careers.arcacontal.com/job/SDO-Santo-Domingo-TECNICO-DE-CENTRO-DE-ACOPIO-RIOBAMBA-Ton-Sant/1452388600/",
-      "isIT": false,
-      "firstSeen": "2026-11-20"
     },
     {
       "id": "holcim-1377772957",
@@ -5659,6 +5615,30 @@
       "firstSeen": "2026-11-02"
     },
     {
+      "id": "farmaenlace-1339140562",
+      "source": "farmaenlace",
+      "company": "Farmaenlace",
+      "title": "PASANTE",
+      "city": "Distrito",
+      "publishedAt": null,
+      "url": "https://trabajaconnosotros.farmaenlace.com/job/Distrito-Metropolitano-De-Quit-PASANTE-PICH/1339140562/",
+      "isIT": false,
+      "firstSeen": "2026-12-17",
+      "closedOn": "2026-12-18"
+    },
+    {
+      "id": "arca-1459666000",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "VENDEDOR JUNIOR | SANTO DOMINGO",
+      "city": null,
+      "publishedAt": "2026-12-17",
+      "url": "https://careers.arcacontal.com/job/VENDEDOR-JUNIOR-SANTO-DOMINGO/1459666000/",
+      "isIT": false,
+      "firstSeen": "2026-12-18",
+      "closedOn": "2026-12-18"
+    },
+    {
       "id": "holcim-1380486757",
       "source": "holcim",
       "company": "Holcim Ecuador",
@@ -5666,6 +5646,18 @@
       "city": "Guayaquil",
       "publishedAt": null,
       "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Guayaquil-Ingenieroa-mec%C3%A1nico-industrial-G-90902/1380486757/",
+      "isIT": false,
+      "firstSeen": "2026-12-17",
+      "closedOn": "2026-12-18"
+    },
+    {
+      "id": "arca-1459400800",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "Vendedor Junior (12425)",
+      "city": null,
+      "publishedAt": "2026-12-16",
+      "url": "https://careers.arcacontal.com/job/Vendedor-Junior-%2812425%29/1459400800/",
       "isIT": false,
       "firstSeen": "2026-12-17",
       "closedOn": "2026-12-18"
@@ -5729,6 +5721,18 @@
       "isIT": false,
       "firstSeen": "2026-12-15",
       "closedOn": "2026-12-16"
+    },
+    {
+      "id": "arca-1458253000",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "VENDEDOR BASE | CEDI LAGO AGRIO",
+      "city": null,
+      "publishedAt": "2026-12-14",
+      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-VENDEDOR-BASE-CEDI-LAGO-AGRIO-Dip-Lago/1458253000/",
+      "isIT": false,
+      "firstSeen": "2026-12-15",
+      "closedOn": "2026-12-18"
     },
     {
       "id": "tigo-R136194",
@@ -6403,6 +6407,18 @@
       "closedOn": "2026-12-03"
     },
     {
+      "id": "arca-1454530900",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "VENDEDOR JUNIOR | SANTO DOMINGO",
+      "city": null,
+      "publishedAt": "2026-11-30",
+      "url": "https://careers.arcacontal.com/job/VENDEDOR-JUNIOR-SANTO-DOMINGO/1454530900/",
+      "isIT": false,
+      "firstSeen": "2026-12-01",
+      "closedOn": "2026-12-18"
+    },
+    {
       "id": "arca-1454505200",
       "source": "arca",
       "company": "Arca Continental",
@@ -6953,6 +6969,18 @@
       "isIT": false,
       "firstSeen": "2026-11-25",
       "closedOn": "2026-11-26"
+    },
+    {
+      "id": "arca-1442520200",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "AYUDANTE DE BODEGA | CEDI VALLE",
+      "city": null,
+      "publishedAt": "2026-11-24",
+      "url": "https://careers.arcacontal.com/job/PIC-Quito-AYUDANTE-DE-BODEGA-CEDI-VALLE-Dip-Quit/1442520200/",
+      "isIT": false,
+      "firstSeen": "2026-10-22",
+      "closedOn": "2026-12-18"
     },
     {
       "id": "difare-pasante-de-seleccion",

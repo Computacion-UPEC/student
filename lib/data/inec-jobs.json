@@ -2,6 +2,34 @@
   "source": "https://www.ecuadorencifras.gob.ec/institucional/trabaja-con-nosotros/",
   "jobs": [
     {
+      "id": "CONVOCATORIA_ENDI_2GRUPO_ac_18_dic.PDF#Analista técnico de levantamiento ENDI 2",
+      "title": "Analista técnico de levantamiento ENDI 2",
+      "group": "Civil",
+      "contract": "Servicios Profesionales",
+      "project": "Encuesta Nacional de Desnutrición Infantil-ENDI",
+      "place": "Administración Central",
+      "deadlineText": "Hasta las 12h00 del 20 de diciembre de 2026",
+      "closesAt": "2026-12-20T12:00:00-05:00",
+      "url": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Trabaja_con_Nosotros/2026/CONVOCATORIA_ENDI_2GRUPO_ac_18_dic.PDF",
+      "isIT": false,
+      "firstSeen": "2026-12-18",
+      "applyUrl": "https://aplicaciones2.ecuadorencifras.gob.ec/encuestas/index.php/823862?lang=es"
+    },
+    {
+      "id": "CONVOCATORIA_ENDI_2GRUPO_ac_18_dic.PDF#Analista técnico de planificación ENDI 2",
+      "title": "Analista técnico de planificación ENDI 2",
+      "group": "Civil",
+      "contract": "Servicios Profesionales",
+      "project": "Encuesta Nacional de Desnutrición Infantil-ENDI",
+      "place": "Administración Central",
+      "deadlineText": "Hasta las 12h00 del 20 de diciembre de 2026",
+      "closesAt": "2026-12-20T12:00:00-05:00",
+      "url": "https://www.ecuadorencifras.gob.ec/documentos/web-inec/Trabaja_con_Nosotros/2026/CONVOCATORIA_ENDI_2GRUPO_ac_18_dic.PDF",
+      "isIT": false,
+      "firstSeen": "2026-12-18",
+      "applyUrl": "https://aplicaciones2.ecuadorencifras.gob.ec/encuestas/index.php/823862?lang=es"
+    },
+    {
       "id": "Convocatoria_ocasionales_Modernizacion_CZ6S_16_dic.pdf#Analista de Operación de Campo 1 Zonal",
       "title": "Analista de Operación de Campo 1 Zonal",
       "group": "Ocasional",
