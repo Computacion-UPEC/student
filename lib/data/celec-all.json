@@ -2,6 +2,14 @@
   "source": "https://www.celec.gob.ec",
   "calls": [
     {
+      "unit": "Coca Codo Sinclair",
+      "role": "Asistente Topógrafo",
+      "eligibility": "No aplica",
+      "publishedAt": "2026-12-17",
+      "closesAt": "2026-12-21",
+      "url": "https://www.celec.gob.ec/cocacodo/wp-content/uploads/2026/12/convocatoria_NN_ASISTENTE_TOPOGRAFO.pdf"
+    },
+    {
       "unit": "CELEC SUR",
       "role": "ESPECIALISTA ADM 3 PROMOTOR DE GESTIÓN SOCIAL Y AMBIENTAL",
       "eligibility": "No aplica",

@@ -731,17 +731,6 @@
       "firstSeen": "2026-11-05"
     },
     {
-      "id": "greenhouse-affirm-8016868003",
-      "company": "Affirm",
-      "title": "Software Engineer II, Fullstack (Ads Platform)",
-      "location": "Remote Canada",
-      "route": "patrocinio",
-      "canadaLmia": 5,
-      "publishedAt": "2026-10-09",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8016868003",
-      "firstSeen": "2026-11-05"
-    },
-    {
       "id": "greenhouse-stripe-8268059",
       "company": "Stripe",
       "title": "Staff Product Designer, Checkout",
@@ -1045,7 +1034,7 @@
     {
       "id": "greenhouse-affirm-7808386003",
       "company": "Affirm",
-      "title": "Senior Software Engineer, Backend (PBA - Growth)",
+      "title": "Senior Software Engineer",
       "location": "Remote Canada",
       "route": "patrocinio",
       "canadaLmia": 5,
@@ -2262,6 +2251,18 @@
       "url": "https://job-boards.greenhouse.io/affirm/jobs/8017342003",
       "firstSeen": "2026-11-05",
       "closedOn": "2026-12-11"
+    },
+    {
+      "id": "greenhouse-affirm-8016868003",
+      "company": "Affirm",
+      "title": "Software Engineer II, Fullstack (Ads Platform)",
+      "location": "Remote Canada",
+      "route": "patrocinio",
+      "canadaLmia": 5,
+      "publishedAt": "2026-10-09",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8016868003",
+      "firstSeen": "2026-11-05",
+      "closedOn": "2026-12-18"
     },
     {
       "id": "greenhouse-affirm-7981725003",

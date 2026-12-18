@@ -2,6 +2,17 @@
   "collectedSince": "2026-10-16",
   "jobs": [
     {
+      "id": "bgr-6b23485b1a95d8bdee94c79d",
+      "source": "bgr",
+      "institution": "Banco General Rumiñahui",
+      "title": "Jefe de Inteligencia Artificial",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6b23485b1a95d8bdee94c79d",
+      "isIT": true,
+      "firstSeen": "2026-12-18"
+    },
+    {
       "id": "pichincha-1338363562",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -70,6 +81,54 @@
       "url": "https://bancoloja.hiringroom.com/jobs/get_vacancy/6b23ff9ba8b48db0ed3a535f",
       "isIT": true,
       "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "pichincha-1339159462",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "JEFE COMERCIAL EMPRESARIAL - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-17",
+      "url": "https://vacantes.pichincha.com/job/QUITO-JEFE-COMERCIAL-EMPRESARIAL-QUITO-QUIT-BANCA-EMPR/1339159462/",
+      "isIT": false,
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "pichincha-1339150062",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "JEFE COMERCIAL AUTOMOTRIZ - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-17",
+      "url": "https://vacantes.pichincha.com/job/QUITO-JEFE-COMERCIAL-AUTOMOTRIZ-QUITO-QUIT-COMERCIAL/1339150062/",
+      "isIT": false,
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "pichincha-1339160662",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "DATA ANALYST",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-17",
+      "url": "https://vacantes.pichincha.com/job/QUITO-DATA-ANALYST-QUIT-DATAVIZ-Y/1339160662/",
+      "isIT": true,
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "bancoguayaquil-3429",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-SUCURSAL MAYOR QUITO-PRODUCTOS E INNOVACION-BG",
+      "city": null,
+      "province": "Pichincha",
+      "publishedAt": "2026-12-17",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3429",
+      "isIT": false,
+      "firstSeen": "2026-12-18"
     },
     {
       "id": "pichincha-1336821262",
@@ -636,6 +695,18 @@
       "firstSeen": "2026-12-08"
     },
     {
+      "id": "bancoguayaquil-3417",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-MATRIZ- EDIFICIO ANEXO-SEGURIDAD INTEGRAL-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-09",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3417",
+      "isIT": false,
+      "firstSeen": "2026-12-10"
+    },
+    {
       "id": "bolivariano-6b17103aaacbfc18ba7209a0",
       "source": "bolivariano",
       "institution": "Banco Bolivariano",
@@ -750,6 +821,18 @@
       "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6b13092a22388c298a57f974",
       "isIT": false,
       "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "pichincha-1335559362",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ARQUITECTO CIBERSEGURIDAD IA - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-04",
+      "url": "https://vacantes.pichincha.com/job/QUITO-ARQUITECTO-CIBERSEGURIDAD-IA-QUITO-QUIT-ARQUITECTU/1335559362/",
+      "isIT": true,
+      "firstSeen": "2026-12-03"
     },
     {
       "id": "pichincha-1337984062",
@@ -1323,17 +1406,6 @@
       "firstSeen": "2026-11-28"
     },
     {
-      "id": "bgr-6a90a2380ab14b07d9b17201",
-      "source": "bgr",
-      "institution": "Banco General Rumiñahui",
-      "title": "Especialista de Seguridad de la Información",
-      "city": "Quito",
-      "publishedAt": null,
-      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6a90a2380ab14b07d9b17201",
-      "isIT": true,
-      "firstSeen": "2026-11-28"
-    },
-    {
       "id": "bgr-6a504e6add9f9e082a4e9645",
       "source": "bgr",
       "institution": "Banco General Rumiñahui",
@@ -1363,6 +1435,18 @@
       "city": "Guayaquil",
       "publishedAt": null,
       "url": "https://coop23dejulio.hiringroom.com/jobs/get_vacancy/6aeb50207d6ea4b36e82bc22",
+      "isIT": false,
+      "firstSeen": "2026-11-28"
+    },
+    {
+      "id": "pichincha-1338632562",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "LIDER AUDIENCIAS Y MEDIOS - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-28",
+      "url": "https://vacantes.pichincha.com/job/QUITO-LIDER-AUDIENCIAS-Y-MEDIOS-QUITO-QUIT-CELULA-ADT/1338632562/",
       "isIT": false,
       "firstSeen": "2026-11-28"
     },
@@ -2213,19 +2297,6 @@
       "closedOn": "2026-12-16"
     },
     {
-      "id": "bancoguayaquil-3417",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "PASANTE-MATRIZ- EDIFICIO ANEXO-SEGURIDAD INTEGRAL-BG",
-      "city": null,
-      "province": "Guayas",
-      "publishedAt": "2026-12-09",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3417",
-      "isIT": false,
-      "firstSeen": "2026-12-10",
-      "closedOn": "2026-12-16"
-    },
-    {
       "id": "pichincha-1332605362",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -2341,19 +2412,6 @@
       "isIT": false,
       "firstSeen": "2026-12-05",
       "closedOn": "2026-12-09"
-    },
-    {
-      "id": "pichincha-1335559362",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "ARQUITECTO CIBERSEGURIDAD IA - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-12-04",
-      "url": "https://vacantes.pichincha.com/job/QUITO-ARQUITECTO-CIBERSEGURIDAD-IA-QUITO-QUIT-ARQUITECTU/1335559362/",
-      "isIT": true,
-      "firstSeen": "2026-12-03",
-      "closedOn": "2026-12-13"
     },
     {
       "id": "pichincha-1338020062",
@@ -2603,6 +2661,18 @@
       "closedOn": "2026-12-01"
     },
     {
+      "id": "bgr-6a90a2380ab14b07d9b17201",
+      "source": "bgr",
+      "institution": "Banco General Rumiñahui",
+      "title": "Especialista de Seguridad de la Información",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6a90a2380ab14b07d9b17201",
+      "isIT": true,
+      "firstSeen": "2026-11-28",
+      "closedOn": "2026-12-18"
+    },
+    {
       "id": "bgr-6b02547486dfa545d84a725a",
       "source": "bgr",
       "institution": "Banco General Rumiñahui",
@@ -2625,19 +2695,6 @@
       "isIT": false,
       "firstSeen": "2026-11-28",
       "closedOn": "2026-12-15"
-    },
-    {
-      "id": "pichincha-1338632562",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "LIDER AUDIENCIAS Y MEDIOS - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-28",
-      "url": "https://vacantes.pichincha.com/job/QUITO-LIDER-AUDIENCIAS-Y-MEDIOS-QUITO-QUIT-CELULA-ADT/1338632562/",
-      "isIT": false,
-      "firstSeen": "2026-11-28",
-      "closedOn": "2026-12-12"
     },
     {
       "id": "bolivariano-6af225a3534a2d9c44f3bb01",
