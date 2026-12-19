@@ -2,6 +2,17 @@
   "collectedSince": "2026-10-22",
   "jobs": [
     {
+      "id": "pronaca-27300",
+      "source": "pronaca",
+      "company": "Pronaca",
+      "title": "PASANTE (20009286)",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27300",
+      "isIT": false,
+      "firstSeen": "2026-12-19"
+    },
+    {
       "id": "tigo-R136296",
       "source": "tigo",
       "company": "Tigo (ex Movistar)",
@@ -93,10 +104,10 @@
       "id": "arca-1459753800",
       "source": "arca",
       "company": "Arca Continental",
-      "title": "GERENTE DE CONTRALORÍA Y FINANZAS | TONI GUAYAQUIL",
+      "title": "GERENTE DE CONTRALORÍA Y FINANZAS | DIPOR GUAYAQUIL",
       "city": null,
       "publishedAt": "2026-12-17",
-      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-GERENTE-DE-CONTRALOR%C3%8DA-Y-FINANZAS-TONI-GUAYAQUIL-60000/1459753800/",
+      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-GERENTE-DE-CONTRALOR%C3%8DA-Y-FINANZAS-DIPOR-GUAYAQUIL-60000/1459753800/",
       "isIT": false,
       "firstSeen": "2026-12-18"
     },
@@ -805,6 +816,17 @@
       "firstSeen": "2026-12-08"
     },
     {
+      "id": "arca-1457019600",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "ASISTENTE ADMINISTRATIVO | STAFF QUITO CALDERÓN EVENTUAL",
+      "city": null,
+      "publishedAt": "2026-12-08",
+      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-ASISTENTE-ADMINISTRATIVO-STAFF-QUITO-CALDER%C3%93N-EVENTUAL-00000/1457019600/",
+      "isIT": false,
+      "firstSeen": "2026-12-08"
+    },
+    {
       "id": "arca-1456437600",
       "source": "arca",
       "company": "Arca Continental",
@@ -1364,17 +1386,6 @@
       "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27192",
       "isIT": false,
       "firstSeen": "2026-11-27"
-    },
-    {
-      "id": "nestle-1461522733",
-      "source": "nestle",
-      "company": "Nestlé Ecuador",
-      "title": "Pasante de Calificación de Granos de Cacao - Tendales",
-      "city": "Guayaquil",
-      "publishedAt": "2026-11-27",
-      "url": "https://jobdetails.nestle.com/job/Guayaquil-Pasante-de-Calificaci%C3%B3n-de-Granos-de-Cacao-Tendales-17-03-4574/1461522733/",
-      "isIT": false,
-      "firstSeen": "2026-11-28"
     },
     {
       "id": "novacero-6b0859f0f06ca31375e3a269",
@@ -5903,18 +5914,6 @@
       "closedOn": "2026-12-17"
     },
     {
-      "id": "arca-1457019600",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "RECEPCIONISTA | STAFF QUITO CALDERÓN EVENTUAL",
-      "city": null,
-      "publishedAt": "2026-12-08",
-      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-RECEPCIONISTA-STAFF-QUITO-CALDER%C3%93N-EVENTUAL-00000/1457019600/",
-      "isIT": false,
-      "firstSeen": "2026-12-08",
-      "closedOn": "2026-12-16"
-    },
-    {
       "id": "arca-1456731800",
       "source": "arca",
       "company": "Arca Continental",
@@ -6501,6 +6500,18 @@
       "isIT": false,
       "firstSeen": "2026-10-30",
       "closedOn": "2026-12-02"
+    },
+    {
+      "id": "nestle-1461522733",
+      "source": "nestle",
+      "company": "Nestlé Ecuador",
+      "title": "Pasante de Calificación de Granos de Cacao - Tendales",
+      "city": "Guayaquil",
+      "publishedAt": "2026-11-27",
+      "url": "https://jobdetails.nestle.com/job/Guayaquil-Pasante-de-Calificaci%C3%B3n-de-Granos-de-Cacao-Tendales-17-03-4574/1461522733/",
+      "isIT": false,
+      "firstSeen": "2026-11-28",
+      "closedOn": "2026-12-19"
     },
     {
       "id": "arca-1454143700",

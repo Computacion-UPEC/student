@@ -23,6 +23,28 @@
       "firstSeen": "2026-12-18"
     },
     {
+      "id": "greenhouse-affirm-8230080003",
+      "company": "Affirm",
+      "title": "Senior Software Engineer, Backend (Code Standards)",
+      "location": "Remote Canada",
+      "route": "patrocinio",
+      "canadaLmia": 5,
+      "publishedAt": "2026-12-18",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8230080003",
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "greenhouse-databricks-8980148002",
+      "company": "Databricks",
+      "title": "Sr. Forward Deployed Engineer",
+      "location": "Toronto, Canada",
+      "route": "patrocinio",
+      "canadaLmia": 3,
+      "publishedAt": "2026-12-18",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980148002",
+      "firstSeen": "2026-12-19"
+    },
+    {
       "id": "greenhouse-affirm-8228625003",
       "company": "Affirm",
       "title": "Manager, Software Engineering (Purchase Protection)",
@@ -32,6 +54,17 @@
       "publishedAt": "2026-12-15",
       "url": "https://job-boards.greenhouse.io/affirm/jobs/8228625003",
       "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "greenhouse-stripe-8432336",
+      "company": "Stripe",
+      "title": "Staff Product Designer",
+      "location": "Canada",
+      "route": "patrocinio",
+      "canadaLmia": 17,
+      "publishedAt": "2026-12-15",
+      "url": "https://stripe.com/jobs/search?gh_jid=8432336",
+      "firstSeen": "2026-12-19"
     },
     {
       "id": "greenhouse-databricks-8980152002",

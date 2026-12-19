@@ -60,6 +60,78 @@
       "firstSeen": "2026-12-18"
     },
     {
+      "id": "bancoguayaquil-3430",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-MATRIZ-EDIFICIO PRINCIPAL-BANCA EMPRESAS Y CADENA DE VALOR-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-18",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3430",
+      "isIT": false,
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "bancoguayaquil-3436",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-MATRIZ  - EDIFICIO PRINCIPAL-LEGAL-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-18",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3436",
+      "isIT": false,
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "bancoguayaquil-3435",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-MATRIZ - EDIFICIO ANEXO-SEGURIDAD INTEGRAL-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-18",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3435",
+      "isIT": false,
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "bancoguayaquil-3440",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-EDIFICIO PRINCIPAL-CONTRALORIA FINANCIERA.-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-18",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3440",
+      "isIT": false,
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "bancoguayaquil-3439",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-MATRIZ-EDIFICIO PRINCIPAL-LEGAL-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-18",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3439",
+      "isIT": false,
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "bancoguayaquil-3442",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-SUCURSAL CUENCA-LEGAL-BG",
+      "city": null,
+      "province": "Azuay",
+      "publishedAt": "2026-12-18",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3442",
+      "isIT": false,
+      "firstSeen": "2026-12-19"
+    },
+    {
       "id": "pichincha-1338363562",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -383,18 +455,6 @@
       "city": "Guayaquil",
       "publishedAt": null,
       "url": "https://bancobolivariano.hiringroom.com/jobs/get_vacancy/6b20059393cb5e7d9a138a4a",
-      "isIT": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
-      "id": "pichincha-1339066662",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "OFICIAL COMERCIAL Y SERVICIOS PREFERENCIAL - IBARRA",
-      "province": "IMBABURA",
-      "city": "IBARRA",
-      "publishedAt": "2026-12-15",
-      "url": "https://vacantes.pichincha.com/job/IBARRA-OFICIAL-COMERCIAL-Y-SERVICIOS-PREFERENCIAL-IBARRA-IBAR-ZONA-NORTE/1339066662/",
       "isIT": false,
       "firstSeen": "2026-12-15"
     },
@@ -1020,6 +1080,18 @@
       "firstSeen": "2026-12-01"
     },
     {
+      "id": "pichincha-1338691362",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL COMERCIAL EMPRESARIAL B - AMBATO",
+      "province": "TUNGURAHUA",
+      "city": "AMBATO",
+      "publishedAt": "2026-12-01",
+      "url": "https://vacantes.pichincha.com/job/AMBATO-OFICIAL-COMERCIAL-EMPRESARIAL-B-AMBATO-AMBA-BANCA-EMPR/1338691362/",
+      "isIT": false,
+      "firstSeen": "2026-12-02"
+    },
+    {
       "id": "pichincha-1338656862",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -1462,6 +1534,18 @@
       "firstSeen": "2026-11-28"
     },
     {
+      "id": "pichincha-1336095562",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ASISTENTE GESTION OPERATIVA Y ADMINISTRATIVA - DISCAPACIDAD (QUITO)",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-28",
+      "url": "https://vacantes.pichincha.com/job/QUITO-ASISTENTE-GESTION-OPERATIVA-Y-ADMINISTRATIVA-DISCAPACIDAD-%28QUITO%29-QUIT-SERVICIO-A/1336095562/",
+      "isIT": false,
+      "firstSeen": "2026-11-27"
+    },
+    {
       "id": "bce-6ac82cf60d32b3dd4834c7a7",
       "source": "bce",
       "institution": "Banco Central del Ecuador",
@@ -1617,18 +1701,6 @@
       "url": "https://coacsanfra.hiringroom.com/jobs/get_vacancy/6af35e6ff81bbb1467df9e40",
       "isIT": false,
       "firstSeen": "2026-11-20"
-    },
-    {
-      "id": "bancoguayaquil-3379",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "ANALISTA DE RELACION CORPORATIVA-MATRIZ-EDIFICIO PRINCIPAL-SOSTENIBILIDAD Y ASUNTOS CORPORATIVOS-BG",
-      "city": null,
-      "province": "Guayas",
-      "publishedAt": "2026-11-19",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3379",
-      "isIT": false,
-      "firstSeen": "2026-12-01"
     },
     {
       "id": "pichincha-1338358662",
@@ -2231,6 +2303,19 @@
       "firstSeen": "2026-11-02"
     },
     {
+      "id": "pichincha-1339066662",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL COMERCIAL Y SERVICIOS PREFERENCIAL - IBARRA",
+      "province": "IMBABURA",
+      "city": "IBARRA",
+      "publishedAt": "2026-12-15",
+      "url": "https://vacantes.pichincha.com/job/IBARRA-OFICIAL-COMERCIAL-Y-SERVICIOS-PREFERENCIAL-IBARRA-IBAR-ZONA-NORTE/1339066662/",
+      "isIT": false,
+      "firstSeen": "2026-12-15",
+      "closedOn": "2026-12-19"
+    },
+    {
       "id": "pichincha-1339067562",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -2646,19 +2731,6 @@
       "closedOn": "2026-12-11"
     },
     {
-      "id": "pichincha-1338691362",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "OFICIAL COMERCIAL EMPRESARIAL B - AMBATO",
-      "province": "TUNGURAHUA",
-      "city": "AMBATO",
-      "publishedAt": "2026-12-01",
-      "url": "https://vacantes.pichincha.com/job/AMBATO-OFICIAL-COMERCIAL-EMPRESARIAL-B-AMBATO-AMBA-BANCA-EMPR/1338691362/",
-      "isIT": false,
-      "firstSeen": "2026-12-02",
-      "closedOn": "2026-12-16"
-    },
-    {
       "id": "pichincha-1338692362",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -2805,19 +2877,6 @@
       "isIT": false,
       "firstSeen": "2026-11-28",
       "closedOn": "2026-12-08"
-    },
-    {
-      "id": "pichincha-1336095562",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "ASISTENTE GESTION OPERATIVA Y ADMINISTRATIVA - DISCAPACIDAD (QUITO)",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-28",
-      "url": "https://vacantes.pichincha.com/job/QUITO-ASISTENTE-GESTION-OPERATIVA-Y-ADMINISTRATIVA-DISCAPACIDAD-%28QUITO%29-QUIT-SERVICIO-A/1336095562/",
-      "isIT": false,
-      "firstSeen": "2026-11-27",
-      "closedOn": "2026-12-05"
     },
     {
       "id": "bgr-6af4db1dafe7c2dfb4e90a64",
@@ -3374,6 +3433,19 @@
       "isIT": false,
       "firstSeen": "2026-11-20",
       "closedOn": "2026-11-25"
+    },
+    {
+      "id": "bancoguayaquil-3379",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "ANALISTA DE RELACION CORPORATIVA-MATRIZ-EDIFICIO PRINCIPAL-SOSTENIBILIDAD Y ASUNTOS CORPORATIVOS-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-11-19",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3379",
+      "isIT": false,
+      "firstSeen": "2026-12-01",
+      "closedOn": "2026-12-19"
     },
     {
       "id": "pichincha-1338406762",
