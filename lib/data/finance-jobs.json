@@ -2,6 +2,18 @@
   "collectedSince": "2026-10-16",
   "jobs": [
     {
+      "id": "pichincha-1338335962",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL COMERCIAL ALMACENAMIENTO B2B | COMERCIO EXTERIOR (QUITO)",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-19",
+      "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-COMERCIAL-ALMACENAMIENTO-B2B-COMERCIO-EXTERIOR-%28QUITO%29-QUIT-COMERCIAL/1338335962/",
+      "isIT": false,
+      "firstSeen": "2026-11-18"
+    },
+    {
       "id": "bgr-6b23485b1a95d8bdee94c79d",
       "source": "bgr",
       "institution": "Banco General Rumiñahui",
@@ -262,18 +274,6 @@
       "firstSeen": "2026-11-13"
     },
     {
-      "id": "pichincha-1337805362",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "OFICIAL RIESGO TECNOLOGICO - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-12-16",
-      "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-RIESGO-TECNOLOGICO-QUITO-QUIT-RIESGO-TEC/1337805362/",
-      "isIT": false,
-      "firstSeen": "2026-10-28"
-    },
-    {
       "id": "sanfra-6b219867bd2959fd3f3dc6d6",
       "source": "sanfra",
       "institution": "Cooperativa San Francisco",
@@ -425,18 +425,6 @@
       "firstSeen": "2026-12-17"
     },
     {
-      "id": "pichincha-1337753162",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "EJECUTIVO DE CREDITO C - AG. EL ANGEL",
-      "province": "CARCHI",
-      "city": "ESPEJO",
-      "publishedAt": "2026-12-15",
-      "url": "https://vacantes.pichincha.com/job/ESPEJO-EJECUTIVO-DE-CREDITO-C-AG_-EL-ANGEL-TULC-ZONA-SIERR/1337753162/",
-      "isIT": false,
-      "firstSeen": "2026-10-27"
-    },
-    {
       "id": "pagueya-6b1c72dc035d0bfdb53431f7",
       "source": "pagueya",
       "institution": "Pague Ya (Grupo Pichincha)",
@@ -491,18 +479,6 @@
       "city": "GUAYAQUIL",
       "publishedAt": "2026-12-15",
       "url": "https://vacantes.pichincha.com/job/GUAYAQUIL-PASANTE-ESTRUCTURA-Y-COMPENSACION-%28QUITO%29-GUAY-ESTRUCTURA/1339096662/",
-      "isIT": false,
-      "firstSeen": "2026-12-16"
-    },
-    {
-      "id": "pichincha-1339078962",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "ESPECIALISTA OPERACIONES EMPRESAS - CASH MANAGEMENT - GUAYAQUIL",
-      "province": "GUAYAS",
-      "city": "GUAYAQUIL",
-      "publishedAt": "2026-12-15",
-      "url": "https://vacantes.pichincha.com/job/GUAYAQUIL-ESPECIALISTA-OPERACIONES-EMPRESAS-CASH-MANAGEMENT-GUAYAQUIL-GUAY-OPERACIONE/1339078962/",
       "isIT": false,
       "firstSeen": "2026-12-16"
     },
@@ -752,18 +728,6 @@
       "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3418",
       "isIT": false,
       "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "pichincha-1334907762",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "ARQUITECTO EMPRESARIAL - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-12-09",
-      "url": "https://vacantes.pichincha.com/job/QUITO-ARQUITECTO-EMPRESARIAL-QUITO-QUIT-ARQUITECTU/1334907762/",
-      "isIT": true,
-      "firstSeen": "2026-12-08"
     },
     {
       "id": "bancoguayaquil-3417",
@@ -1022,18 +986,6 @@
       "firstSeen": "2026-12-03"
     },
     {
-      "id": "pichincha-1337457362",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "PASANTE",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-12-01",
-      "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-QUIT-OPERACIONE/1337457362/",
-      "isIT": false,
-      "firstSeen": "2026-10-16"
-    },
-    {
       "id": "pichincha-1338674862",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -1102,17 +1054,6 @@
       "url": "https://vacantes.pichincha.com/job/QUITO-ESPECIALISTA-MONITOREO-RECLAMOS-Y-REQUERIMIENTOS-QUIT-SERVICIO-A/1338656862/",
       "isIT": false,
       "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "sanfra-6b0a119c6a2cc728647c57da",
-      "source": "sanfra",
-      "institution": "Cooperativa San Francisco",
-      "title": "GESTOR DE NEGOCIOS - AGENCIA TENA ZONA LORETO",
-      "city": "Tena",
-      "publishedAt": null,
-      "url": "https://coacsanfra.hiringroom.com/jobs/get_vacancy/6b0a119c6a2cc728647c57da",
-      "isIT": false,
-      "firstSeen": "2026-11-28"
     },
     {
       "id": "cacpe-pastaza-6a19acc40f0971675de3b434",
@@ -1478,17 +1419,6 @@
       "firstSeen": "2026-11-28"
     },
     {
-      "id": "bgr-6ad8eeb4bb7ed53c23a8fac9",
-      "source": "bgr",
-      "institution": "Banco General Rumiñahui",
-      "title": "Especialista de Vivienda Estándar",
-      "city": "Guayaquil",
-      "publishedAt": null,
-      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6ad8eeb4bb7ed53c23a8fac9",
-      "isIT": false,
-      "firstSeen": "2026-11-28"
-    },
-    {
       "id": "bgr-6a504e6add9f9e082a4e9645",
       "source": "bgr",
       "institution": "Banco General Rumiñahui",
@@ -1711,18 +1641,6 @@
       "city": "QUITO",
       "publishedAt": "2026-11-18",
       "url": "https://vacantes.pichincha.com/job/QUITO-EXPERTO-MODELO-DE-ATENCION-QUITO-QUIT-MODELO-DE/1338358662/",
-      "isIT": false,
-      "firstSeen": "2026-11-18"
-    },
-    {
-      "id": "pichincha-1338335962",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "OFICIAL COMERCIAL ALMACENAMIENTO B2B | COMERCIO EXTERIOR (QUITO)",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-18",
-      "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-COMERCIAL-ALMACENAMIENTO-B2B-COMERCIO-EXTERIOR-%28QUITO%29-QUIT-COMERCIAL/1338335962/",
       "isIT": false,
       "firstSeen": "2026-11-18"
     },
@@ -2303,6 +2221,45 @@
       "firstSeen": "2026-11-02"
     },
     {
+      "id": "pichincha-1337805362",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL RIESGO TECNOLOGICO - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-16",
+      "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-RIESGO-TECNOLOGICO-QUITO-QUIT-RIESGO-TEC/1337805362/",
+      "isIT": false,
+      "firstSeen": "2026-10-28",
+      "closedOn": "2026-12-19"
+    },
+    {
+      "id": "pichincha-1337753162",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "EJECUTIVO DE CREDITO C - AG. EL ANGEL",
+      "province": "CARCHI",
+      "city": "ESPEJO",
+      "publishedAt": "2026-12-15",
+      "url": "https://vacantes.pichincha.com/job/ESPEJO-EJECUTIVO-DE-CREDITO-C-AG_-EL-ANGEL-TULC-ZONA-SIERR/1337753162/",
+      "isIT": false,
+      "firstSeen": "2026-10-27",
+      "closedOn": "2026-12-19"
+    },
+    {
+      "id": "pichincha-1339078962",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ESPECIALISTA OPERACIONES EMPRESAS - CASH MANAGEMENT - GUAYAQUIL",
+      "province": "GUAYAS",
+      "city": "GUAYAQUIL",
+      "publishedAt": "2026-12-15",
+      "url": "https://vacantes.pichincha.com/job/GUAYAQUIL-ESPECIALISTA-OPERACIONES-EMPRESAS-CASH-MANAGEMENT-GUAYAQUIL-GUAY-OPERACIONE/1339078962/",
+      "isIT": false,
+      "firstSeen": "2026-12-16",
+      "closedOn": "2026-12-19"
+    },
+    {
       "id": "pichincha-1339066662",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -2417,6 +2374,19 @@
       "isIT": true,
       "firstSeen": "2026-10-16",
       "closedOn": "2026-12-14"
+    },
+    {
+      "id": "pichincha-1334907762",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ARQUITECTO EMPRESARIAL - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-09",
+      "url": "https://vacantes.pichincha.com/job/QUITO-ARQUITECTO-EMPRESARIAL-QUITO-QUIT-ARQUITECTU/1334907762/",
+      "isIT": true,
+      "firstSeen": "2026-12-08",
+      "closedOn": "2026-12-19"
     },
     {
       "id": "pichincha-1338940062",
@@ -2731,6 +2701,19 @@
       "closedOn": "2026-12-11"
     },
     {
+      "id": "pichincha-1337457362",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "PASANTE",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-01",
+      "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-QUIT-OPERACIONE/1337457362/",
+      "isIT": false,
+      "firstSeen": "2026-10-16",
+      "closedOn": "2026-12-19"
+    },
+    {
       "id": "pichincha-1338692362",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -2781,6 +2764,30 @@
       "isIT": false,
       "firstSeen": "2026-12-01",
       "closedOn": "2026-12-01"
+    },
+    {
+      "id": "sanfra-6b0a119c6a2cc728647c57da",
+      "source": "sanfra",
+      "institution": "Cooperativa San Francisco",
+      "title": "GESTOR DE NEGOCIOS - AGENCIA TENA ZONA LORETO",
+      "city": "Tena",
+      "publishedAt": null,
+      "url": "https://coacsanfra.hiringroom.com/jobs/get_vacancy/6b0a119c6a2cc728647c57da",
+      "isIT": false,
+      "firstSeen": "2026-11-28",
+      "closedOn": "2026-12-19"
+    },
+    {
+      "id": "bgr-6ad8eeb4bb7ed53c23a8fac9",
+      "source": "bgr",
+      "institution": "Banco General Rumiñahui",
+      "title": "Especialista de Vivienda Estándar",
+      "city": "Guayaquil",
+      "publishedAt": null,
+      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6ad8eeb4bb7ed53c23a8fac9",
+      "isIT": false,
+      "firstSeen": "2026-11-28",
+      "closedOn": "2026-12-19"
     },
     {
       "id": "bgr-6a90a2380ab14b07d9b17201",

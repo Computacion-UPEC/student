@@ -1377,17 +1377,6 @@
       "firstSeen": "2026-11-05"
     },
     {
-      "id": "greenhouse-stripe-6447175",
-      "company": "Stripe",
-      "title": "Full Stack Engineer, Link",
-      "location": "Toronto",
-      "route": "patrocinio",
-      "canadaLmia": 17,
-      "publishedAt": "2024-12-03",
-      "url": "https://stripe.com/jobs/search?gh_jid=6447175",
-      "firstSeen": "2026-11-05"
-    },
-    {
       "id": "greenhouse-canonical-6397940",
       "company": "Canonical",
       "title": "Software Alliance Ecosystem Manager",
@@ -2839,6 +2828,18 @@
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8093293002",
       "firstSeen": "2026-11-05",
       "closedOn": "2026-12-10"
+    },
+    {
+      "id": "greenhouse-stripe-6447175",
+      "company": "Stripe",
+      "title": "Full Stack Engineer, Link",
+      "location": "Toronto",
+      "route": "patrocinio",
+      "canadaLmia": 17,
+      "publishedAt": "2024-12-03",
+      "url": "https://stripe.com/jobs/search?gh_jid=6447175",
+      "firstSeen": "2026-11-05",
+      "closedOn": "2026-12-19"
     },
     {
       "id": "greenhouse-databricks-6865698002",
