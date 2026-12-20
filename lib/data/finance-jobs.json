@@ -1704,18 +1704,6 @@
       "firstSeen": "2026-11-28"
     },
     {
-      "id": "bancoguayaquil-3368",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "ASESOR COMERCIAL-AGENCIA AZOGUEZ",
-      "city": null,
-      "province": "Cañar",
-      "publishedAt": "2026-11-06",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3368",
-      "isIT": false,
-      "firstSeen": "2026-11-28"
-    },
-    {
       "id": "pagueya-6ae0c9e4a2045997eaee439c",
       "source": "pagueya",
       "institution": "Pague Ya (Grupo Pichincha)",
@@ -4266,6 +4254,19 @@
       "isIT": false,
       "firstSeen": "2026-10-26",
       "closedOn": "2026-11-07"
+    },
+    {
+      "id": "bancoguayaquil-3368",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "ASESOR COMERCIAL-AGENCIA AZOGUEZ",
+      "city": null,
+      "province": "Cañar",
+      "publishedAt": "2026-11-06",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3368",
+      "isIT": false,
+      "firstSeen": "2026-11-28",
+      "closedOn": "2026-12-20"
     },
     {
       "id": "bancoguayaquil-3367",

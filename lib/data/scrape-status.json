@@ -87,13 +87,17 @@
     }
   },
   "failing": {
+    "Banco Pichincha": {
+      "since": "2026-12-19",
+      "runs": 1
+    },
     "Netlife": {
       "since": "2026-12-19",
       "runs": 1
     },
     "Tigo (ex Movistar)": {
       "since": "2026-12-18",
-      "runs": 3
+      "runs": 4
     }
   }
 }
