@@ -475,17 +475,6 @@
       "firstSeen": "2026-12-15"
     },
     {
-      "id": "arca-1458364400",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "TECNICO DE EQUIPO DE VENTA | CEDI GUAYAQUIL",
-      "city": null,
-      "publishedAt": "2026-12-14",
-      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-TECNICO-DE-EQUIPO-DE-VENTA-CEDI-GUAYAQUIL-Dip-Guay/1458364400/",
-      "isIT": false,
-      "firstSeen": "2026-12-15"
-    },
-    {
       "id": "puntonet-8885580",
       "source": "puntonet",
       "company": "PuntoNet",
@@ -5601,6 +5590,18 @@
       "isIT": false,
       "firstSeen": "2026-12-15",
       "closedOn": "2026-12-16"
+    },
+    {
+      "id": "arca-1458364400",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "TECNICO DE EQUIPO DE VENTA | CEDI GUAYAQUIL",
+      "city": null,
+      "publishedAt": "2026-12-14",
+      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-TECNICO-DE-EQUIPO-DE-VENTA-CEDI-GUAYAQUIL-Dip-Guay/1458364400/",
+      "isIT": false,
+      "firstSeen": "2026-12-15",
+      "closedOn": "2026-12-20"
     },
     {
       "id": "arca-1458433600",
