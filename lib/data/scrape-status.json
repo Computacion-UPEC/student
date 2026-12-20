@@ -16,8 +16,8 @@
       "ok": true
     },
     "CNT": {
-      "lastRun": "2026-12-19",
-      "lastSuccess": "2026-12-19",
+      "lastRun": "2026-12-20",
+      "lastSuccess": "2026-12-20",
       "ok": true
     },
     "Concursos": {
@@ -31,8 +31,8 @@
       "ok": true
     },
     "Educa-Empleo": {
-      "lastRun": "2026-12-19",
-      "lastSuccess": "2026-12-19",
+      "lastRun": "2026-12-20",
+      "lastSuccess": "2026-12-20",
       "ok": true
     },
     "El-Rosado": {
@@ -88,10 +88,6 @@
   },
   "failing": {
     "Banco Pichincha": {
-      "since": "2026-12-19",
-      "runs": 1
-    },
-    "Netlife": {
       "since": "2026-12-19",
       "runs": 1
     },
