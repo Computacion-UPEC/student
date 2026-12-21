@@ -87,9 +87,13 @@
     }
   },
   "failing": {
+    "Nestlé Ecuador": {
+      "since": "2026-12-20",
+      "runs": 1
+    },
     "Tigo (ex Movistar)": {
       "since": "2026-12-18",
-      "runs": 5
+      "runs": 6
     }
   }
 }

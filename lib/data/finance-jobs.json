@@ -191,18 +191,6 @@
       "firstSeen": "2026-12-17"
     },
     {
-      "id": "pichincha-1339140862",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "GERENTE CIBERSEGURIDAD - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-12-17",
-      "url": "https://vacantes.pichincha.com/job/QUITO-GERENTE-CIBERSEGURIDAD-QUITO-QUIT-CIBERSEGUR/1339140862/",
-      "isIT": true,
-      "firstSeen": "2026-12-17"
-    },
-    {
       "id": "bancoloja-6b23ff9ba8b48db0ed3a535f",
       "source": "bancoloja",
       "institution": "Banco de Loja",
@@ -2207,6 +2195,19 @@
       "url": "https://quierolaburo.com/empresas/cacpeco",
       "isIT": false,
       "firstSeen": "2026-11-02"
+    },
+    {
+      "id": "pichincha-1339140862",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "GERENTE CIBERSEGURIDAD - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-17",
+      "url": "https://vacantes.pichincha.com/job/QUITO-GERENTE-CIBERSEGURIDAD-QUITO-QUIT-CIBERSEGUR/1339140862/",
+      "isIT": true,
+      "firstSeen": "2026-12-17",
+      "closedOn": "2026-12-21"
     },
     {
       "id": "pichincha-1337805362",

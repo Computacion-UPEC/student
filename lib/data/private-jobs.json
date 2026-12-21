@@ -1157,17 +1157,6 @@
       "firstSeen": "2026-12-01"
     },
     {
-      "id": "difare-pasante-de-diseno",
-      "source": "difare",
-      "company": "Difare",
-      "title": "PASANTE DE DISEÑO",
-      "city": "GUAYAQUIL",
-      "publishedAt": null,
-      "url": "https://difare.evaluar.com/trabajo/pasante-de-diseno/",
-      "isIT": false,
-      "firstSeen": "2026-12-01"
-    },
-    {
       "id": "arca-1455017400",
       "source": "arca",
       "company": "Arca Continental",
@@ -6322,6 +6311,18 @@
       "isIT": false,
       "firstSeen": "2026-12-03",
       "closedOn": "2026-12-04"
+    },
+    {
+      "id": "difare-pasante-de-diseno",
+      "source": "difare",
+      "company": "Difare",
+      "title": "PASANTE DE DISEÑO",
+      "city": "GUAYAQUIL",
+      "publishedAt": null,
+      "url": "https://difare.evaluar.com/trabajo/pasante-de-diseno/",
+      "isIT": false,
+      "firstSeen": "2026-12-01",
+      "closedOn": "2026-12-21"
     },
     {
       "id": "arca-1454707300",
