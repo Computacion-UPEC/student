@@ -858,6 +858,25 @@
       "firstSeen": "2026-10-16"
     },
     {
+      "id": "celec-264a6278be",
+      "unit": "Termopichincha",
+      "role": "Convocatoria para el Proceso de Selección Especialista Administrativo / Especialista Administrativo 4",
+      "fit": "Directa",
+      "isIT": false,
+      "fitDetail": "Directa (Computación/Sistemas/TI)",
+      "minExperienceMonths": 36,
+      "experience": "Tiempo de experiencia: 3 años en cargos similares, 4 en cargos de asistentes relacionados con el área. Departamento de Talento Humano Subgerencia Administrativa",
+      "education": "Formación académica: Tercer Nivel de Grado: Ciencias de la Educación; Periodismo y Comunicación; Bibliotecología, documentación y archivología; Contabilidad y Auditoría; Gestión financiera; Administración; Marketing y publicidad; Información gerencial; Comercio; Competencias laborales; Sistemas; Logística y transporte; Ciencias Computacionales; Sistemas de información; Derecho; Economía; Psicología; Negocios Internacionales; Contabilidad y Finanz",
+      "salary": "$1,800.00",
+      "openings": "",
+      "publishedAt": "2026-12-22",
+      "closesAt": "2026-12-23",
+      "statusAtScrape": "Abierta",
+      "code": "",
+      "url": "https://www.celec.gob.ec/termopichincha/uncategorized/convocatoria-para-el-proceso-de-seleccion-especialista-administrativo-especialista-administrativo-4/",
+      "firstSeen": "2026-12-22"
+    },
+    {
       "id": "celec-a2b10b3062",
       "unit": "Termogas Machala",
       "role": "Especialista de Telecomunicaciones Sistema Nacional Interconectado",

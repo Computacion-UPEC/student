@@ -2,6 +2,46 @@
   "source": "https://www.celec.gob.ec",
   "calls": [
     {
+      "unit": "Termopichincha",
+      "role": "Convocatoria para el Proceso de Selección Especialista Financiero / Especialista Administrativo 4",
+      "eligibility": "No aplica",
+      "publishedAt": "2026-12-22",
+      "closesAt": "2026-12-23",
+      "url": "https://www.celec.gob.ec/termopichincha/uncategorized/convocatoria-para-el-proceso-de-seleccion-especialista-financiero-especialista-administrativo-4/"
+    },
+    {
+      "unit": "Termopichincha",
+      "role": "Convocatoria para el Proceso de Selección Asistente Financiero / Asistente Administrativo 7",
+      "eligibility": "No aplica",
+      "publishedAt": "2026-12-22",
+      "closesAt": "2026-12-23",
+      "url": "https://www.celec.gob.ec/termopichincha/uncategorized/convocatoria-para-el-proceso-de-seleccion-asistente-financiero-asistente-administrativo-7/"
+    },
+    {
+      "unit": "Termopichincha",
+      "role": "Convocatoria para el Proceso de Selección Asistente de Subgerencia / Asistente Administrativo 7",
+      "eligibility": "No aplica",
+      "publishedAt": "2026-12-22",
+      "closesAt": "2026-12-23",
+      "url": "https://www.celec.gob.ec/termopichincha/uncategorized/convocatoria-para-el-proceso-de-seleccion-asistente-de-subgerencia-asistente-administrativo-7/"
+    },
+    {
+      "unit": "Termopichincha",
+      "role": "Convocatoria para el Proceso de Selección Especialista Administrativo / Especialista Administrativo 4",
+      "eligibility": "Directa (Computación/Sistemas/TI)",
+      "publishedAt": "2026-12-22",
+      "closesAt": "2026-12-23",
+      "url": "https://www.celec.gob.ec/termopichincha/uncategorized/convocatoria-para-el-proceso-de-seleccion-especialista-administrativo-especialista-administrativo-4/"
+    },
+    {
+      "unit": "Coca Codo Sinclair",
+      "role": "Asistente de comunicación",
+      "eligibility": "No aplica",
+      "publishedAt": "2026-12-21",
+      "closesAt": "2026-12-22",
+      "url": "https://www.celec.gob.ec/cocacodo/wp-content/uploads/2026/12/CONVOCATORIA_COD_2026_86.pdf"
+    },
+    {
       "unit": "CELEC EP Matriz",
       "role": "Especialista de Aplicaciones / Especialista Administrativo 5",
       "eligibility": "Directa (Computación/Sistemas/TI)",

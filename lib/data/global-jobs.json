@@ -2,6 +2,17 @@
   "collectedSince": "2026-11-05",
   "jobs": [
     {
+      "id": "greenhouse-affirm-8234910003",
+      "company": "Affirm",
+      "title": "Software Engineer I",
+      "location": "Remote Canada",
+      "route": "patrocinio",
+      "canadaLmia": 5,
+      "publishedAt": "2026-12-22",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8234910003",
+      "firstSeen": "2026-12-22"
+    },
+    {
       "id": "ashby-supabase-5fba74d3-460a-49e5-86cf-d566599bc631",
       "company": "Supabase",
       "title": "Senior Product Designer",
@@ -604,17 +615,6 @@
       "firstSeen": "2026-11-05"
     },
     {
-      "id": "greenhouse-affirm-8040753003",
-      "company": "Affirm",
-      "title": "Software Engineer II - CIAM",
-      "location": "Remote Canada",
-      "route": "patrocinio",
-      "canadaLmia": 5,
-      "publishedAt": "2026-10-27",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8040753003",
-      "firstSeen": "2026-11-05"
-    },
-    {
       "id": "greenhouse-affirm-8034827003",
       "company": "Affirm",
       "title": "Staff Software Engineer, Frontend (Decisions Orchestration)",
@@ -890,16 +890,6 @@
       "route": "remoto",
       "publishedAt": "2026-09-14",
       "url": "https://jobs.ashbyhq.com/supabase/6c9de03c-e289-4612-9045-492985d0274b",
-      "firstSeen": "2026-11-05"
-    },
-    {
-      "id": "ashby-supabase-4eb14408-51e6-4c58-812a-3782d5c0b045",
-      "company": "Supabase",
-      "title": "Platform Engineer - Compute Capacity",
-      "location": "Remote, Global",
-      "route": "remoto",
-      "publishedAt": "2026-09-02",
-      "url": "https://jobs.ashbyhq.com/supabase/4eb14408-51e6-4c58-812a-3782d5c0b045",
       "firstSeen": "2026-11-05"
     },
     {
@@ -2182,6 +2172,18 @@
       "closedOn": "2026-12-10"
     },
     {
+      "id": "greenhouse-affirm-8040753003",
+      "company": "Affirm",
+      "title": "Software Engineer II - CIAM",
+      "location": "Remote Canada",
+      "route": "patrocinio",
+      "canadaLmia": 5,
+      "publishedAt": "2026-10-27",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8040753003",
+      "firstSeen": "2026-11-05",
+      "closedOn": "2026-12-22"
+    },
+    {
       "id": "ashby-supabase-6f7656fc-9983-48be-bbd3-8b40e0e3027a",
       "company": "Supabase",
       "title": "Container Engineer",
@@ -2534,6 +2536,17 @@
       "url": "https://job-boards.greenhouse.io/affirm/jobs/7985907003",
       "firstSeen": "2026-11-05",
       "closedOn": "2026-11-07"
+    },
+    {
+      "id": "ashby-supabase-4eb14408-51e6-4c58-812a-3782d5c0b045",
+      "company": "Supabase",
+      "title": "Platform Engineer - Compute Capacity",
+      "location": "Remote, Global",
+      "route": "remoto",
+      "publishedAt": "2026-09-02",
+      "url": "https://jobs.ashbyhq.com/supabase/4eb14408-51e6-4c58-812a-3782d5c0b045",
+      "firstSeen": "2026-11-05",
+      "closedOn": "2026-12-22"
     },
     {
       "id": "ashby-supabase-06752423-eebb-472c-95b5-c7ff2559fd60",

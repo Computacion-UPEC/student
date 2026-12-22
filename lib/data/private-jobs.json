@@ -46,13 +46,90 @@
       "firstSeen": "2026-12-22"
     },
     {
-      "id": "arca-1460523400",
+      "id": "arca-1440636000",
       "source": "arca",
       "company": "Arca Continental",
-      "title": "PREVENDEDOR A UNIVERSAL | SANTO DOMINGO",
+      "title": "VENDEDOR | CEDI GUAYAQUIL",
       "city": null,
-      "publishedAt": "2026-12-21",
-      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-A-UNIVERSAL-SANTO-DOMINGO/1460523400/",
+      "publishedAt": "2026-12-22",
+      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-VENDEDOR-CEDI-GUAYAQUIL-Dip-Guay/1440636000/",
+      "isIT": false,
+      "firstSeen": "2026-10-22"
+    },
+    {
+      "id": "arca-1460681000",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "PREVENDEDOR ASESOR UNIVERSAL | GUAYAQUIL SUR",
+      "city": null,
+      "publishedAt": "2026-12-22",
+      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-ASESOR-UNIVERSAL-GUAYAQUIL-SUR/1460681000/",
+      "isIT": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "arca-1460690000",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "PREVENDEDOR ASESOR UNIVERSAL | DURAN",
+      "city": null,
+      "publishedAt": "2026-12-22",
+      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-ASESOR-UNIVERSAL-DURAN/1460690000/",
+      "isIT": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "arca-1460784200",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "PREVENDEDOR A. UNIVERSAL | CEDI PORTOVIEJO",
+      "city": null,
+      "publishedAt": "2026-12-22",
+      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-A_-UNIVERSAL-CEDI-PORTOVIEJO/1460784200/",
+      "isIT": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "farmaenlace-1339242362",
+      "source": "farmaenlace",
+      "company": "Farmaenlace",
+      "title": "BIOQUIMICO ADMINISTRATIVO",
+      "city": "Distrito",
+      "publishedAt": null,
+      "url": "https://trabajaconnosotros.farmaenlace.com/job/Distrito-Metropolitano-De-Quit-BIOQUIMICO-ADMINISTRATIVO-PICH/1339242362/",
+      "isIT": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "difare-pasante-legal-guayaquil",
+      "source": "difare",
+      "company": "Difare",
+      "title": "PASANTE LEGAL GUAYAQUIL",
+      "city": "GUAYAQUIL",
+      "publishedAt": null,
+      "url": "https://difare.evaluar.com/trabajo/pasante-legal-guayaquil/",
+      "isIT": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "pronaca-27312",
+      "source": "pronaca",
+      "company": "Pronaca",
+      "title": "ASIST. DE TRANSPORTE (LOG) (20001504)",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27312",
+      "isIT": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "pronaca-27321",
+      "source": "pronaca",
+      "company": "Pronaca",
+      "title": "COORD. DE ECO. CIRCULAR Y RESP. SOCIAL (20012091)",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27321",
       "isIT": false,
       "firstSeen": "2026-12-22"
     },
@@ -277,17 +354,6 @@
       "firstSeen": "2026-12-16"
     },
     {
-      "id": "pronaca-27210",
-      "source": "pronaca",
-      "company": "Pronaca",
-      "title": "MONITORISTA SISTEMA GESTION INTEGRADO (20002450)",
-      "city": null,
-      "publishedAt": null,
-      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27210",
-      "isIT": false,
-      "firstSeen": "2026-12-16"
-    },
-    {
       "id": "netlife-pasante-de-desarrollo-organizacional-quito-2",
       "source": "netlife",
       "company": "Netlife",
@@ -295,17 +361,6 @@
       "city": "Quito",
       "publishedAt": null,
       "url": "https://talentroom.ec/talent-public/portal/netlife/external/vacantes",
-      "isIT": false,
-      "firstSeen": "2026-12-16"
-    },
-    {
-      "id": "arca-1459115500",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "PASANTE DE BEBIDAS EMERGENTES | GUAYAQUIL",
-      "city": null,
-      "publishedAt": "2026-12-16",
-      "url": "https://careers.arcacontal.com/job/PASANTE-DE-BEBIDAS-EMERGENTES-GUAYAQUIL/1459115500/",
       "isIT": false,
       "firstSeen": "2026-12-16"
     },
@@ -339,17 +394,6 @@
       "city": "Latacunga",
       "publishedAt": null,
       "url": "https://novaceroseleccion.hiringroom.com/jobs/get_vacancy/6b22e3251d709d811089c82f",
-      "isIT": false,
-      "firstSeen": "2026-12-16"
-    },
-    {
-      "id": "claro-1860",
-      "source": "claro",
-      "company": "Claro Ecuador",
-      "title": "ABOGADO DE PROTECCIÓN DE DATOS",
-      "city": null,
-      "publishedAt": "2026-12-16",
-      "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1860",
       "isIT": false,
       "firstSeen": "2026-12-16"
     },
@@ -618,17 +662,6 @@
       "firstSeen": "2026-12-12"
     },
     {
-      "id": "nestle-1465287533",
-      "source": "nestle",
-      "company": "Nestlé Ecuador",
-      "title": "Analista de Resurtido",
-      "city": "Quito",
-      "publishedAt": "2026-12-11",
-      "url": "https://jobdetails.nestle.com/job/Quito-Analista-de-Resurtido-17-03-4574/1465287533/",
-      "isIT": false,
-      "firstSeen": "2026-12-11"
-    },
-    {
       "id": "arca-1435623200",
       "source": "arca",
       "company": "Arca Continental",
@@ -739,6 +772,17 @@
       "firstSeen": "2026-12-10"
     },
     {
+      "id": "arca-1447653800",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "Coordinador de Gobierno de Compras",
+      "city": null,
+      "publishedAt": "2026-12-10",
+      "url": "https://careers.arcacontal.com/job/PIC-Quito-Coordinador-de-Gobierno-de-Compras-1/1447653800/",
+      "isIT": false,
+      "firstSeen": "2026-11-04"
+    },
+    {
       "id": "claro-1834",
       "source": "claro",
       "company": "Claro Ecuador",
@@ -801,17 +845,6 @@
       "city": "PICHINCHA",
       "publishedAt": null,
       "url": "https://difare.evaluar.com/trabajo/jefe-de-calidad-y-procesos-medilabor/",
-      "isIT": false,
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "nestle-1464441733",
-      "source": "nestle",
-      "company": "Nestlé Ecuador",
-      "title": "Asistente Logistica y Distribucion",
-      "city": "Guayaquil",
-      "publishedAt": "2026-12-08",
-      "url": "https://jobdetails.nestle.com/job/Guayaquil-Asistente-Logistica-y-Distribucion-17-03-4574/1464441733/",
       "isIT": false,
       "firstSeen": "2026-12-08"
     },
@@ -3363,17 +3396,6 @@
       "firstSeen": "2026-11-03"
     },
     {
-      "id": "arca-1440636000",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "VENDEDOR | CEDI GUAYAQUIL",
-      "city": null,
-      "publishedAt": "2026-10-15",
-      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-VENDEDOR-CEDI-GUAYAQUIL-Dip-Guay/1440636000/",
-      "isIT": false,
-      "firstSeen": "2026-10-22"
-    },
-    {
       "id": "elrosado-12273",
       "source": "elrosado",
       "company": "Corporación El Rosado",
@@ -5516,6 +5538,18 @@
       "firstSeen": "2026-11-02"
     },
     {
+      "id": "arca-1460523400",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "PREVENDEDOR A UNIVERSAL | SANTO DOMINGO",
+      "city": null,
+      "publishedAt": "2026-12-21",
+      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-A-UNIVERSAL-SANTO-DOMINGO/1460523400/",
+      "isIT": false,
+      "firstSeen": "2026-12-22",
+      "closedOn": "2026-12-22"
+    },
+    {
       "id": "farmaenlace-1339140562",
       "source": "farmaenlace",
       "company": "Farmaenlace",
@@ -5550,6 +5584,42 @@
       "isIT": false,
       "firstSeen": "2026-12-17",
       "closedOn": "2026-12-18"
+    },
+    {
+      "id": "pronaca-27210",
+      "source": "pronaca",
+      "company": "Pronaca",
+      "title": "MONITORISTA SISTEMA GESTION INTEGRADO (20002450)",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27210",
+      "isIT": false,
+      "firstSeen": "2026-12-16",
+      "closedOn": "2026-12-22"
+    },
+    {
+      "id": "arca-1459115500",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "PASANTE DE BEBIDAS EMERGENTES | GUAYAQUIL",
+      "city": null,
+      "publishedAt": "2026-12-16",
+      "url": "https://careers.arcacontal.com/job/PASANTE-DE-BEBIDAS-EMERGENTES-GUAYAQUIL/1459115500/",
+      "isIT": false,
+      "firstSeen": "2026-12-16",
+      "closedOn": "2026-12-22"
+    },
+    {
+      "id": "claro-1860",
+      "source": "claro",
+      "company": "Claro Ecuador",
+      "title": "ABOGADO DE PROTECCIÓN DE DATOS",
+      "city": null,
+      "publishedAt": "2026-12-16",
+      "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1860",
+      "isIT": false,
+      "firstSeen": "2026-12-16",
+      "closedOn": "2026-12-22"
     },
     {
       "id": "arca-1459400800",
@@ -5756,6 +5826,18 @@
       "closedOn": "2026-12-15"
     },
     {
+      "id": "nestle-1465287533",
+      "source": "nestle",
+      "company": "Nestlé Ecuador",
+      "title": "Analista de Resurtido",
+      "city": "Quito",
+      "publishedAt": "2026-12-11",
+      "url": "https://jobdetails.nestle.com/job/Quito-Analista-de-Resurtido-17-03-4574/1465287533/",
+      "isIT": false,
+      "firstSeen": "2026-12-11",
+      "closedOn": "2026-12-22"
+    },
+    {
       "id": "arca-1458022500",
       "source": "arca",
       "company": "Arca Continental",
@@ -5840,18 +5922,6 @@
       "closedOn": "2026-12-12"
     },
     {
-      "id": "arca-1447653800",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "Coordinador de Gobierno de Compras",
-      "city": null,
-      "publishedAt": "2026-12-10",
-      "url": "https://careers.arcacontal.com/job/PIC-Quito-Coordinador-de-Gobierno-de-Compras-1/1447653800/",
-      "isIT": false,
-      "firstSeen": "2026-11-04",
-      "closedOn": "2026-12-17"
-    },
-    {
       "id": "claro-1821",
       "source": "claro",
       "company": "Claro Ecuador",
@@ -5898,6 +5968,18 @@
       "isIT": false,
       "firstSeen": "2026-10-30",
       "closedOn": "2026-12-16"
+    },
+    {
+      "id": "nestle-1464441733",
+      "source": "nestle",
+      "company": "Nestlé Ecuador",
+      "title": "Asistente Logistica y Distribucion",
+      "city": "Guayaquil",
+      "publishedAt": "2026-12-08",
+      "url": "https://jobdetails.nestle.com/job/Guayaquil-Asistente-Logistica-y-Distribucion-17-03-4574/1464441733/",
+      "isIT": false,
+      "firstSeen": "2026-12-08",
+      "closedOn": "2026-12-22"
     },
     {
       "id": "pronaca-27254",
