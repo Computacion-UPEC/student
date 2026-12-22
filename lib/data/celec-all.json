@@ -2,6 +2,30 @@
   "source": "https://www.celec.gob.ec",
   "calls": [
     {
+      "unit": "CELEC EP Matriz",
+      "role": "Especialista de Aplicaciones / Especialista Administrativo 5",
+      "eligibility": "Directa (Computación/Sistemas/TI)",
+      "publishedAt": "2026-12-21",
+      "closesAt": "2026-12-22",
+      "url": "https://www.celec.gob.ec/wp-content/uploads/2026/12/Convocatoria-21-de-diciembre-de-2026.pdf"
+    },
+    {
+      "unit": "CELEC EP Matriz",
+      "role": "Especialista de Planificación Organizacional / Especialista Administrativo 4",
+      "eligibility": "Directa (Computación/Sistemas/TI)",
+      "publishedAt": "2026-12-21",
+      "closesAt": "2026-12-22",
+      "url": "https://www.celec.gob.ec/wp-content/uploads/2026/12/Convocatoria-21-de-diciembre-de-2026.pdf"
+    },
+    {
+      "unit": "CELEC EP Matriz",
+      "role": "Especialista de Gestión de Proyectos / Especialista Administrativo 4",
+      "eligibility": "Directa (Computación/Sistemas/TI)",
+      "publishedAt": "2026-12-21",
+      "closesAt": "2026-12-22",
+      "url": "https://www.celec.gob.ec/wp-content/uploads/2026/12/Convocatoria-21-de-diciembre-de-2026.pdf"
+    },
+    {
       "unit": "Coca Codo Sinclair",
       "role": "Asistente Topógrafo",
       "eligibility": "No aplica",

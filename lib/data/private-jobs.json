@@ -2,6 +2,116 @@
   "collectedSince": "2026-10-22",
   "jobs": [
     {
+      "id": "difare-coordinador-de-trade-marketing",
+      "source": "difare",
+      "company": "Difare",
+      "title": "COORDINADOR DE TRADE MARKETING",
+      "city": "GUAYAQUIL",
+      "publishedAt": null,
+      "url": "https://difare.evaluar.com/trabajo/coordinador-de-trade-marketing/",
+      "isIT": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "difare-asesor-trade-de-marketing-manta",
+      "source": "difare",
+      "company": "Difare",
+      "title": "ASESOR TRADE DE MARKETING MANTA",
+      "city": "MANTA",
+      "publishedAt": null,
+      "url": "https://difare.evaluar.com/trabajo/asesor-trade-de-marketing-manta/",
+      "isIT": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "difare-asesor-de-trade-marketing-2",
+      "source": "difare",
+      "company": "Difare",
+      "title": "ASESOR DE TRADE MARKETING",
+      "city": "QUEVEDO",
+      "publishedAt": null,
+      "url": "https://difare.evaluar.com/trabajo/asesor-de-trade-marketing-2/",
+      "isIT": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "difare-asesor-de-aplicaciones-5",
+      "source": "difare",
+      "company": "Difare",
+      "title": "ASESOR DE APLICACIONES",
+      "city": "PICHINCHA",
+      "publishedAt": null,
+      "url": "https://difare.evaluar.com/trabajo/asesor-de-aplicaciones-5/",
+      "isIT": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "arca-1460523400",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "PREVENDEDOR A UNIVERSAL | SANTO DOMINGO",
+      "city": null,
+      "publishedAt": "2026-12-21",
+      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-A-UNIVERSAL-SANTO-DOMINGO/1460523400/",
+      "isIT": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "arca-1460537600",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "JEFE DE CUENTAS CLAVE | BEBIDAS GUAYAQUIL",
+      "city": null,
+      "publishedAt": "2026-12-21",
+      "url": "https://careers.arcacontal.com/job/JEFE-DE-CUENTAS-CLAVE-BEBIDAS-GUAYAQUIL/1460537600/",
+      "isIT": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "arca-1460285500",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "VENDEDOR UNIVERSAL | CEDI LAGO AGRIO",
+      "city": null,
+      "publishedAt": "2026-12-21",
+      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-VENDEDOR-UNIVERSAL-CEDI-LAGO-AGRIO-Dip-Lago/1460285500/",
+      "isIT": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "arca-1460286000",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "CHOFER REPARTIDOR | CEDI QUITO NORTE",
+      "city": null,
+      "publishedAt": "2026-12-21",
+      "url": "https://careers.arcacontal.com/job/PIC-Quito-CHOFER-REPARTIDOR-CEDI-QUITO-NORTE-Dip-Quit/1460286000/",
+      "isIT": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "arca-1460540000",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "JEFE DE CUENTAS CLAVES | DIPOR GUAYAQUIL",
+      "city": null,
+      "publishedAt": "2026-12-21",
+      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-JEFE-DE-CUENTAS-CLAVES-DIPOR-GUAYAQUIL-Dip-Guay/1460540000/",
+      "isIT": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "arca-1460541900",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "JEFE DE CUENTAS CLAVES | DIPOR QUITO",
+      "city": null,
+      "publishedAt": "2026-12-21",
+      "url": "https://careers.arcacontal.com/job/PIC-Quito-JEFE-DE-CUENTAS-CLAVES-DIPOR-QUITO-Dip-Quit/1460541900/",
+      "isIT": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
       "id": "pronaca-27300",
       "source": "pronaca",
       "company": "Pronaca",
@@ -420,28 +530,6 @@
       "firstSeen": "2026-12-15"
     },
     {
-      "id": "arca-1458783000",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "ESTIBADOR | CEDI PLAYAS",
-      "city": null,
-      "publishedAt": "2026-12-15",
-      "url": "https://careers.arcacontal.com/job/ESTIBADOR-CEDI-PLAYAS/1458783000/",
-      "isIT": false,
-      "firstSeen": "2026-12-16"
-    },
-    {
-      "id": "arca-1458854800",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "ESTIBADOR | CEDI GUAYAQUIL SUR",
-      "city": null,
-      "publishedAt": "2026-12-15",
-      "url": "https://careers.arcacontal.com/job/ESTIBADOR-CEDI-GUAYAQUIL-SUR/1458854800/",
-      "isIT": false,
-      "firstSeen": "2026-12-16"
-    },
-    {
       "id": "claro-1859",
       "source": "claro",
       "company": "Claro Ecuador",
@@ -717,28 +805,6 @@
       "firstSeen": "2026-12-08"
     },
     {
-      "id": "pronaca-27254",
-      "source": "pronaca",
-      "company": "Pronaca",
-      "title": "ANALISTA DE EXPORTACIONES (20000877)",
-      "city": null,
-      "publishedAt": null,
-      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27254",
-      "isIT": false,
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "pronaca-26862",
-      "source": "pronaca",
-      "company": "Pronaca",
-      "title": "JEFE SISTEMA DE GESTION INTEGRADO",
-      "city": null,
-      "publishedAt": null,
-      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=26862",
-      "isIT": false,
-      "firstSeen": "2026-12-08"
-    },
-    {
       "id": "nestle-1464441733",
       "source": "nestle",
       "company": "Nestlé Ecuador",
@@ -812,17 +878,6 @@
       "city": "EC",
       "publishedAt": null,
       "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Operadora-El%C3%A9ctricoa-Planta-Guayaquil/1379337357/",
-      "isIT": false,
-      "firstSeen": "2026-12-04"
-    },
-    {
-      "id": "pronaca-27222",
-      "source": "pronaca",
-      "company": "Pronaca",
-      "title": "ASIST. PRODUC. (VAL) (20002183)",
-      "city": null,
-      "publishedAt": null,
-      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27222",
       "isIT": false,
       "firstSeen": "2026-12-04"
     },
@@ -1025,6 +1080,17 @@
       "firstSeen": "2026-12-03"
     },
     {
+      "id": "arca-1455557500",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "PREVENDEDOR A. DESARROLLO | CEDI QUEVEDO",
+      "city": null,
+      "publishedAt": "2026-12-03",
+      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-A_-DESARROLLO-CEDI-QUEVEDO/1455557500/",
+      "isIT": false,
+      "firstSeen": "2026-12-03"
+    },
+    {
       "id": "netlife-pasante-adminitrativo-guayaquil-guayaquil",
       "source": "netlife",
       "company": "Netlife",
@@ -1164,17 +1230,6 @@
       "city": null,
       "publishedAt": "2026-12-01",
       "url": "https://careers.arcacontal.com/job/PREVENDEDOR-ASESOR-UNIVERSAL-GUAYAQUIL-SUR/1455017400/",
-      "isIT": false,
-      "firstSeen": "2026-12-02"
-    },
-    {
-      "id": "nestle-1462355233",
-      "source": "nestle",
-      "company": "Nestlé Ecuador",
-      "title": "Pasante Comercial",
-      "city": "Quito",
-      "publishedAt": "2026-12-01",
-      "url": "https://jobdetails.nestle.com/job/Quito-Pasante-Comercial-17-03-4574/1462355233/",
       "isIT": false,
       "firstSeen": "2026-12-02"
     },
@@ -1375,17 +1430,6 @@
       "url": "https://corporaciongpf.hiringroom.com/jobs/get_vacancy/6b06ed46c1e20976149b02b1",
       "isIT": false,
       "firstSeen": "2026-11-25"
-    },
-    {
-      "id": "claro-1848",
-      "source": "claro",
-      "company": "Claro Ecuador",
-      "title": "ASESOR SOLUCIONES ESPECIALIZADAS",
-      "city": null,
-      "publishedAt": "2026-11-25",
-      "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1848",
-      "isIT": false,
-      "firstSeen": "2026-11-26"
     },
     {
       "id": "arca-1453841300",
@@ -3317,6 +3361,17 @@
       "url": "https://puntonet.teamtailor.com/jobs/8564652-ejecutivo-de-trade-marketing-guayaquil",
       "isIT": false,
       "firstSeen": "2026-11-03"
+    },
+    {
+      "id": "arca-1440636000",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "VENDEDOR | CEDI GUAYAQUIL",
+      "city": null,
+      "publishedAt": "2026-10-15",
+      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-VENDEDOR-CEDI-GUAYAQUIL-Dip-Guay/1440636000/",
+      "isIT": false,
+      "firstSeen": "2026-10-22"
     },
     {
       "id": "elrosado-12273",
@@ -5521,6 +5576,30 @@
       "closedOn": "2026-12-17"
     },
     {
+      "id": "arca-1458783000",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "ESTIBADOR | CEDI PLAYAS",
+      "city": null,
+      "publishedAt": "2026-12-15",
+      "url": "https://careers.arcacontal.com/job/ESTIBADOR-CEDI-PLAYAS/1458783000/",
+      "isIT": false,
+      "firstSeen": "2026-12-16",
+      "closedOn": "2026-12-22"
+    },
+    {
+      "id": "arca-1458854800",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "ESTIBADOR | CEDI GUAYAQUIL SUR",
+      "city": null,
+      "publishedAt": "2026-12-15",
+      "url": "https://careers.arcacontal.com/job/ESTIBADOR-CEDI-GUAYAQUIL-SUR/1458854800/",
+      "isIT": false,
+      "firstSeen": "2026-12-16",
+      "closedOn": "2026-12-22"
+    },
+    {
       "id": "claro-1691",
       "source": "claro",
       "company": "Claro Ecuador",
@@ -5821,6 +5900,30 @@
       "closedOn": "2026-12-16"
     },
     {
+      "id": "pronaca-27254",
+      "source": "pronaca",
+      "company": "Pronaca",
+      "title": "ANALISTA DE EXPORTACIONES (20000877)",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27254",
+      "isIT": false,
+      "firstSeen": "2026-12-08",
+      "closedOn": "2026-12-22"
+    },
+    {
+      "id": "pronaca-26862",
+      "source": "pronaca",
+      "company": "Pronaca",
+      "title": "JEFE SISTEMA DE GESTION INTEGRADO",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=26862",
+      "isIT": false,
+      "firstSeen": "2026-12-08",
+      "closedOn": "2026-12-22"
+    },
+    {
       "id": "novacero-6b185dadd2197f520a5c5871",
       "source": "novacero",
       "company": "Novacero",
@@ -5965,6 +6068,18 @@
       "closedOn": "2026-12-09"
     },
     {
+      "id": "pronaca-27222",
+      "source": "pronaca",
+      "company": "Pronaca",
+      "title": "ASIST. PRODUC. (VAL) (20002183)",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27222",
+      "isIT": false,
+      "firstSeen": "2026-12-04",
+      "closedOn": "2026-12-22"
+    },
+    {
       "id": "pronaca-27231",
       "source": "pronaca",
       "company": "Pronaca",
@@ -6056,18 +6171,6 @@
       "city": "Guayaquil",
       "publishedAt": "2026-12-03",
       "url": "https://jobdetails.nestle.com/job/Guayaquil-Supervisora-de-centro-de-distribuci%C3%B3n-17-03-4574/1462795233/",
-      "isIT": false,
-      "firstSeen": "2026-12-03",
-      "closedOn": "2026-12-19"
-    },
-    {
-      "id": "arca-1455557500",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "PREVENDEDOR A. DESARROLLO | CEDI QUEVEDO",
-      "city": null,
-      "publishedAt": "2026-12-03",
-      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-A_-DESARROLLO-CEDI-QUEVEDO/1455557500/",
       "isIT": false,
       "firstSeen": "2026-12-03",
       "closedOn": "2026-12-19"
@@ -6311,6 +6414,18 @@
       "isIT": false,
       "firstSeen": "2026-12-03",
       "closedOn": "2026-12-04"
+    },
+    {
+      "id": "nestle-1462355233",
+      "source": "nestle",
+      "company": "Nestlé Ecuador",
+      "title": "Pasante Comercial",
+      "city": "Quito",
+      "publishedAt": "2026-12-01",
+      "url": "https://jobdetails.nestle.com/job/Quito-Pasante-Comercial-17-03-4574/1462355233/",
+      "isIT": false,
+      "firstSeen": "2026-12-02",
+      "closedOn": "2026-12-22"
     },
     {
       "id": "difare-pasante-de-diseno",
@@ -6875,6 +6990,18 @@
       "isIT": false,
       "firstSeen": "2026-11-25",
       "closedOn": "2026-11-26"
+    },
+    {
+      "id": "claro-1848",
+      "source": "claro",
+      "company": "Claro Ecuador",
+      "title": "ASESOR SOLUCIONES ESPECIALIZADAS",
+      "city": null,
+      "publishedAt": "2026-11-25",
+      "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1848",
+      "isIT": false,
+      "firstSeen": "2026-11-26",
+      "closedOn": "2026-12-22"
     },
     {
       "id": "novacero-6b06e36e02f8dbcb789713d7",
@@ -12008,18 +12135,6 @@
       "city": null,
       "publishedAt": "2026-10-15",
       "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-VENDEDOR-CEDI-GUAYAQUIL-Dip-Guay/1440636800/",
-      "isIT": false,
-      "firstSeen": "2026-10-22",
-      "closedOn": "2026-10-31"
-    },
-    {
-      "id": "arca-1440636000",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "VENDEDOR | CEDI GUAYAQUIL",
-      "city": null,
-      "publishedAt": "2026-10-15",
-      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-VENDEDOR-CEDI-GUAYAQUIL-Dip-Guay/1440636000/",
       "isIT": false,
       "firstSeen": "2026-10-22",
       "closedOn": "2026-10-31"

@@ -2,6 +2,125 @@
   "collectedSince": "2026-10-16",
   "jobs": [
     {
+      "id": "pichincha-1338003562",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL COMERCIAL Y SERVICIOS - LATACUNGA",
+      "province": "COTOPAXI",
+      "city": "PUJILI",
+      "publishedAt": "2026-12-22",
+      "url": "https://vacantes.pichincha.com/job/PUJILI-OFICIAL-COMERCIAL-Y-SERVICIOS-LATACUNGA-LATA-ZONA-NOROR/1338003562/",
+      "isIT": false,
+      "firstSeen": "2026-11-05"
+    },
+    {
+      "id": "bgr-6b29efda437bbd749eeef083",
+      "source": "bgr",
+      "institution": "Banco General Rumiñahui",
+      "title": "Auditor Senior",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6b29efda437bbd749eeef083",
+      "isIT": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "pichincha-1339228362",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL RIESGO DE CREDITO - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-21",
+      "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-RIESGO-DE-CREDITO-QUITO-QUIT-RIESGO-POL/1339228362/",
+      "isIT": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "pichincha-1339234562",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "PASANTE - GERENCIA IA",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-21",
+      "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-GERENCIA-IA-QUIT-INTELIGENC/1339234562/",
+      "isIT": true,
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "bancoguayaquil-3431",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-MATRIZ-EDIFICIO PRINCIPAL-TALENTO Y CULTURA.-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-21",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3431",
+      "isIT": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "bancoguayaquil-3432",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-MATRIZ-EDIFICIO PRINCIPAL-RIESGO INTEGRAL.-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-21",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3432",
+      "isIT": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "bancoguayaquil-3434",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-MATRIZ-EDIFICIO PRINCIPAL-BANCA EMPRESAS Y CADENA DE VALOR-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-21",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3434",
+      "isIT": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "bancoguayaquil-3443",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-MATRIZ-EDIFICIO PRINCIPAL-BANCA EMPRESAS Y CADENA DE VALOR-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-21",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3443",
+      "isIT": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "bancoguayaquil-3444",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "DEVELOPER SR-MATRIZ-EDIFICIO PRINCIPAL-TECNOLOGIA-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-21",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3444",
+      "isIT": true,
+      "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "bancoguayaquil-3445",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-EDIFICIO MULTIPARQUEO BG-PRODUCTOS E INNOVACION-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-21",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3445",
+      "isIT": false,
+      "firstSeen": "2026-12-22"
+    },
+    {
       "id": "pichincha-1338335962",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -248,6 +367,18 @@
       "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3429",
       "isIT": false,
       "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "pichincha-1339140862",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "GERENTE CIBERSEGURIDAD - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-17",
+      "url": "https://vacantes.pichincha.com/job/QUITO-GERENTE-CIBERSEGURIDAD-QUITO-QUIT-CIBERSEGUR/1339140862/",
+      "isIT": true,
+      "firstSeen": "2026-12-17"
     },
     {
       "id": "pichincha-1336821262",
@@ -554,18 +685,6 @@
       "firstSeen": "2026-12-15"
     },
     {
-      "id": "bancoguayaquil-3421",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "TECHNICAL OWNER - HABILITADORA-MATRIZ-EDIFICIO PRINCIPAL-TECNOLOGIA-BG",
-      "city": null,
-      "province": "Guayas",
-      "publishedAt": "2026-12-14",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3421",
-      "isIT": true,
-      "firstSeen": "2026-12-15"
-    },
-    {
       "id": "pichincha-1335371762",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -608,6 +727,18 @@
       "city": "QUITO",
       "publishedAt": "2026-12-11",
       "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-NEGOCIOS-REMEDIAL-QUITO-QUIT-CREDITO-RE/1338989762/",
+      "isIT": false,
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "pichincha-1338988562",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ADMINISTRADOR COMERCIAL - AG. RIOBAMBA",
+      "province": "CHIMBORAZO",
+      "city": "RIOBAMBA",
+      "publishedAt": "2026-12-11",
+      "url": "https://vacantes.pichincha.com/job/RIOBAMBA-ADMINISTRADOR-COMERCIAL-AG_-RIOBAMBA-RIOB-ZONA-SUR-O/1338988562/",
       "isIT": false,
       "firstSeen": "2026-12-12"
     },
@@ -718,6 +849,18 @@
       "firstSeen": "2026-12-11"
     },
     {
+      "id": "pichincha-1338972362",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "PASANTE - AREAS ADMINISTRATIVAS",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-10",
+      "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-AREAS-ADMINISTRATIVAS-QUIT-OPERACIONE/1338972362/",
+      "isIT": false,
+      "firstSeen": "2026-12-11"
+    },
+    {
       "id": "bancoguayaquil-3417",
       "source": "bancoguayaquil",
       "institution": "Banco Guayaquil",
@@ -744,11 +887,11 @@
       "id": "pichincha-1338909662",
       "source": "pichincha",
       "institution": "Banco Pichincha",
-      "title": "ANALISTA OPERACIONES TALENTO HUMANO",
+      "title": "ANALISTA OPERACIONES TALENTO HUMANO - GUAYAQUIL",
       "province": "GUAYAS",
       "city": "GUAYAQUIL",
       "publishedAt": "2026-12-08",
-      "url": "https://vacantes.pichincha.com/job/GUAYAQUIL-ANALISTA-OPERACIONES-TALENTO-HUMANO-GUAY-SERVICIOS/1338909662/",
+      "url": "https://vacantes.pichincha.com/job/GUAYAQUIL-ANALISTA-OPERACIONES-TALENTO-HUMANO-GUAYAQUIL-GUAY-SERVICIOS/1338909662/",
       "isIT": false,
       "firstSeen": "2026-12-08"
     },
@@ -856,6 +999,18 @@
       "url": "https://vacantes.pichincha.com/job/QUITO-ARQUITECTO-CIBERSEGURIDAD-IA-QUITO-QUIT-ARQUITECTU/1335559362/",
       "isIT": true,
       "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "pichincha-1337799462",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL COMERCIAL Y SERVICIOS AGENCIA VIRTUAL - GUAYAQUIL",
+      "province": "GUAYAS",
+      "city": "GUAYAQUIL",
+      "publishedAt": "2026-12-04",
+      "url": "https://vacantes.pichincha.com/job/GUAYAQUIL-OFICIAL-COMERCIAL-Y-SERVICIOS-AGENCIA-VIRTUAL-GUAYAQUIL-GUAY-OFICINA-VI/1337799462/",
+      "isIT": false,
+      "firstSeen": "2026-10-28"
     },
     {
       "id": "pichincha-1337984062",
@@ -1464,6 +1619,30 @@
       "firstSeen": "2026-11-27"
     },
     {
+      "id": "pichincha-1337081062",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "PASANTE OPERACIONES DE TALENTO HUMANO - CUENCA",
+      "province": "AZUAY",
+      "city": "CUENCA",
+      "publishedAt": "2026-11-28",
+      "url": "https://vacantes.pichincha.com/job/CUENCA-PASANTE-OPERACIONES-DE-TALENTO-HUMANO-CUENCA-CUEN-SERVICIOS/1337081062/",
+      "isIT": false,
+      "firstSeen": "2026-10-16"
+    },
+    {
+      "id": "pichincha-1337849062",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "EXPERTO FUNCIONAL DE CREDITO (AVALUOS Y GARANTIAS)",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-27",
+      "url": "https://vacantes.pichincha.com/job/QUITO-EXPERTO-FUNCIONAL-DE-CREDITO-%28AVALUOS-Y-GARANTIAS%29-QUIT-CELULA-ADM/1337849062/",
+      "isIT": false,
+      "firstSeen": "2026-10-29"
+    },
+    {
       "id": "bce-6ac82cf60d32b3dd4834c7a7",
       "source": "bce",
       "institution": "Banco Central del Ecuador",
@@ -1678,18 +1857,6 @@
       "url": "https://bancoloja.hiringroom.com/jobs/get_vacancy/6a7f80a7b46faf095c50f0c4",
       "isIT": false,
       "firstSeen": "2026-11-09"
-    },
-    {
-      "id": "bancoguayaquil-3366",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "PASANTE-EDIFICIO MULTIPARQUEO BG-PRODUCTOS E INNOVACION-BG",
-      "city": null,
-      "province": "Guayas",
-      "publishedAt": "2026-11-06",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3366",
-      "isIT": false,
-      "firstSeen": "2026-11-28"
     },
     {
       "id": "pagueya-6ae0c9e4a2045997eaee439c",
@@ -2197,19 +2364,6 @@
       "firstSeen": "2026-11-02"
     },
     {
-      "id": "pichincha-1339140862",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "GERENTE CIBERSEGURIDAD - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-12-17",
-      "url": "https://vacantes.pichincha.com/job/QUITO-GERENTE-CIBERSEGURIDAD-QUITO-QUIT-CIBERSEGUR/1339140862/",
-      "isIT": true,
-      "firstSeen": "2026-12-17",
-      "closedOn": "2026-12-21"
-    },
-    {
       "id": "pichincha-1337805362",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -2275,6 +2429,19 @@
       "closedOn": "2026-12-16"
     },
     {
+      "id": "bancoguayaquil-3421",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "TECHNICAL OWNER - HABILITADORA-MATRIZ-EDIFICIO PRINCIPAL-TECNOLOGIA-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-14",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3421",
+      "isIT": true,
+      "firstSeen": "2026-12-15",
+      "closedOn": "2026-12-22"
+    },
+    {
       "id": "pichincha-1339027262",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -2313,19 +2480,6 @@
       "closedOn": "2026-12-16"
     },
     {
-      "id": "pichincha-1338988562",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "ADMINISTRADOR COMERCIAL - AG. RIOBAMBA",
-      "province": "CHIMBORAZO",
-      "city": "RIOBAMBA",
-      "publishedAt": "2026-12-11",
-      "url": "https://vacantes.pichincha.com/job/RIOBAMBA-ADMINISTRADOR-COMERCIAL-AG_-RIOBAMBA-RIOB-ZONA-SUR-O/1338988562/",
-      "isIT": false,
-      "firstSeen": "2026-12-12",
-      "closedOn": "2026-12-16"
-    },
-    {
       "id": "pichincha-1338972662",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -2334,19 +2488,6 @@
       "city": "QUITO",
       "publishedAt": "2026-12-10",
       "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-POSICIONES-TECNOLOGIA-SISTEMAS-E-INFRAESTRUCTURA-QUITO-QUIT-INFRAESTRU/1338972662/",
-      "isIT": false,
-      "firstSeen": "2026-12-11",
-      "closedOn": "2026-12-18"
-    },
-    {
-      "id": "pichincha-1338972362",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "PASANTE - AREAS ADMINISTRATIVAS",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-12-10",
-      "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-AREAS-ADMINISTRATIVAS-QUIT-OPERACIONE/1338972362/",
       "isIT": false,
       "firstSeen": "2026-12-11",
       "closedOn": "2026-12-18"
@@ -2558,19 +2699,6 @@
       "isIT": false,
       "firstSeen": "2026-12-04",
       "closedOn": "2026-12-09"
-    },
-    {
-      "id": "pichincha-1337799462",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "OFICIAL COMERCIAL Y SERVICIOS AGENCIA VIRTUAL - GUAYAQUIL",
-      "province": "GUAYAS",
-      "city": "GUAYAQUIL",
-      "publishedAt": "2026-12-04",
-      "url": "https://vacantes.pichincha.com/job/GUAYAQUIL-OFICIAL-COMERCIAL-Y-SERVICIOS-AGENCIA-VIRTUAL-GUAYAQUIL-GUAY-OFICINA-VI/1337799462/",
-      "isIT": false,
-      "firstSeen": "2026-10-28",
-      "closedOn": "2026-12-08"
     },
     {
       "id": "pichincha-1338779662",
@@ -2899,19 +3027,6 @@
       "closedOn": "2026-12-05"
     },
     {
-      "id": "pichincha-1337081062",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "PASANTE OPERACIONES DE TALENTO HUMANO - CUENCA",
-      "province": "AZUAY",
-      "city": "CUENCA",
-      "publishedAt": "2026-11-28",
-      "url": "https://vacantes.pichincha.com/job/CUENCA-PASANTE-OPERACIONES-DE-TALENTO-HUMANO-CUENCA-CUEN-SERVICIOS/1337081062/",
-      "isIT": false,
-      "firstSeen": "2026-10-16",
-      "closedOn": "2026-12-04"
-    },
-    {
       "id": "bgr-6aff1ea8ecc7376c01e48cf9",
       "source": "bgr",
       "institution": "Banco General Rumiñahui",
@@ -3032,19 +3147,6 @@
       "isIT": false,
       "firstSeen": "2026-11-27",
       "closedOn": "2026-12-05"
-    },
-    {
-      "id": "pichincha-1337849062",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "EXPERTO FUNCIONAL DE CREDITO (AVALUOS Y GARANTIAS)",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-27",
-      "url": "https://vacantes.pichincha.com/job/QUITO-EXPERTO-FUNCIONAL-DE-CREDITO-%28AVALUOS-Y-GARANTIAS%29-QUIT-CELULA-ADM/1337849062/",
-      "isIT": false,
-      "firstSeen": "2026-10-29",
-      "closedOn": "2026-12-01"
     },
     {
       "id": "pichincha-1338630162",
@@ -4257,6 +4359,19 @@
       "closedOn": "2026-11-07"
     },
     {
+      "id": "bancoguayaquil-3366",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-EDIFICIO MULTIPARQUEO BG-PRODUCTOS E INNOVACION-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-11-06",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3366",
+      "isIT": false,
+      "firstSeen": "2026-11-28",
+      "closedOn": "2026-12-22"
+    },
+    {
       "id": "bancoguayaquil-3368",
       "source": "bancoguayaquil",
       "institution": "Banco Guayaquil",
@@ -4535,19 +4650,6 @@
       "isIT": false,
       "firstSeen": "2026-11-05",
       "closedOn": "2026-11-19"
-    },
-    {
-      "id": "pichincha-1338003562",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "OFICIAL COMERCIAL Y SERVICIOS - LATACUNGA",
-      "province": "COTOPAXI",
-      "city": "PUJILI",
-      "publishedAt": "2026-11-04",
-      "url": "https://vacantes.pichincha.com/job/PUJILI-OFICIAL-COMERCIAL-Y-SERVICIOS-LATACUNGA-LATA-ZONA-NOROR/1338003562/",
-      "isIT": false,
-      "firstSeen": "2026-11-05",
-      "closedOn": "2026-11-15"
     },
     {
       "id": "pichincha-1337974862",

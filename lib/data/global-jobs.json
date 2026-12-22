@@ -2,6 +2,16 @@
   "collectedSince": "2026-11-05",
   "jobs": [
     {
+      "id": "ashby-supabase-5fba74d3-460a-49e5-86cf-d566599bc631",
+      "company": "Supabase",
+      "title": "Senior Product Designer",
+      "location": "Remote, Global",
+      "route": "remoto",
+      "publishedAt": "2026-12-21",
+      "url": "https://jobs.ashbyhq.com/supabase/5fba74d3-460a-49e5-86cf-d566599bc631",
+      "firstSeen": "2026-12-22"
+    },
+    {
       "id": "greenhouse-affirm-8040406003",
       "company": "Affirm",
       "title": "Senior Software Engineer, Backend (PBA - Core)",
@@ -794,28 +804,6 @@
       "canadaLmia": 17,
       "publishedAt": "2026-10-07",
       "url": "https://stripe.com/jobs/search?gh_jid=8203975",
-      "firstSeen": "2026-11-05"
-    },
-    {
-      "id": "greenhouse-stripe-8194287",
-      "company": "Stripe",
-      "title": "Data Analyst, Intern",
-      "location": "Toronto",
-      "route": "patrocinio",
-      "canadaLmia": 17,
-      "publishedAt": "2026-10-01",
-      "url": "https://stripe.com/jobs/search?gh_jid=8194287",
-      "firstSeen": "2026-11-05"
-    },
-    {
-      "id": "greenhouse-stripe-8194285",
-      "company": "Stripe",
-      "title": "PhD Data Scientist, Intern",
-      "location": "Toronto",
-      "route": "patrocinio",
-      "canadaLmia": 17,
-      "publishedAt": "2026-10-01",
-      "url": "https://stripe.com/jobs/search?gh_jid=8194285",
       "firstSeen": "2026-11-05"
     },
     {
@@ -2438,6 +2426,30 @@
       "url": "https://job-boards.greenhouse.io/affirm/jobs/8005077003",
       "firstSeen": "2026-11-05",
       "closedOn": "2026-11-07"
+    },
+    {
+      "id": "greenhouse-stripe-8194287",
+      "company": "Stripe",
+      "title": "Data Analyst, Intern",
+      "location": "Toronto",
+      "route": "patrocinio",
+      "canadaLmia": 17,
+      "publishedAt": "2026-10-01",
+      "url": "https://stripe.com/jobs/search?gh_jid=8194287",
+      "firstSeen": "2026-11-05",
+      "closedOn": "2026-12-22"
+    },
+    {
+      "id": "greenhouse-stripe-8194285",
+      "company": "Stripe",
+      "title": "PhD Data Scientist, Intern",
+      "location": "Toronto",
+      "route": "patrocinio",
+      "canadaLmia": 17,
+      "publishedAt": "2026-10-01",
+      "url": "https://stripe.com/jobs/search?gh_jid=8194285",
+      "firstSeen": "2026-11-05",
+      "closedOn": "2026-12-22"
     },
     {
       "id": "greenhouse-affirm-8005408003",
