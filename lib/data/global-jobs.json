@@ -742,17 +742,6 @@
       "firstSeen": "2026-11-05"
     },
     {
-      "id": "greenhouse-affirm-8013444003",
-      "company": "Affirm",
-      "title": "Senior Software Engineer",
-      "location": "Remote Canada",
-      "route": "patrocinio",
-      "canadaLmia": 5,
-      "publishedAt": "2026-10-13",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8013444003",
-      "firstSeen": "2026-11-05"
-    },
-    {
       "id": "greenhouse-stripe-8274893",
       "company": "Stripe",
       "title": "Android Engineer, Terminal - CA",
@@ -2263,6 +2252,18 @@
       "url": "https://job-boards.greenhouse.io/affirm/jobs/8017342003",
       "firstSeen": "2026-11-05",
       "closedOn": "2026-12-11"
+    },
+    {
+      "id": "greenhouse-affirm-8013444003",
+      "company": "Affirm",
+      "title": "Senior Software Engineer",
+      "location": "Remote Canada",
+      "route": "patrocinio",
+      "canadaLmia": 5,
+      "publishedAt": "2026-10-13",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8013444003",
+      "firstSeen": "2026-11-05",
+      "closedOn": "2026-12-23"
     },
     {
       "id": "greenhouse-affirm-8009657003",

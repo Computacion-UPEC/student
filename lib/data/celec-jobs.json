@@ -1,6 +1,6 @@
 {
   "source": "https://www.celec.gob.ec",
-  "exportedAt": "2026-12-22",
+  "exportedAt": "2026-12-23",
   "jobs": [
     {
       "id": "celec-46dd328c7f",
@@ -16,7 +16,7 @@
       "openings": "",
       "publishedAt": "2026-12-21",
       "closesAt": "2026-12-22",
-      "statusAtScrape": "Abierta",
+      "statusAtScrape": "Cerrada",
       "code": "",
       "url": "https://www.celec.gob.ec/wp-content/uploads/2026/12/Convocatoria-21-de-diciembre-de-2026.pdf",
       "firstSeen": "2026-12-22"
@@ -35,7 +35,7 @@
       "openings": "",
       "publishedAt": "2026-12-21",
       "closesAt": "2026-12-22",
-      "statusAtScrape": "Abierta",
+      "statusAtScrape": "Cerrada",
       "code": "",
       "url": "https://www.celec.gob.ec/wp-content/uploads/2026/12/Convocatoria-21-de-diciembre-de-2026.pdf",
       "firstSeen": "2026-12-22"
@@ -54,7 +54,7 @@
       "openings": "",
       "publishedAt": "2026-12-21",
       "closesAt": "2026-12-22",
-      "statusAtScrape": "Abierta",
+      "statusAtScrape": "Cerrada",
       "code": "",
       "url": "https://www.celec.gob.ec/wp-content/uploads/2026/12/Convocatoria-21-de-diciembre-de-2026.pdf",
       "firstSeen": "2026-12-22"
@@ -1502,6 +1502,25 @@
       "code": "",
       "url": "https://www.celec.gob.ec/termopichincha/uncategorized/convocatoria-para-el-proceso-de-seleccion-simple-especialista-de-bodega-e-inventarios-central-guangopolo/",
       "firstSeen": "2026-10-16"
+    },
+    {
+      "id": "celec-abde1fac03",
+      "unit": "Termopichincha",
+      "role": "Convocatoria para el Proceso de Selección Jefe de Central Térmica / Jefe 3",
+      "fit": "Posible",
+      "isIT": false,
+      "fitDetail": "Posible (carrera afín / ingeniería)",
+      "minExperienceMonths": 48,
+      "experience": "Tiempo de experiencia: 4 años en cargos similares, 5 años en cargos de Jefaturas de sección relacionadas con el área. Departamento de Talento Humano Subgerencia Administrativa",
+      "education": "Formación académica: Tercer Nivel de Grado: Licenciatura y títulos profesionales: Mecánica, Eléctrica, o Electrónica; o carreras afines en función de la formación.",
+      "salary": "$3,020.00",
+      "openings": "",
+      "publishedAt": "2026-12-23",
+      "closesAt": "2026-12-23",
+      "statusAtScrape": "Abierta",
+      "code": "",
+      "url": "https://www.celec.gob.ec/termopichincha/uncategorized/convocatoria-para-el-proceso-de-seleccion-jefe-de-central-termica-jefe-3/",
+      "firstSeen": "2026-12-23"
     },
     {
       "id": "celec-e0c5c19e17",
