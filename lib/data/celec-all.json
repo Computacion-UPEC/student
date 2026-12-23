@@ -2,6 +2,22 @@
   "source": "https://www.celec.gob.ec",
   "calls": [
     {
+      "unit": "Termogas Machala",
+      "role": "ESPECIALISTA DE PROGRAMACIÓN Y CONTROL",
+      "eligibility": "No aplica",
+      "publishedAt": "2026-12-23",
+      "closesAt": "2026-12-24",
+      "url": "https://www.celec.gob.ec/termogasmachala/wp-content/uploads/2026/12/M15.P01.S02-F03-Convocatoria-para-vinculacion-de-talento-humano-3.pdf"
+    },
+    {
+      "unit": "CELEC EP Matriz",
+      "role": "Asistente Administrativo / Asistente Administrativo 7",
+      "eligibility": "No aplica",
+      "publishedAt": "2026-12-23",
+      "closesAt": "2026-12-24",
+      "url": "https://www.celec.gob.ec/wp-content/uploads/2026/12/Convocatoria-23-de-diciembre-de-2026.pdf"
+    },
+    {
       "unit": "Termopichincha",
       "role": "Convocatoria para el Proceso de Selección Supervisor de Servicios de Campamento",
       "eligibility": "No aplica",
@@ -34,6 +50,14 @@
       "url": "https://www.celec.gob.ec/cocacodo/wp-content/uploads/2026/12/CONVOCATORIA_EXTERNA_2026_85.pdf"
     },
     {
+      "unit": "Coca Codo Sinclair",
+      "role": "Especialista de trabajo social",
+      "eligibility": "No aplica",
+      "publishedAt": "2026-12-22",
+      "closesAt": "2026-12-23",
+      "url": "https://www.celec.gob.ec/cocacodo/wp-content/uploads/2026/12/CONVOCATORIA_COD_2026_88.pdf"
+    },
+    {
       "unit": "CELEC SUR",
       "role": "CONVOCATORIA",
       "eligibility": "Sin requisitos legibles - revisar",
@@ -64,6 +88,14 @@
       "publishedAt": "2026-12-22",
       "closesAt": "2026-12-23",
       "url": "https://www.celec.gob.ec/termopichincha/uncategorized/convocatoria-para-el-proceso-de-seleccion-asistente-de-subgerencia-asistente-administrativo-7/"
+    },
+    {
+      "unit": "Termopichincha",
+      "role": "Convocatoria para el Proceso de Selección Especialista Administrativo / Especialista Administrativo 3",
+      "eligibility": "Directa (Computación/Sistemas/TI)",
+      "publishedAt": "2026-12-22",
+      "closesAt": "2026-12-23",
+      "url": "https://www.celec.gob.ec/termopichincha/uncategorized/convocatoria-para-el-proceso-de-seleccion-especialista-administrativo-especialista-administrativo-4/"
     },
     {
       "unit": "Termopichincha",

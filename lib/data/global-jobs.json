@@ -2,17 +2,6 @@
   "collectedSince": "2026-11-05",
   "jobs": [
     {
-      "id": "greenhouse-affirm-8234910003",
-      "company": "Affirm",
-      "title": "Software Engineer I",
-      "location": "Remote Canada",
-      "route": "patrocinio",
-      "canadaLmia": 5,
-      "publishedAt": "2026-12-22",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8234910003",
-      "firstSeen": "2026-12-22"
-    },
-    {
       "id": "ashby-supabase-5fba74d3-460a-49e5-86cf-d566599bc631",
       "company": "Supabase",
       "title": "Senior Product Designer",
@@ -442,17 +431,6 @@
       "firstSeen": "2026-11-12"
     },
     {
-      "id": "greenhouse-affirm-8042371003",
-      "company": "Affirm",
-      "title": "Software Engineer II, Fullstack (Contact Channels)",
-      "location": "Remote Canada",
-      "route": "patrocinio",
-      "canadaLmia": 5,
-      "publishedAt": "2026-11-10",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8042371003",
-      "firstSeen": "2026-11-10"
-    },
-    {
       "id": "ashby-supabase-0055f731-cffa-4c74-9c00-8abfa579873d",
       "company": "Supabase",
       "title": "Software Engineer - AI Tooling",
@@ -525,16 +503,6 @@
       "canadaLmia": 5,
       "publishedAt": "2026-11-02",
       "url": "https://job-boards.greenhouse.io/affirm/jobs/8040273003",
-      "firstSeen": "2026-11-05"
-    },
-    {
-      "id": "ashby-supabase-fb0b563a-e541-43fd-8555-9eb6473aaa11",
-      "company": "Supabase",
-      "title": "Software Engineer - AI Tooling Infrastructure",
-      "location": "Remote, Global",
-      "route": "remoto",
-      "publishedAt": "2026-10-31",
-      "url": "https://jobs.ashbyhq.com/supabase/fb0b563a-e541-43fd-8555-9eb6473aaa11",
       "firstSeen": "2026-11-05"
     },
     {
@@ -1986,6 +1954,18 @@
       "firstSeen": "2026-11-05"
     },
     {
+      "id": "greenhouse-affirm-8234910003",
+      "company": "Affirm",
+      "title": "Software Engineer I",
+      "location": "Remote Canada",
+      "route": "patrocinio",
+      "canadaLmia": 5,
+      "publishedAt": "2026-12-22",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8234910003",
+      "firstSeen": "2026-12-22",
+      "closedOn": "2026-12-23"
+    },
+    {
       "id": "greenhouse-twilio-8405803",
       "company": "Twilio",
       "title": "Software Development Engineer 3",
@@ -2125,6 +2105,18 @@
       "closedOn": "2026-12-08"
     },
     {
+      "id": "greenhouse-affirm-8042371003",
+      "company": "Affirm",
+      "title": "Software Engineer II, Fullstack (Contact Channels)",
+      "location": "Remote Canada",
+      "route": "patrocinio",
+      "canadaLmia": 5,
+      "publishedAt": "2026-11-10",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8042371003",
+      "firstSeen": "2026-11-10",
+      "closedOn": "2026-12-23"
+    },
+    {
       "id": "greenhouse-affirm-8197336003",
       "company": "Affirm",
       "title": "Senior Software Engineer, Backend (Trust & Safety)",
@@ -2159,6 +2151,17 @@
       "url": "https://stripe.com/jobs/search?gh_jid=8346778",
       "firstSeen": "2026-11-05",
       "closedOn": "2026-12-10"
+    },
+    {
+      "id": "ashby-supabase-fb0b563a-e541-43fd-8555-9eb6473aaa11",
+      "company": "Supabase",
+      "title": "Software Engineer - AI Tooling Infrastructure",
+      "location": "Remote, Global",
+      "route": "remoto",
+      "publishedAt": "2026-10-31",
+      "url": "https://jobs.ashbyhq.com/supabase/fb0b563a-e541-43fd-8555-9eb6473aaa11",
+      "firstSeen": "2026-11-05",
+      "closedOn": "2026-12-23"
     },
     {
       "id": "greenhouse-affirm-8040753003",

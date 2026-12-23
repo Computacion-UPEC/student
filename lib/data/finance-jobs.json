@@ -26,6 +26,18 @@
       "firstSeen": "2026-11-10"
     },
     {
+      "id": "bancoguayaquil-3446",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-SUCURSAL CUENCA-TALENTO Y CULTURA-BG",
+      "city": null,
+      "province": "Azuay",
+      "publishedAt": "2026-12-23",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3446",
+      "isIT": false,
+      "firstSeen": "2026-12-23"
+    },
+    {
       "id": "pichincha-1338003562",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -275,18 +287,6 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "pichincha-1339184962",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "JEFE ESTRATEGIA REMEDIAL - GUAYAQUIL",
-      "province": "GUAYAS",
-      "city": "GUAYAQUIL",
-      "publishedAt": "2026-12-18",
-      "url": "https://vacantes.pichincha.com/job/GUAYAQUIL-JEFE-ESTRATEGIA-REMEDIAL-GUAYAQUIL-GUAY-CREDITO-RE/1339184962/",
-      "isIT": false,
-      "firstSeen": "2026-12-18"
-    },
-    {
       "id": "bgr-6b24a27476b72289377b7688",
       "source": "bgr",
       "institution": "Banco General Rumiñahui",
@@ -390,18 +390,6 @@
       "publishedAt": null,
       "url": "https://coacsanfra.hiringroom.com/jobs/get_vacancy/6b23104406c6c144d7d43cf7",
       "isIT": false,
-      "firstSeen": "2026-12-17"
-    },
-    {
-      "id": "pichincha-1339140462",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "PASANTE - INTELIGENCIA DE NEGOCIOS (QUITO)",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-12-17",
-      "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-INTELIGENCIA-DE-NEGOCIOS-%28QUITO%29-QUIT-INTELIGENC/1339140462/",
-      "isIT": true,
       "firstSeen": "2026-12-17"
     },
     {
@@ -564,30 +552,6 @@
       "publishedAt": null,
       "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6b22fc1619736cd47dc6fd9d",
       "isIT": false,
-      "firstSeen": "2026-12-16"
-    },
-    {
-      "id": "pichincha-1339130662",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "PASANTE - MICROFINANZAS (UIO)",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-12-16",
-      "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-MICROFINANZAS-%28UIO%29-QUIT-MODELO-GES/1339130662/",
-      "isIT": false,
-      "firstSeen": "2026-12-17"
-    },
-    {
-      "id": "bancoguayaquil-3423",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "DEVELOPER-MATRIZ-EDIFICIO PRINCIPAL-TECNOLOGIA-BG",
-      "city": null,
-      "province": "Guayas",
-      "publishedAt": "2026-12-16",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3423",
-      "isIT": true,
       "firstSeen": "2026-12-16"
     },
     {
@@ -2387,6 +2351,58 @@
       "url": "https://quierolaburo.com/empresas/cacpeco",
       "isIT": false,
       "firstSeen": "2026-11-02"
+    },
+    {
+      "id": "pichincha-1339184962",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "JEFE ESTRATEGIA REMEDIAL - GUAYAQUIL",
+      "province": "GUAYAS",
+      "city": "GUAYAQUIL",
+      "publishedAt": "2026-12-18",
+      "url": "https://vacantes.pichincha.com/job/GUAYAQUIL-JEFE-ESTRATEGIA-REMEDIAL-GUAYAQUIL-GUAY-CREDITO-RE/1339184962/",
+      "isIT": false,
+      "firstSeen": "2026-12-18",
+      "closedOn": "2026-12-23"
+    },
+    {
+      "id": "pichincha-1339140462",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "PASANTE - INTELIGENCIA DE NEGOCIOS (QUITO)",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-17",
+      "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-INTELIGENCIA-DE-NEGOCIOS-%28QUITO%29-QUIT-INTELIGENC/1339140462/",
+      "isIT": true,
+      "firstSeen": "2026-12-17",
+      "closedOn": "2026-12-23"
+    },
+    {
+      "id": "pichincha-1339130662",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "PASANTE - MICROFINANZAS (UIO)",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-16",
+      "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-MICROFINANZAS-%28UIO%29-QUIT-MODELO-GES/1339130662/",
+      "isIT": false,
+      "firstSeen": "2026-12-17",
+      "closedOn": "2026-12-23"
+    },
+    {
+      "id": "bancoguayaquil-3423",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "DEVELOPER-MATRIZ-EDIFICIO PRINCIPAL-TECNOLOGIA-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-16",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3423",
+      "isIT": true,
+      "firstSeen": "2026-12-16",
+      "closedOn": "2026-12-23"
     },
     {
       "id": "pichincha-1339130962",
