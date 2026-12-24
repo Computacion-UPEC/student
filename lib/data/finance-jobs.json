@@ -37,16 +37,26 @@
       "firstSeen": "2026-12-24"
     },
     {
-      "id": "pichincha-1338388362",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "EJECUTIVO COMERCIAL EMPRESAS - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-12-23",
-      "url": "https://vacantes.pichincha.com/job/QUITO-EJECUTIVO-COMERCIAL-EMPRESAS-QUITO-QUIT-BANCA-EMPR/1338388362/",
+      "id": "pagueya-6b2d430c6821789669295e0b",
+      "source": "pagueya",
+      "institution": "Pague Ya (Grupo Pichincha)",
+      "title": "PASANTE DE DISEÑO",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://pagueya.hiringroom.com/jobs/get_vacancy/6b2d430c6821789669295e0b",
       "isIT": false,
-      "firstSeen": "2026-11-19"
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "bolivariano-6b2d253c60769b949b04ade9",
+      "source": "bolivariano",
+      "institution": "Banco Bolivariano",
+      "title": "Asistente Senior Seguridad Operativa - Machala",
+      "city": "Machala",
+      "publishedAt": null,
+      "url": "https://bancobolivariano.hiringroom.com/jobs/get_vacancy/6b2d253c60769b949b04ade9",
+      "isIT": false,
+      "firstSeen": "2026-12-24"
     },
     {
       "id": "pichincha-1331181562",
@@ -1654,18 +1664,6 @@
       "firstSeen": "2026-10-16"
     },
     {
-      "id": "pichincha-1337849062",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "EXPERTO FUNCIONAL DE CREDITO (AVALUOS Y GARANTIAS)",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-27",
-      "url": "https://vacantes.pichincha.com/job/QUITO-EXPERTO-FUNCIONAL-DE-CREDITO-%28AVALUOS-Y-GARANTIAS%29-QUIT-CELULA-ADM/1337849062/",
-      "isIT": false,
-      "firstSeen": "2026-10-29"
-    },
-    {
       "id": "pichincha-1338605662",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -1686,18 +1684,6 @@
       "publishedAt": null,
       "url": "https://bancocentraldelecuador.hiringroom.com/jobs/get_vacancy/6ac82cf60d32b3dd4834c7a7",
       "isIT": false,
-      "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "pichincha-1338574162",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "OFICIAL CREDITO MICROFINANZAS B (ANALIS DE DATOS Y CREDITO) - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-26",
-      "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-CREDITO-MICROFINANZAS-B-%28ANALIS-DE-DATOS-Y-CREDITO%29-QUITO-QUIT-CREDITO-MI/1338574162/",
-      "isIT": true,
       "firstSeen": "2026-11-26"
     },
     {
@@ -2362,6 +2348,19 @@
       "url": "https://quierolaburo.com/empresas/cacpeco",
       "isIT": false,
       "firstSeen": "2026-11-02"
+    },
+    {
+      "id": "pichincha-1338388362",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "EJECUTIVO COMERCIAL EMPRESAS - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-23",
+      "url": "https://vacantes.pichincha.com/job/QUITO-EJECUTIVO-COMERCIAL-EMPRESAS-QUITO-QUIT-BANCA-EMPR/1338388362/",
+      "isIT": false,
+      "firstSeen": "2026-11-19",
+      "closedOn": "2026-12-24"
     },
     {
       "id": "pichincha-1339184962",
@@ -3265,6 +3264,19 @@
       "closedOn": "2026-12-01"
     },
     {
+      "id": "pichincha-1337849062",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "EXPERTO FUNCIONAL DE CREDITO (AVALUOS Y GARANTIAS)",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-27",
+      "url": "https://vacantes.pichincha.com/job/QUITO-EXPERTO-FUNCIONAL-DE-CREDITO-%28AVALUOS-Y-GARANTIAS%29-QUIT-CELULA-ADM/1337849062/",
+      "isIT": false,
+      "firstSeen": "2026-10-29",
+      "closedOn": "2026-12-24"
+    },
+    {
       "id": "pichincha-1338605462",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -3289,6 +3301,19 @@
       "isIT": false,
       "firstSeen": "2026-11-28",
       "closedOn": "2026-12-01"
+    },
+    {
+      "id": "pichincha-1338574162",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL CREDITO MICROFINANZAS B (ANALIS DE DATOS Y CREDITO) - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-26",
+      "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-CREDITO-MICROFINANZAS-B-%28ANALIS-DE-DATOS-Y-CREDITO%29-QUITO-QUIT-CREDITO-MI/1338574162/",
+      "isIT": true,
+      "firstSeen": "2026-11-26",
+      "closedOn": "2026-12-24"
     },
     {
       "id": "pichincha-1338584962",
