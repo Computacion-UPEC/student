@@ -2,6 +2,41 @@
   "collectedSince": "2026-10-16",
   "jobs": [
     {
+      "id": "pichincha-1338549662",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ESPECIALISTA CONTENIDO SEO Y GEO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-24",
+      "url": "https://vacantes.pichincha.com/job/QUITO-ESPECIALISTA-CONTENIDO-SEO-Y-GEO-QUIT-CONTENIDO/1338549662/",
+      "isIT": false,
+      "firstSeen": "2026-11-26"
+    },
+    {
+      "id": "pichincha-1338528662",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL COMERCIAL Y SERVICIOS AGENCIA VIRTUAL",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-24",
+      "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-COMERCIAL-Y-SERVICIOS-AGENCIA-VIRTUAL-QUIT-OFICINA-VI/1338528662/",
+      "isIT": false,
+      "firstSeen": "2026-11-25"
+    },
+    {
+      "id": "bancoloja-6b2c3443682178966928a3ca",
+      "source": "bancoloja",
+      "institution": "Banco de Loja",
+      "title": "Jefe de Riesgo Operativo y Tecnológico",
+      "city": "Loja",
+      "publishedAt": null,
+      "url": "https://bancoloja.hiringroom.com/jobs/get_vacancy/6b2c3443682178966928a3ca",
+      "isIT": false,
+      "firstSeen": "2026-12-24"
+    },
+    {
       "id": "pichincha-1338388362",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -1666,18 +1701,6 @@
       "firstSeen": "2026-11-26"
     },
     {
-      "id": "pichincha-1338549662",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "ESPECIALISTA CONTENIDO SEO Y GEO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-25",
-      "url": "https://vacantes.pichincha.com/job/QUITO-ESPECIALISTA-CONTENIDO-SEO-Y-GEO-QUIT-CONTENIDO/1338549662/",
-      "isIT": false,
-      "firstSeen": "2026-11-26"
-    },
-    {
       "id": "sanfra-6b0715e6e5ab9eee9e95731b",
       "source": "sanfra",
       "institution": "Cooperativa San Francisco",
@@ -1685,18 +1708,6 @@
       "city": "Riobamba",
       "publishedAt": null,
       "url": "https://coacsanfra.hiringroom.com/jobs/get_vacancy/6b0715e6e5ab9eee9e95731b",
-      "isIT": false,
-      "firstSeen": "2026-11-25"
-    },
-    {
-      "id": "pichincha-1338528662",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "OFICIAL COMERCIAL Y SERVICIOS AGENCIA VIRTUAL",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-25",
-      "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-COMERCIAL-Y-SERVICIOS-AGENCIA-VIRTUAL-QUIT-OFICINA-VI/1338528662/",
       "isIT": false,
       "firstSeen": "2026-11-25"
     },

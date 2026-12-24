@@ -1,6 +1,6 @@
 {
   "source": "https://www.celec.gob.ec",
-  "exportedAt": "2026-12-23",
+  "exportedAt": "2026-12-24",
   "jobs": [
     {
       "id": "celec-48e5318a17",
@@ -801,6 +801,25 @@
       "firstSeen": "2026-10-16"
     },
     {
+      "id": "celec-b0cdc570bd",
+      "unit": "Termogas Machala",
+      "role": "ESPECIALISTA DE TECNOLOGÍA DE LA INFORMACIÓN Y COMUNICACIÓN",
+      "fit": "Directa",
+      "isIT": true,
+      "fitDetail": "Directa (Computación/Sistemas/TI)",
+      "minExperienceMonths": 36,
+      "experience": "Alternativa 1: 3 años en cargos similares Alternativa 2. 4 años en cargos de Asistentes, relacionadas con el área",
+      "education": "Tercer Nivel de Grado: Licenciatura y títulos profesionales Mínimo 8 semestres Sistemas, o Tecnologías de la Información, Sistemas Computacionales, Ingeniería en Ciberseguridad y Gestión de Tecnologías de la Información, Software, Informática; o carreras afines en función de la formación",
+      "salary": "$1,800.00",
+      "openings": "",
+      "publishedAt": "2026-12-23",
+      "closesAt": "2026-12-24",
+      "statusAtScrape": "Abierta",
+      "code": "",
+      "url": "https://www.celec.gob.ec/termogasmachala/wp-content/uploads/2026/12/M15.P01.S02-F03-Convocatoria-para-vinculacion-de-talento-humano-4.pdf",
+      "firstSeen": "2026-12-24"
+    },
+    {
       "id": "celec-bc3b0a2bcc",
       "unit": "Termopichincha",
       "role": "Convocatoria para el Proceso de Selección Especialista Administrativo / Especialista Administrativo 3",
@@ -814,7 +833,7 @@
       "openings": "",
       "publishedAt": "2026-12-22",
       "closesAt": "2026-12-23",
-      "statusAtScrape": "Abierta",
+      "statusAtScrape": "Cerrada",
       "code": "",
       "url": "https://www.celec.gob.ec/termopichincha/uncategorized/convocatoria-para-el-proceso-de-seleccion-especialista-administrativo-especialista-administrativo-4/",
       "firstSeen": "2026-12-23"
@@ -1460,7 +1479,7 @@
       "openings": "",
       "publishedAt": "2026-12-23",
       "closesAt": "2026-12-23",
-      "statusAtScrape": "Abierta",
+      "statusAtScrape": "Cerrada",
       "code": "",
       "url": "https://www.celec.gob.ec/termopichincha/uncategorized/convocatoria-para-el-proceso-de-seleccion-jefe-de-central-termica-jefe-3/",
       "firstSeen": "2026-12-23"
