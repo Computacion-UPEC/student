@@ -59,6 +59,18 @@
       "firstSeen": "2026-12-24"
     },
     {
+      "id": "bancoguayaquil-3448",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "DELIVERY DEVOPS ENGINEER -MATRIZ-EDIFICIO PRINCIPAL-TECNOLOGIA-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-24",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3448",
+      "isIT": true,
+      "firstSeen": "2026-12-25"
+    },
+    {
       "id": "pichincha-1331181562",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -915,18 +927,6 @@
       "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3418",
       "isIT": false,
       "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "bancoguayaquil-3417",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "PASANTE-MATRIZ- EDIFICIO ANEXO-SEGURIDAD INTEGRAL-BG",
-      "city": null,
-      "province": "Guayas",
-      "publishedAt": "2026-12-09",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3417",
-      "isIT": false,
-      "firstSeen": "2026-12-10"
     },
     {
       "id": "bolivariano-6b17103aaacbfc18ba7209a0",
@@ -2620,6 +2620,19 @@
       "isIT": true,
       "firstSeen": "2026-10-16",
       "closedOn": "2026-12-14"
+    },
+    {
+      "id": "bancoguayaquil-3417",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-MATRIZ- EDIFICIO ANEXO-SEGURIDAD INTEGRAL-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-09",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3417",
+      "isIT": false,
+      "firstSeen": "2026-12-10",
+      "closedOn": "2026-12-25"
     },
     {
       "id": "pichincha-1334907762",

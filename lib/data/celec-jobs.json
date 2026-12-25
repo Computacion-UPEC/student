@@ -1,6 +1,6 @@
 {
   "source": "https://www.celec.gob.ec",
-  "exportedAt": "2026-12-24",
+  "exportedAt": "2026-12-25",
   "jobs": [
     {
       "id": "celec-48e5318a17",
@@ -814,7 +814,7 @@
       "openings": "",
       "publishedAt": "2026-12-23",
       "closesAt": "2026-12-24",
-      "statusAtScrape": "Abierta",
+      "statusAtScrape": "Cerrada",
       "code": "",
       "url": "https://www.celec.gob.ec/termogasmachala/wp-content/uploads/2026/12/M15.P01.S02-F03-Convocatoria-para-vinculacion-de-talento-humano-4.pdf",
       "firstSeen": "2026-12-24"
