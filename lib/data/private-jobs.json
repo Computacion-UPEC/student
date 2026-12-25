@@ -739,17 +739,6 @@
       "firstSeen": "2026-12-16"
     },
     {
-      "id": "nestle-1466901733",
-      "source": "nestle",
-      "company": "Nestlé Ecuador",
-      "title": "Lawyer",
-      "city": "Quito",
-      "publishedAt": "2026-12-16",
-      "url": "https://jobdetails.nestle.com/job/Quito-Lawyer-17-03-4574/1466901733/",
-      "isIT": false,
-      "firstSeen": "2026-12-16"
-    },
-    {
       "id": "nestle-1466949033",
       "source": "nestle",
       "company": "Nestlé Ecuador",
@@ -948,17 +937,6 @@
       "firstSeen": "2026-12-12"
     },
     {
-      "id": "nestle-1465616233",
-      "source": "nestle",
-      "company": "Nestlé Ecuador",
-      "title": "Técnico/a Mecánico/a",
-      "city": "Guayaquil",
-      "publishedAt": "2026-12-11",
-      "url": "https://jobdetails.nestle.com/job/Guayaquil-T%C3%A9cnicoa-Mec%C3%A1nicoa-17-03-4574/1465616233/",
-      "isIT": false,
-      "firstSeen": "2026-12-12"
-    },
-    {
       "id": "nestle-1465618133",
       "source": "nestle",
       "company": "Nestlé Ecuador",
@@ -970,17 +948,6 @@
       "firstSeen": "2026-12-12"
     },
     {
-      "id": "nestle-1465623233",
-      "source": "nestle",
-      "company": "Nestlé Ecuador",
-      "title": "Supervisor/a de Producción",
-      "city": "Guayaquil",
-      "publishedAt": "2026-12-11",
-      "url": "https://jobdetails.nestle.com/job/Guayaquil-Supervisora-de-Producci%C3%B3n-17-03-4574/1465623233/",
-      "isIT": false,
-      "firstSeen": "2026-12-12"
-    },
-    {
       "id": "nestle-1465659033",
       "source": "nestle",
       "company": "Nestlé Ecuador",
@@ -988,17 +955,6 @@
       "city": "GUAYAQUIL",
       "publishedAt": "2026-12-11",
       "url": "https://jobdetails.nestle.com/job/GUAYAQUIL-Especialista-de-Cuentas-Clave-17-03-4574/1465659033/",
-      "isIT": false,
-      "firstSeen": "2026-12-12"
-    },
-    {
-      "id": "nestle-1465621633",
-      "source": "nestle",
-      "company": "Nestlé Ecuador",
-      "title": "Técnico/a Eléctrico/a",
-      "city": "Guayaquil",
-      "publishedAt": "2026-12-11",
-      "url": "https://jobdetails.nestle.com/job/Guayaquil-T%C3%A9cnicoa-El%C3%A9ctricoa-17-03-4574/1465621633/",
       "isIT": false,
       "firstSeen": "2026-12-12"
     },
@@ -1120,17 +1076,6 @@
       "city": null,
       "publishedAt": "2026-12-07",
       "url": "https://careers.arcacontal.com/job/VENDEDOR-GUAYAQUIL-SUR/1456437600/",
-      "isIT": false,
-      "firstSeen": "2026-12-08"
-    },
-    {
-      "id": "nestle-1463956733",
-      "source": "nestle",
-      "company": "Nestlé Ecuador",
-      "title": "Representante de Ventas",
-      "city": "Quito",
-      "publishedAt": "2026-12-07",
-      "url": "https://jobdetails.nestle.com/job/Quito-Representante-de-Ventas-17-03-4574/1463956733/",
       "isIT": false,
       "firstSeen": "2026-12-08"
     },
@@ -5709,6 +5654,18 @@
       "closedOn": "2026-12-18"
     },
     {
+      "id": "nestle-1466901733",
+      "source": "nestle",
+      "company": "Nestlé Ecuador",
+      "title": "Lawyer",
+      "city": "Quito",
+      "publishedAt": "2026-12-16",
+      "url": "https://jobdetails.nestle.com/job/Quito-Lawyer-17-03-4574/1466901733/",
+      "isIT": false,
+      "firstSeen": "2026-12-16",
+      "closedOn": "2026-12-25"
+    },
+    {
       "id": "pronaca-27210",
       "source": "pronaca",
       "company": "Pronaca",
@@ -5947,6 +5904,42 @@
       "isIT": false,
       "firstSeen": "2026-11-13",
       "closedOn": "2026-12-15"
+    },
+    {
+      "id": "nestle-1465616233",
+      "source": "nestle",
+      "company": "Nestlé Ecuador",
+      "title": "Técnico/a Mecánico/a",
+      "city": "Guayaquil",
+      "publishedAt": "2026-12-11",
+      "url": "https://jobdetails.nestle.com/job/Guayaquil-T%C3%A9cnicoa-Mec%C3%A1nicoa-17-03-4574/1465616233/",
+      "isIT": false,
+      "firstSeen": "2026-12-12",
+      "closedOn": "2026-12-25"
+    },
+    {
+      "id": "nestle-1465623233",
+      "source": "nestle",
+      "company": "Nestlé Ecuador",
+      "title": "Supervisor/a de Producción",
+      "city": "Guayaquil",
+      "publishedAt": "2026-12-11",
+      "url": "https://jobdetails.nestle.com/job/Guayaquil-Supervisora-de-Producci%C3%B3n-17-03-4574/1465623233/",
+      "isIT": false,
+      "firstSeen": "2026-12-12",
+      "closedOn": "2026-12-25"
+    },
+    {
+      "id": "nestle-1465621633",
+      "source": "nestle",
+      "company": "Nestlé Ecuador",
+      "title": "Técnico/a Eléctrico/a",
+      "city": "Guayaquil",
+      "publishedAt": "2026-12-11",
+      "url": "https://jobdetails.nestle.com/job/Guayaquil-T%C3%A9cnicoa-El%C3%A9ctricoa-17-03-4574/1465621633/",
+      "isIT": false,
+      "firstSeen": "2026-12-12",
+      "closedOn": "2026-12-25"
     },
     {
       "id": "arca-1435623200",
@@ -6223,6 +6216,18 @@
       "isIT": false,
       "firstSeen": "2026-12-08",
       "closedOn": "2026-12-09"
+    },
+    {
+      "id": "nestle-1463956733",
+      "source": "nestle",
+      "company": "Nestlé Ecuador",
+      "title": "Representante de Ventas",
+      "city": "Quito",
+      "publishedAt": "2026-12-07",
+      "url": "https://jobdetails.nestle.com/job/Quito-Representante-de-Ventas-17-03-4574/1463956733/",
+      "isIT": false,
+      "firstSeen": "2026-12-08",
+      "closedOn": "2026-12-25"
     },
     {
       "id": "arca-1456304000",

@@ -1045,30 +1045,6 @@
       "firstSeen": "2026-12-04"
     },
     {
-      "id": "pichincha-1335559362",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "ARQUITECTO CIBERSEGURIDAD IA - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-12-04",
-      "url": "https://vacantes.pichincha.com/job/QUITO-ARQUITECTO-CIBERSEGURIDAD-IA-QUITO-QUIT-ARQUITECTU/1335559362/",
-      "isIT": true,
-      "firstSeen": "2026-12-03"
-    },
-    {
-      "id": "pichincha-1337799462",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "OFICIAL COMERCIAL Y SERVICIOS AGENCIA VIRTUAL - GUAYAQUIL",
-      "province": "GUAYAS",
-      "city": "GUAYAQUIL",
-      "publishedAt": "2026-12-04",
-      "url": "https://vacantes.pichincha.com/job/GUAYAQUIL-OFICIAL-COMERCIAL-Y-SERVICIOS-AGENCIA-VIRTUAL-GUAYAQUIL-GUAY-OFICINA-VI/1337799462/",
-      "isIT": false,
-      "firstSeen": "2026-10-28"
-    },
-    {
       "id": "pichincha-1337984062",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -1626,30 +1602,6 @@
       "url": "https://coop23dejulio.hiringroom.com/jobs/get_vacancy/6aeb50207d6ea4b36e82bc22",
       "isIT": false,
       "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "pichincha-1338632562",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "LIDER AUDIENCIAS Y MEDIOS - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-28",
-      "url": "https://vacantes.pichincha.com/job/QUITO-LIDER-AUDIENCIAS-Y-MEDIOS-QUITO-QUIT-CELULA-ADT/1338632562/",
-      "isIT": false,
-      "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "pichincha-1336095562",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "ASISTENTE GESTION OPERATIVA Y ADMINISTRATIVA - DISCAPACIDAD (QUITO)",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-28",
-      "url": "https://vacantes.pichincha.com/job/QUITO-ASISTENTE-GESTION-OPERATIVA-Y-ADMINISTRATIVA-DISCAPACIDAD-%28QUITO%29-QUIT-SERVICIO-A/1336095562/",
-      "isIT": false,
-      "firstSeen": "2026-11-27"
     },
     {
       "id": "pichincha-1337081062",
@@ -2778,6 +2730,32 @@
       "closedOn": "2026-12-09"
     },
     {
+      "id": "pichincha-1335559362",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ARQUITECTO CIBERSEGURIDAD IA - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-04",
+      "url": "https://vacantes.pichincha.com/job/QUITO-ARQUITECTO-CIBERSEGURIDAD-IA-QUITO-QUIT-ARQUITECTU/1335559362/",
+      "isIT": true,
+      "firstSeen": "2026-12-03",
+      "closedOn": "2026-12-25"
+    },
+    {
+      "id": "pichincha-1337799462",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL COMERCIAL Y SERVICIOS AGENCIA VIRTUAL - GUAYAQUIL",
+      "province": "GUAYAS",
+      "city": "GUAYAQUIL",
+      "publishedAt": "2026-12-04",
+      "url": "https://vacantes.pichincha.com/job/GUAYAQUIL-OFICIAL-COMERCIAL-Y-SERVICIOS-AGENCIA-VIRTUAL-GUAYAQUIL-GUAY-OFICINA-VI/1337799462/",
+      "isIT": false,
+      "firstSeen": "2026-10-28",
+      "closedOn": "2026-12-25"
+    },
+    {
       "id": "pichincha-1338020062",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -3023,6 +3001,32 @@
       "isIT": false,
       "firstSeen": "2026-12-01",
       "closedOn": "2026-12-01"
+    },
+    {
+      "id": "pichincha-1338632562",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "LIDER AUDIENCIAS Y MEDIOS - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-28",
+      "url": "https://vacantes.pichincha.com/job/QUITO-LIDER-AUDIENCIAS-Y-MEDIOS-QUITO-QUIT-CELULA-ADT/1338632562/",
+      "isIT": false,
+      "firstSeen": "2026-11-28",
+      "closedOn": "2026-12-25"
+    },
+    {
+      "id": "pichincha-1336095562",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ASISTENTE GESTION OPERATIVA Y ADMINISTRATIVA - DISCAPACIDAD (QUITO)",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-11-28",
+      "url": "https://vacantes.pichincha.com/job/QUITO-ASISTENTE-GESTION-OPERATIVA-Y-ADMINISTRATIVA-DISCAPACIDAD-%28QUITO%29-QUIT-SERVICIO-A/1336095562/",
+      "isIT": false,
+      "firstSeen": "2026-11-27",
+      "closedOn": "2026-12-25"
     },
     {
       "id": "bolivariano-6aceae670645bcdce7aa1c88",
