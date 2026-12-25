@@ -2,6 +2,28 @@
   "collectedSince": "2026-10-22",
   "jobs": [
     {
+      "id": "netlife-asesor-de-operación-y-experiencia-cuenca-cuenca",
+      "source": "netlife",
+      "company": "Netlife",
+      "title": "ASESOR DE OPERACIÓN Y EXPERIENCIA - CUENCA",
+      "city": "Cuenca",
+      "publishedAt": null,
+      "url": "https://talentroom.ec/talent-public/portal/netlife/external/vacantes",
+      "isIT": false,
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "id": "netlife-pasante-de-experiencia-y-atencion-al-cliente-riobamba-riobamba",
+      "source": "netlife",
+      "company": "Netlife",
+      "title": "Pasante de Experiencia y Atencion al Cliente Riobamba",
+      "city": "Riobamba",
+      "publishedAt": null,
+      "url": "https://talentroom.ec/talent-public/portal/netlife/external/vacantes",
+      "isIT": false,
+      "firstSeen": "2026-12-25"
+    },
+    {
       "id": "arca-1434465500",
       "source": "arca",
       "company": "Arca Continental",
