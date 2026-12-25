@@ -16,8 +16,8 @@
       "ok": true
     },
     "CNT": {
-      "lastRun": "2026-12-22",
-      "lastSuccess": "2026-12-22",
+      "lastRun": "2026-12-25",
+      "lastSuccess": "2026-12-25",
       "ok": true
     },
     "Concursos": {
@@ -31,8 +31,8 @@
       "ok": true
     },
     "Educa-Empleo": {
-      "lastRun": "2026-12-22",
-      "lastSuccess": "2026-12-22",
+      "lastRun": "2026-12-25",
+      "lastSuccess": "2026-12-25",
       "ok": true
     },
     "El-Rosado": {
@@ -87,10 +87,6 @@
     }
   },
   "failing": {
-    "Netlife": {
-      "since": "2026-12-22",
-      "runs": 1
-    },
     "Tiendas Tuti": {
       "since": "2026-12-24",
       "runs": 2
