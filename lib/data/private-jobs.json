@@ -2,6 +2,17 @@
   "collectedSince": "2026-10-22",
   "jobs": [
     {
+      "id": "arca-1454143700",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "VENDEDOR | CEDI VALLE",
+      "city": null,
+      "publishedAt": "2026-12-26",
+      "url": "https://careers.arcacontal.com/job/PIC-Quito-VENDEDOR-CEDI-VALLE-Dip-Quit/1454143700/",
+      "isIT": false,
+      "firstSeen": "2026-11-27"
+    },
+    {
       "id": "netlife-asesor-de-operación-y-experiencia-cuenca-cuenca",
       "source": "netlife",
       "company": "Netlife",
@@ -77,17 +88,6 @@
       "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-CHOFER-DE-TRAILER-CEDI-GUAYAQUIL-Dip-Guay/1444380700/",
       "isIT": false,
       "firstSeen": "2026-10-28"
-    },
-    {
-      "id": "arca-1453747000",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "PREVENDEDOR | CEDI LATACUNGA",
-      "city": null,
-      "publishedAt": "2026-12-24",
-      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-CEDI-LATACUNGA/1453747000/",
-      "isIT": false,
-      "firstSeen": "2026-11-25"
     },
     {
       "id": "arca-1444179700",
@@ -1377,17 +1377,6 @@
       "firstSeen": "2026-12-01"
     },
     {
-      "id": "arca-1455017400",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "PREVENDEDOR ASESOR UNIVERSAL | GUAYAQUIL SUR",
-      "city": null,
-      "publishedAt": "2026-12-01",
-      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-ASESOR-UNIVERSAL-GUAYAQUIL-SUR/1455017400/",
-      "isIT": false,
-      "firstSeen": "2026-12-02"
-    },
-    {
       "id": "pronaca-27208",
       "source": "pronaca",
       "company": "Pronaca",
@@ -1461,17 +1450,6 @@
       "city": null,
       "publishedAt": null,
       "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27192",
-      "isIT": false,
-      "firstSeen": "2026-11-27"
-    },
-    {
-      "id": "arca-1454143700",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "VENDEDOR | CEDI VALLE",
-      "city": null,
-      "publishedAt": "2026-11-27",
-      "url": "https://careers.arcacontal.com/job/PIC-Quito-VENDEDOR-CEDI-VALLE-Dip-Quit/1454143700/",
       "isIT": false,
       "firstSeen": "2026-11-27"
     },
@@ -5582,6 +5560,18 @@
       "firstSeen": "2026-11-02"
     },
     {
+      "id": "arca-1453747000",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "PREVENDEDOR | CEDI LATACUNGA",
+      "city": null,
+      "publishedAt": "2026-12-24",
+      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-CEDI-LATACUNGA/1453747000/",
+      "isIT": false,
+      "firstSeen": "2026-11-25",
+      "closedOn": "2026-12-26"
+    },
+    {
       "id": "arca-1460784200",
       "source": "arca",
       "company": "Arca Continental",
@@ -6744,6 +6734,18 @@
       "isIT": false,
       "firstSeen": "2026-12-03",
       "closedOn": "2026-12-04"
+    },
+    {
+      "id": "arca-1455017400",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "PREVENDEDOR ASESOR UNIVERSAL | GUAYAQUIL SUR",
+      "city": null,
+      "publishedAt": "2026-12-01",
+      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-ASESOR-UNIVERSAL-GUAYAQUIL-SUR/1455017400/",
+      "isIT": false,
+      "firstSeen": "2026-12-02",
+      "closedOn": "2026-12-26"
     },
     {
       "id": "nestle-1462355233",

@@ -741,18 +741,6 @@
       "firstSeen": "2026-12-15"
     },
     {
-      "id": "pichincha-1335371762",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "JEFE SISTEMAS SEGURIDAD IOTS - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-12-12",
-      "url": "https://vacantes.pichincha.com/job/QUITO-JEFE-SISTEMAS-SEGURIDAD-IOTS-QUITO-QUIT-SEGURIDAD/1335371762/",
-      "isIT": true,
-      "firstSeen": "2026-12-12"
-    },
-    {
       "id": "pagueya-6b1c745b8622bf00b2d1e966",
       "source": "pagueya",
       "institution": "Pague Ya (Grupo Pichincha)",
@@ -773,30 +761,6 @@
       "url": "https://bancobolivariano.hiringroom.com/jobs/get_vacancy/6b1ab9562bcd372699780cb2",
       "isIT": false,
       "firstSeen": "2026-12-11"
-    },
-    {
-      "id": "pichincha-1338989762",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "OFICIAL NEGOCIOS REMEDIAL - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-12-11",
-      "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-NEGOCIOS-REMEDIAL-QUITO-QUIT-CREDITO-RE/1338989762/",
-      "isIT": false,
-      "firstSeen": "2026-12-12"
-    },
-    {
-      "id": "pichincha-1338988562",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "ADMINISTRADOR COMERCIAL - AG. RIOBAMBA",
-      "province": "CHIMBORAZO",
-      "city": "RIOBAMBA",
-      "publishedAt": "2026-12-11",
-      "url": "https://vacantes.pichincha.com/job/RIOBAMBA-ADMINISTRADOR-COMERCIAL-AG_-RIOBAMBA-RIOB-ZONA-SUR-O/1338988562/",
-      "isIT": false,
-      "firstSeen": "2026-12-12"
     },
     {
       "id": "pichincha-1337359262",
@@ -958,18 +922,6 @@
       "city": "QUITO",
       "publishedAt": "2026-12-04",
       "url": "https://vacantes.pichincha.com/job/QUITO-COORDINADOR-SERVICIOS-OPERATIVOS-QUIT-CONTROL-OP/1338804162/",
-      "isIT": false,
-      "firstSeen": "2026-12-04"
-    },
-    {
-      "id": "pichincha-1338816262",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "INGENIERO CALIDAD - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-12-04",
-      "url": "https://vacantes.pichincha.com/job/QUITO-INGENIERO-CALIDAD-QUITO-QUIT-CALIDAD-TI/1338816262/",
       "isIT": false,
       "firstSeen": "2026-12-04"
     },
@@ -2477,6 +2429,19 @@
       "closedOn": "2026-12-17"
     },
     {
+      "id": "pichincha-1335371762",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "JEFE SISTEMAS SEGURIDAD IOTS - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-12",
+      "url": "https://vacantes.pichincha.com/job/QUITO-JEFE-SISTEMAS-SEGURIDAD-IOTS-QUITO-QUIT-SEGURIDAD/1335371762/",
+      "isIT": true,
+      "firstSeen": "2026-12-12",
+      "closedOn": "2026-12-26"
+    },
+    {
       "id": "pichincha-1337185762",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -2500,6 +2465,32 @@
       "isIT": false,
       "firstSeen": "2026-12-12",
       "closedOn": "2026-12-16"
+    },
+    {
+      "id": "pichincha-1338989762",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL NEGOCIOS REMEDIAL - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-11",
+      "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-NEGOCIOS-REMEDIAL-QUITO-QUIT-CREDITO-RE/1338989762/",
+      "isIT": false,
+      "firstSeen": "2026-12-12",
+      "closedOn": "2026-12-26"
+    },
+    {
+      "id": "pichincha-1338988562",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ADMINISTRADOR COMERCIAL - AG. RIOBAMBA",
+      "province": "CHIMBORAZO",
+      "city": "RIOBAMBA",
+      "publishedAt": "2026-12-11",
+      "url": "https://vacantes.pichincha.com/job/RIOBAMBA-ADMINISTRADOR-COMERCIAL-AG_-RIOBAMBA-RIOB-ZONA-SUR-O/1338988562/",
+      "isIT": false,
+      "firstSeen": "2026-12-12",
+      "closedOn": "2026-12-26"
     },
     {
       "id": "bancoguayaquil-3418",
@@ -2734,6 +2725,19 @@
       "isIT": false,
       "firstSeen": "2026-12-05",
       "closedOn": "2026-12-09"
+    },
+    {
+      "id": "pichincha-1338816262",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "INGENIERO CALIDAD - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-04",
+      "url": "https://vacantes.pichincha.com/job/QUITO-INGENIERO-CALIDAD-QUITO-QUIT-CALIDAD-TI/1338816262/",
+      "isIT": false,
+      "firstSeen": "2026-12-04",
+      "closedOn": "2026-12-26"
     },
     {
       "id": "pichincha-1335559362",
