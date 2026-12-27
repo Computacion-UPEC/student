@@ -2,6 +2,17 @@
   "collectedSince": "2026-10-22",
   "jobs": [
     {
+      "id": "arca-1435618500",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "ENTRENADOR COMERCIAL | CEDI PORTOVIEJO",
+      "city": null,
+      "publishedAt": "2026-12-27",
+      "url": "https://careers.arcacontal.com/job/ENTRENADOR-COMERCIAL-CEDI-PORTOVIEJO/1435618500/",
+      "isIT": false,
+      "firstSeen": "2026-10-22"
+    },
+    {
       "id": "arca-1454143700",
       "source": "arca",
       "company": "Arca Continental",
@@ -1419,17 +1430,6 @@
       "url": "https://careers.arcacontal.com/job/PIC-Quito-Coordinador-Equipo-de-Frio-%289870%29-1/1454505200/",
       "isIT": false,
       "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "arca-1435618500",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "ENTRENADOR COMERCIAL | CEDI PORTOVIEJO",
-      "city": null,
-      "publishedAt": "2026-11-28",
-      "url": "https://careers.arcacontal.com/job/ENTRENADOR-COMERCIAL-CEDI-PORTOVIEJO/1435618500/",
-      "isIT": false,
-      "firstSeen": "2026-10-22"
     },
     {
       "id": "gpf-6a8606ad48663582dbb8a621",

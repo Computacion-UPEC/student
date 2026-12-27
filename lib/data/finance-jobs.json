@@ -2,16 +2,16 @@
   "collectedSince": "2026-10-16",
   "jobs": [
     {
-      "id": "pichincha-1338605662",
+      "id": "pichincha-1337081062",
       "source": "pichincha",
       "institution": "Banco Pichincha",
-      "title": "ARQUITECTO CIBERSEGURIDAD - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-12-26",
-      "url": "https://vacantes.pichincha.com/job/QUITO-ARQUITECTO-CIBERSEGURIDAD-QUITO-QUIT-ARQUITECTU/1338605662/",
-      "isIT": true,
-      "firstSeen": "2026-11-27"
+      "title": "PASANTE OPERACIONES DE TALENTO HUMANO - CUENCA",
+      "province": "AZUAY",
+      "city": "CUENCA",
+      "publishedAt": "2026-12-27",
+      "url": "https://vacantes.pichincha.com/job/CUENCA-PASANTE-OPERACIONES-DE-TALENTO-HUMANO-CUENCA-CUEN-SERVICIOS/1337081062/",
+      "isIT": false,
+      "firstSeen": "2026-10-16"
     },
     {
       "id": "pichincha-1338549662",
@@ -105,18 +105,6 @@
       "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3446",
       "isIT": false,
       "firstSeen": "2026-12-23"
-    },
-    {
-      "id": "pichincha-1338003562",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "OFICIAL COMERCIAL Y SERVICIOS - LATACUNGA",
-      "province": "COTOPAXI",
-      "city": "PUJILI",
-      "publishedAt": "2026-12-22",
-      "url": "https://vacantes.pichincha.com/job/PUJILI-OFICIAL-COMERCIAL-Y-SERVICIOS-LATACUNGA-LATA-ZONA-NOROR/1338003562/",
-      "isIT": false,
-      "firstSeen": "2026-11-05"
     },
     {
       "id": "bgr-6b29efda437bbd749eeef083",
@@ -495,28 +483,6 @@
       "url": "https://vacantes.pichincha.com/job/QUITO-ESPECIALISTA-REQUERIMIENTOS-ORGANISMOS-DE-CONTROL-QUIT-SERVICIO-A/1336821262/",
       "isIT": false,
       "firstSeen": "2026-11-13"
-    },
-    {
-      "id": "sanfra-6b219867bd2959fd3f3dc6d6",
-      "source": "sanfra",
-      "institution": "Cooperativa San Francisco",
-      "title": "GESTOR DE NEGOCIOS - AGENCIA LORETO",
-      "city": "Tena",
-      "publishedAt": null,
-      "url": "https://coacsanfra.hiringroom.com/jobs/get_vacancy/6b219867bd2959fd3f3dc6d6",
-      "isIT": false,
-      "firstSeen": "2026-12-16"
-    },
-    {
-      "id": "sanfra-6b2198165d229fb842735613",
-      "source": "sanfra",
-      "institution": "Cooperativa San Francisco",
-      "title": "GESTOR DE NEGOCIOS - AGENCIA PELILEO",
-      "city": "Pelileo",
-      "publishedAt": null,
-      "url": "https://coacsanfra.hiringroom.com/jobs/get_vacancy/6b2198165d229fb842735613",
-      "isIT": false,
-      "firstSeen": "2026-12-16"
     },
     {
       "id": "pichincha-1339112062",
@@ -1496,18 +1462,6 @@
       "firstSeen": "2026-11-28"
     },
     {
-      "id": "pichincha-1337081062",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "PASANTE OPERACIONES DE TALENTO HUMANO - CUENCA",
-      "province": "AZUAY",
-      "city": "CUENCA",
-      "publishedAt": "2026-11-28",
-      "url": "https://vacantes.pichincha.com/job/CUENCA-PASANTE-OPERACIONES-DE-TALENTO-HUMANO-CUENCA-CUEN-SERVICIOS/1337081062/",
-      "isIT": false,
-      "firstSeen": "2026-10-16"
-    },
-    {
       "id": "bce-6ac82cf60d32b3dd4834c7a7",
       "source": "bce",
       "institution": "Banco Central del Ecuador",
@@ -1517,17 +1471,6 @@
       "url": "https://bancocentraldelecuador.hiringroom.com/jobs/get_vacancy/6ac82cf60d32b3dd4834c7a7",
       "isIT": false,
       "firstSeen": "2026-11-26"
-    },
-    {
-      "id": "sanfra-6b0715e6e5ab9eee9e95731b",
-      "source": "sanfra",
-      "institution": "Cooperativa San Francisco",
-      "title": "GESTOR DE NEGOCIOS - AGENCIA RIOBAMBA",
-      "city": "Riobamba",
-      "publishedAt": null,
-      "url": "https://coacsanfra.hiringroom.com/jobs/get_vacancy/6b0715e6e5ab9eee9e95731b",
-      "isIT": false,
-      "firstSeen": "2026-11-25"
     },
     {
       "id": "coop29deoctubre-6ad8cea564a5b5c2607416f4",
@@ -2182,6 +2125,19 @@
       "firstSeen": "2026-11-02"
     },
     {
+      "id": "pichincha-1338605662",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ARQUITECTO CIBERSEGURIDAD - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-26",
+      "url": "https://vacantes.pichincha.com/job/QUITO-ARQUITECTO-CIBERSEGURIDAD-QUITO-QUIT-ARQUITECTU/1338605662/",
+      "isIT": true,
+      "firstSeen": "2026-11-27",
+      "closedOn": "2026-12-27"
+    },
+    {
       "id": "pichincha-1338388362",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -2193,6 +2149,19 @@
       "isIT": false,
       "firstSeen": "2026-11-19",
       "closedOn": "2026-12-24"
+    },
+    {
+      "id": "pichincha-1338003562",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL COMERCIAL Y SERVICIOS - LATACUNGA",
+      "province": "COTOPAXI",
+      "city": "PUJILI",
+      "publishedAt": "2026-12-22",
+      "url": "https://vacantes.pichincha.com/job/PUJILI-OFICIAL-COMERCIAL-Y-SERVICIOS-LATACUNGA-LATA-ZONA-NOROR/1338003562/",
+      "isIT": false,
+      "firstSeen": "2026-11-05",
+      "closedOn": "2026-12-27"
     },
     {
       "id": "bancoguayaquil-3436",
@@ -2284,6 +2253,30 @@
       "isIT": true,
       "firstSeen": "2026-12-17",
       "closedOn": "2026-12-23"
+    },
+    {
+      "id": "sanfra-6b219867bd2959fd3f3dc6d6",
+      "source": "sanfra",
+      "institution": "Cooperativa San Francisco",
+      "title": "GESTOR DE NEGOCIOS - AGENCIA LORETO",
+      "city": "Tena",
+      "publishedAt": null,
+      "url": "https://coacsanfra.hiringroom.com/jobs/get_vacancy/6b219867bd2959fd3f3dc6d6",
+      "isIT": false,
+      "firstSeen": "2026-12-16",
+      "closedOn": "2026-12-27"
+    },
+    {
+      "id": "sanfra-6b2198165d229fb842735613",
+      "source": "sanfra",
+      "institution": "Cooperativa San Francisco",
+      "title": "GESTOR DE NEGOCIOS - AGENCIA PELILEO",
+      "city": "Pelileo",
+      "publishedAt": null,
+      "url": "https://coacsanfra.hiringroom.com/jobs/get_vacancy/6b2198165d229fb842735613",
+      "isIT": false,
+      "firstSeen": "2026-12-16",
+      "closedOn": "2026-12-27"
     },
     {
       "id": "pichincha-1339130662",
@@ -3419,6 +3412,18 @@
       "isIT": true,
       "firstSeen": "2026-11-28",
       "closedOn": "2026-12-01"
+    },
+    {
+      "id": "sanfra-6b0715e6e5ab9eee9e95731b",
+      "source": "sanfra",
+      "institution": "Cooperativa San Francisco",
+      "title": "GESTOR DE NEGOCIOS - AGENCIA RIOBAMBA",
+      "city": "Riobamba",
+      "publishedAt": null,
+      "url": "https://coacsanfra.hiringroom.com/jobs/get_vacancy/6b0715e6e5ab9eee9e95731b",
+      "isIT": false,
+      "firstSeen": "2026-11-25",
+      "closedOn": "2026-12-27"
     },
     {
       "id": "pichincha-1335386162",
