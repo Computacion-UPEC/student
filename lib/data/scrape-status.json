@@ -87,10 +87,6 @@
     }
   },
   "failing": {
-    "Netlife": {
-      "since": "2026-12-26",
-      "runs": 1
-    },
     "Tiendas Tuti": {
       "since": "2026-12-24",
       "runs": 6
