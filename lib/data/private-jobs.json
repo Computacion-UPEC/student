@@ -2,6 +2,39 @@
   "collectedSince": "2026-10-22",
   "jobs": [
     {
+      "id": "difare-pasante-de-capacitacion",
+      "source": "difare",
+      "company": "Difare",
+      "title": "PASANTE DE CAPACITACIÓN",
+      "city": "GUAYAQUIL",
+      "publishedAt": null,
+      "url": "https://difare.evaluar.com/trabajo/pasante-de-capacitacion/",
+      "isIT": false,
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "difare-pasante-de-contabilidad",
+      "source": "difare",
+      "company": "Difare",
+      "title": "PASANTE DE CONTABILIDAD",
+      "city": "GUAYAQUIL",
+      "publishedAt": null,
+      "url": "https://difare.evaluar.com/trabajo/pasante-de-contabilidad/",
+      "isIT": false,
+      "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "difare-pasante-de-seguridad-informatica",
+      "source": "difare",
+      "company": "Difare",
+      "title": "PASANTE DE SEGURIDAD INFORMÁTICA",
+      "city": "GUAYAQUIL",
+      "publishedAt": null,
+      "url": "https://difare.evaluar.com/trabajo/pasante-de-seguridad-informatica/",
+      "isIT": true,
+      "firstSeen": "2026-12-28"
+    },
+    {
       "id": "arca-1435618500",
       "source": "arca",
       "company": "Arca Continental",
