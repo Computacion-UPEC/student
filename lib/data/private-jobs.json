@@ -2,6 +2,149 @@
   "collectedSince": "2026-10-22",
   "jobs": [
     {
+      "id": "holcim-1381092057",
+      "source": "holcim",
+      "company": "Holcim Ecuador",
+      "title": "Auxiliar de Bomba - Cuenca",
+      "city": "Cuenca",
+      "publishedAt": null,
+      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Cuenca-Auxiliar-de-Bomba-Cuenca-A-10107/1381092057/",
+      "isIT": false,
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "holcim-1381103157",
+      "source": "holcim",
+      "company": "Holcim Ecuador",
+      "title": "Supervisor/a de mantenimiento automotriz - Planta San Eduardo - Guayaquil",
+      "city": "Guayaquil",
+      "publishedAt": null,
+      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Guayaquil-Supervisora-de-mantenimiento-automotriz-Planta-San-Eduardo-Guayaquil-G-90616/1381103157/",
+      "isIT": false,
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "farmaenlace-1339331662",
+      "source": "farmaenlace",
+      "company": "Farmaenlace",
+      "title": "ANALISTA DE TECNOLOGÍA E INTELIGENCIA DE NEGOCIOS",
+      "city": "Distrito",
+      "publishedAt": null,
+      "url": "https://trabajaconnosotros.farmaenlace.com/job/Distrito-Metropolitano-De-Quit-ANALISTA-DE-TECNOLOG%C3%8DA-E-INTELIGENCIA-DE-NEGOCIOS-PICH/1339331662/",
+      "isIT": true,
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "farmaenlace-1339333262",
+      "source": "farmaenlace",
+      "company": "Farmaenlace",
+      "title": "COORDINADOR LAYOUT COSTA",
+      "city": "Guayaquil",
+      "publishedAt": null,
+      "url": "https://trabajaconnosotros.farmaenlace.com/job/Guayaquil-COORDINADOR-LAYOUT-COSTA-GUAY/1339333262/",
+      "isIT": false,
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "farmaenlace-1339348762",
+      "source": "farmaenlace",
+      "company": "Farmaenlace",
+      "title": "COSMETOLOGA",
+      "city": "Cuenca",
+      "publishedAt": null,
+      "url": "https://trabajaconnosotros.farmaenlace.com/job/Cuenca-COSMETOLOGA/1339348762/",
+      "isIT": false,
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "difare-coordinador-de-trade-marketing-quito",
+      "source": "difare",
+      "company": "Difare",
+      "title": "COORDINADOR DE TRADE MARKETING QUITO",
+      "city": "PICHINCHA",
+      "publishedAt": null,
+      "url": "https://difare.evaluar.com/trabajo/coordinador-de-trade-marketing-quito/",
+      "isIT": false,
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "difare-pasante-de-talento-humano-tthh-3",
+      "source": "difare",
+      "company": "Difare",
+      "title": "PASANTE DE TALENTO HUMANO (TTHH)",
+      "city": "AMBATO",
+      "publishedAt": null,
+      "url": "https://difare.evaluar.com/trabajo/pasante-de-talento-humano-tthh-3/",
+      "isIT": false,
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "difare-pasante-de-talento-humano-tthh-2",
+      "source": "difare",
+      "company": "Difare",
+      "title": "PASANTE DE TALENTO HUMANO (TTHH)",
+      "city": "SANTO DOMINGO",
+      "publishedAt": null,
+      "url": "https://difare.evaluar.com/trabajo/pasante-de-talento-humano-tthh-2/",
+      "isIT": false,
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "difare-pasante-de-diseno-grafico-2",
+      "source": "difare",
+      "company": "Difare",
+      "title": "PASANTE DE DISEÑO GRÁFICO",
+      "city": "PICHINCHA",
+      "publishedAt": null,
+      "url": "https://difare.evaluar.com/trabajo/pasante-de-diseno-grafico-2/",
+      "isIT": false,
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "pronaca-27345",
+      "source": "pronaca",
+      "company": "Pronaca",
+      "title": "GALPONERO GRANJA (AVE) (20003898)",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27345",
+      "isIT": false,
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "pronaca-27347",
+      "source": "pronaca",
+      "company": "Pronaca",
+      "title": "GALPONERO GRANJA (AVE) (20004075)",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27347",
+      "isIT": false,
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "pronaca-27343",
+      "source": "pronaca",
+      "company": "Pronaca",
+      "title": "GALPONERO GRANJA (AVE) (20004200)",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27343",
+      "isIT": false,
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "pronaca-27316",
+      "source": "pronaca",
+      "company": "Pronaca",
+      "title": "ING. PROYECTOS (20000679)",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27316",
+      "isIT": false,
+      "firstSeen": "2026-12-29"
+    },
+    {
       "id": "difare-pasante-de-capacitacion",
       "source": "difare",
       "company": "Difare",
@@ -33,6 +176,39 @@
       "url": "https://difare.evaluar.com/trabajo/pasante-de-seguridad-informatica/",
       "isIT": true,
       "firstSeen": "2026-12-28"
+    },
+    {
+      "id": "arca-1461461200",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "DESARROLLADOR DE CANAL | CEDI NORTE",
+      "city": null,
+      "publishedAt": "2026-12-28",
+      "url": "https://careers.arcacontal.com/job/DESARROLLADOR-DE-CANAL-CEDI-NORTE/1461461200/",
+      "isIT": true,
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "arca-1461463400",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "DIGITADOR | CEDI NORTE",
+      "city": null,
+      "publishedAt": "2026-12-28",
+      "url": "https://careers.arcacontal.com/job/DIGITADOR-CEDI-NORTE/1461463400/",
+      "isIT": false,
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "arca-1461347700",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "COORDINADOR DE CAPITAL HUMANO | CEDI SANTO DOMINGO",
+      "city": null,
+      "publishedAt": "2026-12-28",
+      "url": "https://careers.arcacontal.com/job/PIC-Quito-COORDINADOR-DE-CAPITAL-HUMANO-CEDI-SANTO-DOMINGO-Dip-Quit/1461347700/",
+      "isIT": false,
+      "firstSeen": "2026-12-29"
     },
     {
       "id": "arca-1435618500",
@@ -783,17 +959,6 @@
       "firstSeen": "2026-12-16"
     },
     {
-      "id": "nestle-1466949033",
-      "source": "nestle",
-      "company": "Nestlé Ecuador",
-      "title": "Pasante de Data Analytics",
-      "city": "Guayaquil",
-      "publishedAt": "2026-12-16",
-      "url": "https://jobdetails.nestle.com/job/Guayaquil-Pasante-de-Data-Analytics-17-03-4574/1466949033/",
-      "isIT": true,
-      "firstSeen": "2026-12-16"
-    },
-    {
       "id": "netlife-pasante-de-reclutamiento-y-selección-guayaquil",
       "source": "netlife",
       "company": "Netlife",
@@ -1102,17 +1267,6 @@
       "firstSeen": "2026-12-08"
     },
     {
-      "id": "difare-jefe-de-calidad-y-procesos-medilabor",
-      "source": "difare",
-      "company": "Difare",
-      "title": "Jefe de Calidad y Procesos – Medilabor",
-      "city": "PICHINCHA",
-      "publishedAt": null,
-      "url": "https://difare.evaluar.com/trabajo/jefe-de-calidad-y-procesos-medilabor/",
-      "isIT": false,
-      "firstSeen": "2026-12-08"
-    },
-    {
       "id": "arca-1456437600",
       "source": "arca",
       "company": "Arca Continental",
@@ -1267,17 +1421,6 @@
       "firstSeen": "2026-12-03"
     },
     {
-      "id": "arca-1455629600",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "ESTIBADOR | CEDI PORTOVIEJO",
-      "city": null,
-      "publishedAt": "2026-12-03",
-      "url": "https://careers.arcacontal.com/job/ESTIBADOR-CEDI-PORTOVIEJO/1455629600/",
-      "isIT": false,
-      "firstSeen": "2026-12-03"
-    },
-    {
       "id": "puntonet-8839732",
       "source": "puntonet",
       "company": "PuntoNet",
@@ -1318,6 +1461,17 @@
       "city": null,
       "publishedAt": null,
       "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27243",
+      "isIT": false,
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "pronaca-27246",
+      "source": "pronaca",
+      "company": "Pronaca",
+      "title": "PASANTE (20008950)",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27246",
       "isIT": false,
       "firstSeen": "2026-12-03"
     },
@@ -1450,17 +1604,6 @@
       "city": null,
       "publishedAt": "2026-11-30",
       "url": "https://careers.arcacontal.com/job/PIC-Quito-SUPERVISOR-DE-VENTAS-CEDI-VALLE-Dip-Quit/1454466600/",
-      "isIT": false,
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "arca-1454505200",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "Coordinador Equipo de Frio (9870)",
-      "city": null,
-      "publishedAt": "2026-11-30",
-      "url": "https://careers.arcacontal.com/job/PIC-Quito-Coordinador-Equipo-de-Frio-%289870%29-1/1454505200/",
       "isIT": false,
       "firstSeen": "2026-12-01"
     },
@@ -1663,6 +1806,17 @@
       "firstSeen": "2026-11-24"
     },
     {
+      "id": "difare-pasante-de-talento-humano-3",
+      "source": "difare",
+      "company": "Difare",
+      "title": "PASANTE DE TALENTO HUMANO",
+      "city": "QUITO",
+      "publishedAt": null,
+      "url": "https://difare.evaluar.com/trabajo/pasante-de-talento-humano-3/",
+      "isIT": false,
+      "firstSeen": "2026-11-24"
+    },
+    {
       "id": "puntonet-8785100",
       "source": "puntonet",
       "company": "PuntoNet",
@@ -1694,17 +1848,6 @@
       "url": "https://puntonet.teamtailor.com/jobs/8785092-key-account-manager-quito",
       "isIT": false,
       "firstSeen": "2026-11-24"
-    },
-    {
-      "id": "holcim-1377772957",
-      "source": "holcim",
-      "company": "Holcim Ecuador",
-      "title": "Pasante de Calidad y Producción - Quito Norte",
-      "city": "Quito • Quito",
-      "publishedAt": null,
-      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Quito-Pasante-de-Calidad-y-Producci%C3%B3n-Quito-Norte-P-170138/1377772957/",
-      "isIT": false,
-      "firstSeen": "2026-11-18"
     },
     {
       "id": "novacero-6afc94442aaa3893c8fe0709",
@@ -5677,6 +5820,18 @@
       "closedOn": "2026-12-18"
     },
     {
+      "id": "nestle-1466949033",
+      "source": "nestle",
+      "company": "Nestlé Ecuador",
+      "title": "Pasante de Data Analytics",
+      "city": "Guayaquil",
+      "publishedAt": "2026-12-16",
+      "url": "https://jobdetails.nestle.com/job/Guayaquil-Pasante-de-Data-Analytics-17-03-4574/1466949033/",
+      "isIT": true,
+      "firstSeen": "2026-12-16",
+      "closedOn": "2026-12-29"
+    },
+    {
       "id": "nestle-1466901733",
       "source": "nestle",
       "company": "Nestlé Ecuador",
@@ -6133,6 +6288,18 @@
       "closedOn": "2026-12-16"
     },
     {
+      "id": "difare-jefe-de-calidad-y-procesos-medilabor",
+      "source": "difare",
+      "company": "Difare",
+      "title": "Jefe de Calidad y Procesos – Medilabor",
+      "city": "PICHINCHA",
+      "publishedAt": null,
+      "url": "https://difare.evaluar.com/trabajo/jefe-de-calidad-y-procesos-medilabor/",
+      "isIT": false,
+      "firstSeen": "2026-12-08",
+      "closedOn": "2026-12-29"
+    },
+    {
       "id": "arca-1457019600",
       "source": "arca",
       "company": "Arca Continental",
@@ -6433,6 +6600,18 @@
       "closedOn": "2026-12-04"
     },
     {
+      "id": "arca-1455629600",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "ESTIBADOR | CEDI PORTOVIEJO",
+      "city": null,
+      "publishedAt": "2026-12-03",
+      "url": "https://careers.arcacontal.com/job/ESTIBADOR-CEDI-PORTOVIEJO/1455629600/",
+      "isIT": false,
+      "firstSeen": "2026-12-03",
+      "closedOn": "2026-12-29"
+    },
+    {
       "id": "arca-1455557500",
       "source": "arca",
       "company": "Arca Continental",
@@ -6491,18 +6670,6 @@
       "isIT": false,
       "firstSeen": "2026-12-03",
       "closedOn": "2026-12-19"
-    },
-    {
-      "id": "pronaca-27246",
-      "source": "pronaca",
-      "company": "Pronaca",
-      "title": "PASANTE (20008950)",
-      "city": null,
-      "publishedAt": null,
-      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27246",
-      "isIT": false,
-      "firstSeen": "2026-12-03",
-      "closedOn": "2026-12-16"
     },
     {
       "id": "arca-1455761300",
@@ -6863,6 +7030,18 @@
       "isIT": false,
       "firstSeen": "2026-12-02",
       "closedOn": "2026-12-03"
+    },
+    {
+      "id": "arca-1454505200",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "Coordinador Equipo de Frio (9870)",
+      "city": null,
+      "publishedAt": "2026-11-30",
+      "url": "https://careers.arcacontal.com/job/PIC-Quito-Coordinador-Equipo-de-Frio-%289870%29-1/1454505200/",
+      "isIT": false,
+      "firstSeen": "2026-12-01",
+      "closedOn": "2026-12-29"
     },
     {
       "id": "arca-1454530900",
@@ -7501,18 +7680,6 @@
       "closedOn": "2026-12-15"
     },
     {
-      "id": "difare-pasante-de-talento-humano-3",
-      "source": "difare",
-      "company": "Difare",
-      "title": "PASANTE DE TALENTO HUMANO",
-      "city": "QUITO",
-      "publishedAt": null,
-      "url": "https://difare.evaluar.com/trabajo/pasante-de-talento-humano-3/",
-      "isIT": false,
-      "firstSeen": "2026-11-24",
-      "closedOn": "2026-12-15"
-    },
-    {
       "id": "arca-1453447300",
       "source": "arca",
       "company": "Arca Continental",
@@ -7895,6 +8062,18 @@
       "isIT": false,
       "firstSeen": "2026-11-19",
       "closedOn": "2026-11-20"
+    },
+    {
+      "id": "holcim-1377772957",
+      "source": "holcim",
+      "company": "Holcim Ecuador",
+      "title": "Pasante de Calidad y Producción - Quito Norte",
+      "city": "Quito • Quito",
+      "publishedAt": null,
+      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Quito-Pasante-de-Calidad-y-Producci%C3%B3n-Quito-Norte-P-170138/1377772957/",
+      "isIT": false,
+      "firstSeen": "2026-11-18",
+      "closedOn": "2026-12-29"
     },
     {
       "id": "arca-1451819300",

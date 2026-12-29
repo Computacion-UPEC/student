@@ -2,6 +2,14 @@
   "source": "https://www.celec.gob.ec",
   "calls": [
     {
+      "unit": "CELEC EP Matriz",
+      "role": "Especialista Jurídico/ Especialista Administrativo 4",
+      "eligibility": "No aplica",
+      "publishedAt": "2026-12-28",
+      "closesAt": "2026-12-29",
+      "url": "https://www.celec.gob.ec/wp-content/uploads/2026/12/Convocatoria-28-de-diciembre-de-2026-155.pdf"
+    },
+    {
       "unit": "Termogas Machala",
       "role": "ESPECIALISTA DE PROGRAMACIÓN Y CONTROL",
       "eligibility": "No aplica",
@@ -18,20 +26,12 @@
       "url": "https://www.celec.gob.ec/termogasmachala/wp-content/uploads/2026/12/M15.P01.S02-F03-Convocatoria-para-vinculacion-de-talento-humano-4.pdf"
     },
     {
-      "unit": "CELEC EP Matriz",
-      "role": "Asistente Administrativo / Asistente Administrativo 7",
+      "unit": "Termogas Machala",
+      "role": "ESPECIALISTA DE CONTABILIDAD",
       "eligibility": "No aplica",
       "publishedAt": "2026-12-23",
-      "closesAt": "2026-12-24",
-      "url": "https://www.celec.gob.ec/wp-content/uploads/2026/12/Convocatoria-23-de-diciembre-de-2026-154.pdf"
-    },
-    {
-      "unit": "CELEC EP Matriz",
-      "role": "Asistente Administrativo / Asistente Administrativo 7",
-      "eligibility": "No aplica",
-      "publishedAt": "2026-12-23",
-      "closesAt": "2026-12-24",
-      "url": "https://www.celec.gob.ec/wp-content/uploads/2026/12/Convocatoria-23-de-diciembre-de-2026.pdf"
+      "closesAt": "2026-12-29",
+      "url": "https://www.celec.gob.ec/termogasmachala/wp-content/uploads/2026/12/M15.P01.S02-F03-Convocatoria-para-vinculacion-de-talento-humano-ESPECIALISTA-DE-CONTABILIDAD.pdf"
     },
     {
       "unit": "Termopichincha",
@@ -48,6 +48,22 @@
       "publishedAt": "2026-12-23",
       "closesAt": "2026-12-23",
       "url": "https://www.celec.gob.ec/termopichincha/uncategorized/convocatoria-para-el-proceso-de-seleccion-jefe-de-central-termica-jefe-3/"
+    },
+    {
+      "unit": "CELEC EP Matriz",
+      "role": "Asistente Administrativo / Asistente Administrativo 7",
+      "eligibility": "No aplica",
+      "publishedAt": "2026-12-23",
+      "closesAt": "2026-12-24",
+      "url": "https://www.celec.gob.ec/wp-content/uploads/2026/12/Convocatoria-23-de-diciembre-de-2026-154.pdf"
+    },
+    {
+      "unit": "CELEC EP Matriz",
+      "role": "Asistente Administrativo / Asistente Administrativo 7",
+      "eligibility": "No aplica",
+      "publishedAt": "2026-12-23",
+      "closesAt": "2026-12-24",
+      "url": "https://www.celec.gob.ec/wp-content/uploads/2026/12/Convocatoria-23-de-diciembre-de-2026.pdf"
     },
     {
       "unit": "Coca Codo Sinclair",

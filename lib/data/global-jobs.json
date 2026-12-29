@@ -679,17 +679,6 @@
       "firstSeen": "2026-11-05"
     },
     {
-      "id": "greenhouse-affirm-8032175003",
-      "company": "Affirm",
-      "title": "Software Engineer II, Full Stack (Card Acquisition)",
-      "location": "Remote Canada",
-      "route": "patrocinio",
-      "canadaLmia": 5,
-      "publishedAt": "2026-10-15",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8032175003",
-      "firstSeen": "2026-11-05"
-    },
-    {
       "id": "ashby-supabase-73ddf93b-fe0c-455d-ba27-cdde0d3fb94f",
       "company": "Supabase",
       "title": "FinOps Data Engineer",
@@ -923,17 +912,6 @@
       "canadaLmia": 5,
       "publishedAt": "2026-08-14",
       "url": "https://job-boards.greenhouse.io/affirm/jobs/7829429003",
-      "firstSeen": "2026-11-05"
-    },
-    {
-      "id": "greenhouse-stripe-8120494",
-      "company": "Stripe",
-      "title": "Staff Software Engineer, Risk Engineering",
-      "location": "Toronto",
-      "route": "patrocinio",
-      "canadaLmia": 17,
-      "publishedAt": "2026-08-11",
-      "url": "https://stripe.com/jobs/search?gh_jid=8120494",
       "firstSeen": "2026-11-05"
     },
     {
@@ -2245,6 +2223,18 @@
       "closedOn": "2026-12-16"
     },
     {
+      "id": "greenhouse-affirm-8032175003",
+      "company": "Affirm",
+      "title": "Software Engineer II, Full Stack (Card Acquisition)",
+      "location": "Remote Canada",
+      "route": "patrocinio",
+      "canadaLmia": 5,
+      "publishedAt": "2026-10-15",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8032175003",
+      "firstSeen": "2026-11-05",
+      "closedOn": "2026-12-29"
+    },
+    {
       "id": "greenhouse-affirm-8017342003",
       "company": "Affirm",
       "title": "Software Engineer I, Fullstack (Search)",
@@ -2597,6 +2587,18 @@
       "url": "https://job-boards.greenhouse.io/affirm/jobs/7819451003",
       "firstSeen": "2026-11-05",
       "closedOn": "2026-11-19"
+    },
+    {
+      "id": "greenhouse-stripe-8120494",
+      "company": "Stripe",
+      "title": "Staff Software Engineer, Risk Engineering",
+      "location": "Toronto",
+      "route": "patrocinio",
+      "canadaLmia": 17,
+      "publishedAt": "2026-08-11",
+      "url": "https://stripe.com/jobs/search?gh_jid=8120494",
+      "firstSeen": "2026-11-05",
+      "closedOn": "2026-12-29"
     },
     {
       "id": "greenhouse-stripe-8113100",

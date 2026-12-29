@@ -2,6 +2,100 @@
   "collectedSince": "2026-10-16",
   "jobs": [
     {
+      "id": "pichincha-1338656862",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ESPECIALISTA MONITOREO RECLAMOS Y REQUERIMIENTOS",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-29",
+      "url": "https://vacantes.pichincha.com/job/QUITO-ESPECIALISTA-MONITOREO-RECLAMOS-Y-REQUERIMIENTOS-QUIT-SERVICIO-A/1338656862/",
+      "isIT": false,
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "sanfra-6b2af4ad9ec88f88713ba4cf",
+      "source": "sanfra",
+      "institution": "Cooperativa San Francisco",
+      "title": "ASISTENTE DE PROCESOS - OFICINA MATRIZ",
+      "city": "Ambato",
+      "publishedAt": null,
+      "url": "https://coacsanfra.hiringroom.com/jobs/get_vacancy/6b2af4ad9ec88f88713ba4cf",
+      "isIT": false,
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "bolivariano-6b32d4289c9622b14ff19f64",
+      "source": "bolivariano",
+      "institution": "Banco Bolivariano",
+      "title": "Asesor Comercial (Quito)",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://bancobolivariano.hiringroom.com/jobs/get_vacancy/6b32d4289c9622b14ff19f64",
+      "isIT": false,
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "pichincha-1339332162",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OPERADOR CENTRO MONITOREO SEGURIDAD - GUAYAQUIL",
+      "province": "GUAYAS",
+      "city": "GUAYAQUIL",
+      "publishedAt": "2026-12-28",
+      "url": "https://vacantes.pichincha.com/job/GUAYAQUIL-OPERADOR-CENTRO-MONITOREO-SEGURIDAD-GUAYAQUIL-GUAY-SEGURIDAD/1339332162/",
+      "isIT": false,
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "pichincha-1339334262",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "EXPERTO GESTION VULNERABILIDADES - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-28",
+      "url": "https://vacantes.pichincha.com/job/QUITO-EXPERTO-GESTION-VULNERABILIDADES-QUITO-QUIT-CIBER-DEFE/1339334262/",
+      "isIT": false,
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "pichincha-1339338562",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "PASANTE (OPERACIONES CIBERSEGURIDAD) - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-28",
+      "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-%28OPERACIONES-CIBERSEGURIDAD%29-QUITO-QUIT-GESTION-DE/1339338562/",
+      "isIT": true,
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "pichincha-1339346862",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "PASANTE (SEGURIDAD FISICA Y ESTRATEGICA) - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-28",
+      "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-%28SEGURIDAD-FISICA-Y-ESTRATEGICA%29-QUITO-QUIT-SEGURIDAD/1339346862/",
+      "isIT": false,
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "pichincha-1339353162",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "PASANTE INFRAESTRUCTURA TI - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-28",
+      "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-INFRAESTRUCTURA-TI-QUITO-QUIT-INFRAESTRU/1339353162/",
+      "isIT": true,
+      "firstSeen": "2026-12-29"
+    },
+    {
       "id": "pichincha-1337081062",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -213,18 +307,6 @@
       "firstSeen": "2026-12-22"
     },
     {
-      "id": "pichincha-1339234562",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "PASANTE - GERENCIA IA",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-12-21",
-      "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-GERENCIA-IA-QUIT-INTELIGENC/1339234562/",
-      "isIT": true,
-      "firstSeen": "2026-12-22"
-    },
-    {
       "id": "bancoguayaquil-3431",
       "source": "bancoguayaquil",
       "institution": "Banco Guayaquil",
@@ -367,16 +449,28 @@
       "firstSeen": "2026-12-19"
     },
     {
-      "id": "pichincha-1338363562",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "PASANTE - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-12-17",
-      "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-QUITO-QUIT-SERVICIOS/1338363562/",
+      "id": "bancoguayaquil-3436",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-MATRIZ  - EDIFICIO PRINCIPAL-LEGAL-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-18",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3436",
       "isIT": false,
-      "firstSeen": "2026-11-19"
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "bancoguayaquil-3442",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-SUCURSAL CUENCA-LEGAL-BG",
+      "city": null,
+      "province": "Azuay",
+      "publishedAt": "2026-12-18",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3442",
+      "isIT": false,
+      "firstSeen": "2026-12-19"
     },
     {
       "id": "sanfra-6b23104406c6c144d7d43cf7",
@@ -1065,18 +1159,6 @@
       "firstSeen": "2026-12-01"
     },
     {
-      "id": "pichincha-1338656862",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "ESPECIALISTA MONITOREO RECLAMOS Y REQUERIMIENTOS",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-30",
-      "url": "https://vacantes.pichincha.com/job/QUITO-ESPECIALISTA-MONITOREO-RECLAMOS-Y-REQUERIMIENTOS-QUIT-SERVICIO-A/1338656862/",
-      "isIT": false,
-      "firstSeen": "2026-12-01"
-    },
-    {
       "id": "cacpe-pastaza-6a19acc40f0971675de3b434",
       "source": "cacpe-pastaza",
       "institution": "CACPE Pastaza",
@@ -1528,17 +1610,6 @@
       "firstSeen": "2026-11-20"
     },
     {
-      "id": "sanfra-6afb1605e5ac1e711144c518",
-      "source": "sanfra",
-      "institution": "Cooperativa San Francisco",
-      "title": "CAJERO - AGENCIA SALCEDO",
-      "city": "Salcedo",
-      "publishedAt": null,
-      "url": "https://coacsanfra.hiringroom.com/jobs/get_vacancy/6afb1605e5ac1e711144c518",
-      "isIT": false,
-      "firstSeen": "2026-11-20"
-    },
-    {
       "id": "sanfra-6afb157df6e574025eb413ed",
       "source": "sanfra",
       "institution": "Cooperativa San Francisco",
@@ -1607,17 +1678,6 @@
       "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3377",
       "isIT": false,
       "firstSeen": "2026-11-28"
-    },
-    {
-      "id": "bancoloja-6a7f80a7b46faf095c50f0c4",
-      "source": "bancoloja",
-      "institution": "Banco de Loja",
-      "title": "Cajero",
-      "city": "Loja",
-      "publishedAt": null,
-      "url": "https://bancoloja.hiringroom.com/jobs/get_vacancy/6a7f80a7b46faf095c50f0c4",
-      "isIT": false,
-      "firstSeen": "2026-11-09"
     },
     {
       "id": "pagueya-6ae0c9e4a2045997eaee439c",
@@ -2164,17 +2224,17 @@
       "closedOn": "2026-12-27"
     },
     {
-      "id": "bancoguayaquil-3436",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "PASANTE-MATRIZ  - EDIFICIO PRINCIPAL-LEGAL-BG",
-      "city": null,
-      "province": "Guayas",
-      "publishedAt": "2026-12-18",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3436",
-      "isIT": false,
-      "firstSeen": "2026-12-19",
-      "closedOn": "2026-12-26"
+      "id": "pichincha-1339234562",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "PASANTE - GERENCIA IA",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-21",
+      "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-GERENCIA-IA-QUIT-INTELIGENC/1339234562/",
+      "isIT": true,
+      "firstSeen": "2026-12-22",
+      "closedOn": "2026-12-29"
     },
     {
       "id": "bancoguayaquil-3435",
@@ -2216,19 +2276,6 @@
       "closedOn": "2026-12-26"
     },
     {
-      "id": "bancoguayaquil-3442",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "PASANTE-SUCURSAL CUENCA-LEGAL-BG",
-      "city": null,
-      "province": "Azuay",
-      "publishedAt": "2026-12-18",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3442",
-      "isIT": false,
-      "firstSeen": "2026-12-19",
-      "closedOn": "2026-12-26"
-    },
-    {
       "id": "pichincha-1339184962",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -2240,6 +2287,19 @@
       "isIT": false,
       "firstSeen": "2026-12-18",
       "closedOn": "2026-12-23"
+    },
+    {
+      "id": "pichincha-1338363562",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "PASANTE - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-17",
+      "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-QUITO-QUIT-SERVICIOS/1338363562/",
+      "isIT": false,
+      "firstSeen": "2026-11-19",
+      "closedOn": "2026-12-29"
     },
     {
       "id": "pichincha-1339140462",
@@ -3646,6 +3706,18 @@
       "closedOn": "2026-11-26"
     },
     {
+      "id": "sanfra-6afb1605e5ac1e711144c518",
+      "source": "sanfra",
+      "institution": "Cooperativa San Francisco",
+      "title": "CAJERO - AGENCIA SALCEDO",
+      "city": "Salcedo",
+      "publishedAt": null,
+      "url": "https://coacsanfra.hiringroom.com/jobs/get_vacancy/6afb1605e5ac1e711144c518",
+      "isIT": false,
+      "firstSeen": "2026-11-20",
+      "closedOn": "2026-12-29"
+    },
+    {
       "id": "sanfra-6af35e6ff81bbb1467df9e40",
       "source": "sanfra",
       "institution": "Cooperativa San Francisco",
@@ -4388,6 +4460,18 @@
       "isIT": false,
       "firstSeen": "2026-11-10",
       "closedOn": "2026-11-13"
+    },
+    {
+      "id": "bancoloja-6a7f80a7b46faf095c50f0c4",
+      "source": "bancoloja",
+      "institution": "Banco de Loja",
+      "title": "Cajero",
+      "city": "Loja",
+      "publishedAt": null,
+      "url": "https://bancoloja.hiringroom.com/jobs/get_vacancy/6a7f80a7b46faf095c50f0c4",
+      "isIT": false,
+      "firstSeen": "2026-11-09",
+      "closedOn": "2026-12-29"
     },
     {
       "id": "bancoloja-6a739197fd656f3c39247a31",
