@@ -2,6 +2,33 @@
   "source": "https://empleo.cnt.gob.ec/",
   "jobs": [
     {
+      "id": "cnt-cmo-2026-028-analista-de-proyectos-de-infraestructura-tecnica-nac-gye",
+      "title": "ANALISTA DE PROYECTOS DE INFRAESTRUCTURA TECNICA / NAC GYE",
+      "url": "https://empleo.cnt.gob.ec/concursos/cnt-cmo-2026-028-analista-de-proyectos-de-infraestructura-tecnica-nac-gye",
+      "publishedOn": "2026-12-28",
+      "closesOn": "2026-12-30",
+      "isIT": false,
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "cnt-cmo-2026-027-analista-comercial-corporativo-guayas",
+      "title": "ANALISTA COMERCIAL CORPORATIVO - GUAYAS",
+      "url": "https://empleo.cnt.gob.ec/concursos/cnt-cmo-2026-027-analista-comercial-corporativo-guayas",
+      "publishedOn": "2026-12-28",
+      "closesOn": "2026-12-29",
+      "isIT": false,
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "cnt-cmo-2026-026-analista-de-ejecucion-de-proyectos",
+      "title": "ANALISTA DE EJECUCIÓN DE PROYECTOS",
+      "url": "https://empleo.cnt.gob.ec/concursos/cnt-cmo-2026-026-analista-de-ejecucion-de-proyectos",
+      "publishedOn": "2026-12-28",
+      "closesOn": "2026-12-30",
+      "isIT": false,
+      "firstSeen": "2026-12-29"
+    },
+    {
       "id": "cnt-cmo-2026-023-analista-de-gestion-de-om-de-data-center-nac-gye",
       "title": "ANALISTA DE GESTIÓN DE O&M DE DATA CENTER / NAC GYE",
       "url": "https://empleo.cnt.gob.ec/concursos/cnt-cmo-2026-023-analista-de-gestion-de-om-de-data-center-nac-gye",
