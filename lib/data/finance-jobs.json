@@ -2,6 +2,65 @@
   "collectedSince": "2026-10-16",
   "jobs": [
     {
+      "id": "pichincha-1338674862",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "AGILE COACH - UIO PRESENCIAL",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-30",
+      "url": "https://vacantes.pichincha.com/job/QUITO-AGILE-COACH-UIO-PRESENCIAL-QUIT-COE-LEAN-A/1338674862/",
+      "isIT": false,
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "pichincha-1338674762",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ESPECIALISTA OPERACIONES MEDIOS DE PAGO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-30",
+      "url": "https://vacantes.pichincha.com/job/QUITO-ESPECIALISTA-OPERACIONES-MEDIOS-DE-PAGO-QUIT-MEDIOS-DE/1338674762/",
+      "isIT": false,
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "pichincha-1334294662",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "GERENTE COE INGENIERIA - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-30",
+      "url": "https://vacantes.pichincha.com/job/QUITO-GERENTE-COE-INGENIERIA-QUITO-QUIT-COE-INGENI/1334294662/",
+      "isIT": false,
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "pichincha-1339380762",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "EJECUTIVO DE CREDITO C - PIÑAS",
+      "province": "EL ORO",
+      "city": "PIÑAS",
+      "publishedAt": "2026-12-30",
+      "url": "https://vacantes.pichincha.com/job/PI%C3%91AS-EJECUTIVO-DE-CREDITO-C-PI%C3%91AS-MACH-ZONA-COSTA/1339380762/",
+      "isIT": false,
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "bancoloja-6b341f9e7588e24cfc7ccd4a",
+      "source": "bancoloja",
+      "institution": "Banco de Loja",
+      "title": "Asesor de Microfinanzas",
+      "city": "Pangui",
+      "publishedAt": null,
+      "url": "https://bancoloja.hiringroom.com/jobs/get_vacancy/6b341f9e7588e24cfc7ccd4a",
+      "isIT": false,
+      "firstSeen": "2026-12-30"
+    },
+    {
       "id": "pichincha-1338656862",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -103,6 +162,18 @@
       "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6b32dd59641cbcb3153e50cc",
       "isIT": false,
       "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "pichincha-1339377062",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ANALISTA UNIDAD ATENCION AL CLIENTE",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-29",
+      "url": "https://vacantes.pichincha.com/job/QUITO-ANALISTA-UNIDAD-ATENCION-AL-CLIENTE-QUIT-SERVICIO-A/1339377062/",
+      "isIT": false,
+      "firstSeen": "2026-12-30"
     },
     {
       "id": "pichincha-1339332162",
@@ -693,6 +764,18 @@
       "firstSeen": "2026-12-16"
     },
     {
+      "id": "pichincha-1337805362",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL RIESGO TECNOLOGICO - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-16",
+      "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-RIESGO-TECNOLOGICO-QUITO-QUIT-RIESGO-TEC/1337805362/",
+      "isIT": false,
+      "firstSeen": "2026-10-28"
+    },
+    {
       "id": "pagueya-6b1c72dc035d0bfdb53431f7",
       "source": "pagueya",
       "institution": "Pague Ya (Grupo Pichincha)",
@@ -1086,30 +1169,6 @@
       "firstSeen": "2026-12-03"
     },
     {
-      "id": "pichincha-1338674862",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "AGILE COACH - UIO PRESENCIAL",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-12-01",
-      "url": "https://vacantes.pichincha.com/job/QUITO-AGILE-COACH-UIO-PRESENCIAL-QUIT-COE-LEAN-A/1338674862/",
-      "isIT": false,
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "pichincha-1338674762",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "ESPECIALISTA OPERACIONES MEDIOS DE PAGO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-12-01",
-      "url": "https://vacantes.pichincha.com/job/QUITO-ESPECIALISTA-OPERACIONES-MEDIOS-DE-PAGO-QUIT-MEDIOS-DE/1338674762/",
-      "isIT": false,
-      "firstSeen": "2026-12-01"
-    },
-    {
       "id": "bolivariano-6b0d9b952d1b8429480b4854",
       "source": "bolivariano",
       "institution": "Banco Bolivariano",
@@ -1117,17 +1176,6 @@
       "city": "Guayaquil",
       "publishedAt": null,
       "url": "https://bancobolivariano.hiringroom.com/jobs/get_vacancy/6b0d9b952d1b8429480b4854",
-      "isIT": false,
-      "firstSeen": "2026-12-01"
-    },
-    {
-      "id": "bgr-6b0dfaa12d1b8429480c7e18",
-      "source": "bgr",
-      "institution": "Banco General Rumiñahui",
-      "title": "Analista de Credito Empresas Estándar",
-      "city": "Guayaquil",
-      "publishedAt": null,
-      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6b0dfaa12d1b8429480c7e18",
       "isIT": false,
       "firstSeen": "2026-12-01"
     },
@@ -2052,18 +2100,6 @@
       "firstSeen": "2026-11-28"
     },
     {
-      "id": "pichincha-1334294662",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "GERENTE COE INGENIERIA - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-09-24",
-      "url": "https://vacantes.pichincha.com/job/QUITO-GERENTE-COE-INGENIERIA-QUITO-QUIT-COE-INGENI/1334294662/",
-      "isIT": false,
-      "firstSeen": "2026-12-29"
-    },
-    {
       "id": "bancoguayaquil-3286",
       "source": "bancoguayaquil",
       "institution": "Banco Guayaquil",
@@ -2413,19 +2449,6 @@
       "isIT": false,
       "firstSeen": "2026-12-17",
       "closedOn": "2026-12-22"
-    },
-    {
-      "id": "pichincha-1337805362",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "OFICIAL RIESGO TECNOLOGICO - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-12-16",
-      "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-RIESGO-TECNOLOGICO-QUITO-QUIT-RIESGO-TEC/1337805362/",
-      "isIT": false,
-      "firstSeen": "2026-10-28",
-      "closedOn": "2026-12-19"
     },
     {
       "id": "pichincha-1339067862",
@@ -3075,6 +3098,18 @@
       "isIT": true,
       "firstSeen": "2026-12-03",
       "closedOn": "2026-12-11"
+    },
+    {
+      "id": "bgr-6b0dfaa12d1b8429480c7e18",
+      "source": "bgr",
+      "institution": "Banco General Rumiñahui",
+      "title": "Analista de Credito Empresas Estándar",
+      "city": "Guayaquil",
+      "publishedAt": null,
+      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6b0dfaa12d1b8429480c7e18",
+      "isIT": false,
+      "firstSeen": "2026-12-01",
+      "closedOn": "2026-12-30"
     },
     {
       "id": "pichincha-1338691362",

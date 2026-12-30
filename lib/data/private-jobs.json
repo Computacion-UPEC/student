@@ -2,6 +2,28 @@
   "collectedSince": "2026-10-22",
   "jobs": [
     {
+      "id": "farmaenlace-1339376762",
+      "source": "farmaenlace",
+      "company": "Farmaenlace",
+      "title": "PASANTE",
+      "city": "Distrito",
+      "publishedAt": null,
+      "url": "https://trabajaconnosotros.farmaenlace.com/job/Distrito-Metropolitano-De-Quit-PASANTE-PICH/1339376762/",
+      "isIT": false,
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "pronaca-27256",
+      "source": "pronaca",
+      "company": "Pronaca",
+      "title": "AUDITOR FINANCIERO Y CUMPLIMIENTO",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27256",
+      "isIT": false,
+      "firstSeen": "2026-12-30"
+    },
+    {
       "id": "holcim-1381092057",
       "source": "holcim",
       "company": "Holcim Ecuador",
@@ -176,6 +198,28 @@
       "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Guayaquil-Operadora-l%C3%ADder-despacho-Planta-Guayaquil-G-90902/1381142757/",
       "isIT": false,
       "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "nestle-1469725933",
+      "source": "nestle",
+      "company": "Nestlé Ecuador",
+      "title": "Pasante de Gerencia | Fabrica Surindu",
+      "city": "Guayaquil",
+      "publishedAt": "2026-12-29",
+      "url": "https://jobdetails.nestle.com/job/Guayaquil-Pasante-de-Gerencia-Fabrica-Surindu-17-03-4574/1469725933/",
+      "isIT": false,
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "nestle-1469727333",
+      "source": "nestle",
+      "company": "Nestlé Ecuador",
+      "title": "Especialista de Planeación de Demanda Quito/Guayaquil",
+      "city": "Guayaquil",
+      "publishedAt": "2026-12-29",
+      "url": "https://jobdetails.nestle.com/job/Guayaquil-Especialista-de-Planeaci%C3%B3n-de-Demanda-QuitoGuayaquil-17-03-4574/1469727333/",
+      "isIT": false,
+      "firstSeen": "2026-12-30"
     },
     {
       "id": "difare-pasante-de-capacitacion",
@@ -1157,28 +1201,6 @@
       "firstSeen": "2026-12-12"
     },
     {
-      "id": "difare-asistente-de-capital-humano-gye-2",
-      "source": "difare",
-      "company": "Difare",
-      "title": "ASISTENTE DE CAPITAL HUMANO – GYE",
-      "city": "GUAYAQUIL",
-      "publishedAt": null,
-      "url": "https://difare.evaluar.com/trabajo/asistente-de-capital-humano-gye-2/",
-      "isIT": false,
-      "firstSeen": "2026-12-10"
-    },
-    {
-      "id": "difare-asistente-de-capital-humano-gye",
-      "source": "difare",
-      "company": "Difare",
-      "title": "ASISTENTE DE CAPITAL HUMANO – GYE",
-      "city": "GUAYAQUIL",
-      "publishedAt": null,
-      "url": "https://difare.evaluar.com/trabajo/asistente-de-capital-humano-gye/",
-      "isIT": false,
-      "firstSeen": "2026-12-10"
-    },
-    {
       "id": "pronaca-27294",
       "source": "pronaca",
       "company": "Pronaca",
@@ -1804,6 +1826,17 @@
       "url": "https://puntonet.teamtailor.com/jobs/8785092-key-account-manager-quito",
       "isIT": false,
       "firstSeen": "2026-11-24"
+    },
+    {
+      "id": "holcim-1377772957",
+      "source": "holcim",
+      "company": "Holcim Ecuador",
+      "title": "Pasante de Calidad y Producción - Quito Norte",
+      "city": "Quito • Quito",
+      "publishedAt": null,
+      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Quito-Pasante-de-Calidad-y-Producci%C3%B3n-Quito-Norte-P-170138/1377772957/",
+      "isIT": false,
+      "firstSeen": "2026-11-18"
     },
     {
       "id": "novacero-6afc94442aaa3893c8fe0709",
@@ -6244,6 +6277,30 @@
       "closedOn": "2026-12-12"
     },
     {
+      "id": "difare-asistente-de-capital-humano-gye-2",
+      "source": "difare",
+      "company": "Difare",
+      "title": "ASISTENTE DE CAPITAL HUMANO – GYE",
+      "city": "GUAYAQUIL",
+      "publishedAt": null,
+      "url": "https://difare.evaluar.com/trabajo/asistente-de-capital-humano-gye-2/",
+      "isIT": false,
+      "firstSeen": "2026-12-10",
+      "closedOn": "2026-12-30"
+    },
+    {
+      "id": "difare-asistente-de-capital-humano-gye",
+      "source": "difare",
+      "company": "Difare",
+      "title": "ASISTENTE DE CAPITAL HUMANO – GYE",
+      "city": "GUAYAQUIL",
+      "publishedAt": null,
+      "url": "https://difare.evaluar.com/trabajo/asistente-de-capital-humano-gye/",
+      "isIT": false,
+      "firstSeen": "2026-12-10",
+      "closedOn": "2026-12-30"
+    },
+    {
       "id": "arca-1447653800",
       "source": "arca",
       "company": "Arca Continental",
@@ -8078,18 +8135,6 @@
       "isIT": false,
       "firstSeen": "2026-11-19",
       "closedOn": "2026-11-20"
-    },
-    {
-      "id": "holcim-1377772957",
-      "source": "holcim",
-      "company": "Holcim Ecuador",
-      "title": "Pasante de Calidad y Producción - Quito Norte",
-      "city": "Quito • Quito",
-      "publishedAt": null,
-      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Quito-Pasante-de-Calidad-y-Producci%C3%B3n-Quito-Norte-P-170138/1377772957/",
-      "isIT": false,
-      "firstSeen": "2026-11-18",
-      "closedOn": "2026-12-29"
     },
     {
       "id": "arca-1451819300",
