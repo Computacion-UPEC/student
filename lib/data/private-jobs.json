@@ -24,6 +24,50 @@
       "firstSeen": "2026-12-30"
     },
     {
+      "id": "arca-1461918400",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "VENDEDOR JUNIOR | SANTO DOMINGO",
+      "city": null,
+      "publishedAt": "2026-12-30",
+      "url": "https://careers.arcacontal.com/job/VENDEDOR-JUNIOR-SANTO-DOMINGO/1461918400/",
+      "isIT": false,
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "arca-1461924000",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "PREVENDEDOR A UNIVERSAL | SANTO DOMINGO",
+      "city": null,
+      "publishedAt": "2026-12-30",
+      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-A-UNIVERSAL-SANTO-DOMINGO/1461924000/",
+      "isIT": false,
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "arca-1461898000",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "COORDINADOR DE ESCUELA DE VENTAS | CEDI GUAYAQUIL",
+      "city": null,
+      "publishedAt": "2026-12-30",
+      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-COORDINADOR-DE-ESCUELA-DE-VENTAS-CEDI-GUAYAQUIL-Dip-Guay/1461898000/",
+      "isIT": false,
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "claro-1865",
+      "source": "claro",
+      "company": "Claro Ecuador",
+      "title": "ANALISTA FINANCIERO",
+      "city": null,
+      "publishedAt": "2026-12-30",
+      "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1865",
+      "isIT": false,
+      "firstSeen": "2026-12-30"
+    },
+    {
       "id": "holcim-1381092057",
       "source": "holcim",
       "company": "Holcim Ecuador",
@@ -442,17 +486,6 @@
       "firstSeen": "2026-11-24"
     },
     {
-      "id": "farmaenlace-1339269762",
-      "source": "farmaenlace",
-      "company": "Farmaenlace",
-      "title": "GERENTE ESTRATEGICO CONSUMO",
-      "city": "Distrito",
-      "publishedAt": null,
-      "url": "https://trabajaconnosotros.farmaenlace.com/job/Distrito-Metropolitano-De-Quit-GERENTE-ESTRATEGICO-CONSUMO-PICH/1339269762/",
-      "isIT": false,
-      "firstSeen": "2026-12-23"
-    },
-    {
       "id": "arca-1452100400",
       "source": "arca",
       "company": "Arca Continental",
@@ -541,17 +574,6 @@
       "firstSeen": "2026-12-24"
     },
     {
-      "id": "nestle-1469162233",
-      "source": "nestle",
-      "company": "Nestlé Ecuador",
-      "title": "Pasante Legal & Compliance",
-      "city": "Quito",
-      "publishedAt": "2026-12-23",
-      "url": "https://jobdetails.nestle.com/job/Quito-Pasante-Legal-&amp;-Compliance-17-03-4574/1469162233/",
-      "isIT": false,
-      "firstSeen": "2026-12-24"
-    },
-    {
       "id": "difare-coordinador-de-trade-marketing",
       "source": "difare",
       "company": "Difare",
@@ -625,17 +647,6 @@
       "city": null,
       "publishedAt": "2026-12-22",
       "url": "https://careers.arcacontal.com/job/PREVENDEDOR-ASESOR-UNIVERSAL-DURAN/1460690000/",
-      "isIT": false,
-      "firstSeen": "2026-12-22"
-    },
-    {
-      "id": "farmaenlace-1339242362",
-      "source": "farmaenlace",
-      "company": "Farmaenlace",
-      "title": "BIOQUIMICO ADMINISTRATIVO",
-      "city": "Distrito",
-      "publishedAt": null,
-      "url": "https://trabajaconnosotros.farmaenlace.com/job/Distrito-Metropolitano-De-Quit-BIOQUIMICO-ADMINISTRATIVO-PICH/1339242362/",
       "isIT": false,
       "firstSeen": "2026-12-22"
     },
@@ -750,17 +761,6 @@
       "firstSeen": "2026-12-22"
     },
     {
-      "id": "pronaca-27300",
-      "source": "pronaca",
-      "company": "Pronaca",
-      "title": "PASANTE (20009286)",
-      "city": null,
-      "publishedAt": null,
-      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27300",
-      "isIT": false,
-      "firstSeen": "2026-12-19"
-    },
-    {
       "id": "arca-1422820300",
       "source": "arca",
       "company": "Arca Continental",
@@ -770,17 +770,6 @@
       "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-ASESOR-MEDICO-PLANTA-GUAYAQUIL-60000/1422820300/",
       "isIT": false,
       "firstSeen": "2026-10-22"
-    },
-    {
-      "id": "tigo-R136296",
-      "source": "tigo",
-      "company": "Tigo (ex Movistar)",
-      "title": "Latam Contact Center Manager",
-      "city": "Ubicaciones: 7",
-      "publishedAt": "2026-12-18",
-      "url": "https://tigo.wd103.myworkdayjobs.com/tigocareers/job/Medellin-Colombia/Latam-Contact-Center-Manager_R136296-1",
-      "isIT": false,
-      "firstSeen": "2026-12-18"
     },
     {
       "id": "arca-1452388600",
@@ -816,15 +805,15 @@
       "firstSeen": "2026-12-18"
     },
     {
-      "id": "tigo-R136243",
+      "id": "tigo-R136296",
       "source": "tigo",
       "company": "Tigo (ex Movistar)",
-      "title": "Experto IT Control Interno & ERM",
-      "city": "Quito",
+      "title": "Latam Contact Center Manager",
+      "city": "Ubicaciones: 7",
       "publishedAt": "2026-12-17",
-      "url": "https://tigo.wd103.myworkdayjobs.com/tigocareers/job/Quito/Experto-IT-Control-Interno---ERM_R136243",
-      "isIT": true,
-      "firstSeen": "2026-12-16"
+      "url": "https://tigo.wd103.myworkdayjobs.com/tigocareers/job/Medellin-Colombia/Latam-Contact-Center-Manager_R136296-1",
+      "isIT": false,
+      "firstSeen": "2026-12-18"
     },
     {
       "id": "holcim-1380488957",
@@ -1186,17 +1175,6 @@
       "city": "Quito",
       "publishedAt": "2026-12-11",
       "url": "https://jobdetails.nestle.com/job/Quito-Pasante-de-Impuestos-17-03-4574/1465618133/",
-      "isIT": false,
-      "firstSeen": "2026-12-12"
-    },
-    {
-      "id": "nestle-1465659033",
-      "source": "nestle",
-      "company": "Nestlé Ecuador",
-      "title": "Especialista de Cuentas Clave",
-      "city": "GUAYAQUIL",
-      "publishedAt": "2026-12-11",
-      "url": "https://jobdetails.nestle.com/job/GUAYAQUIL-Especialista-de-Cuentas-Clave-17-03-4574/1465659033/",
       "isIT": false,
       "firstSeen": "2026-12-12"
     },
@@ -5737,6 +5715,30 @@
       "closedOn": "2026-12-26"
     },
     {
+      "id": "farmaenlace-1339269762",
+      "source": "farmaenlace",
+      "company": "Farmaenlace",
+      "title": "GERENTE ESTRATEGICO CONSUMO",
+      "city": "Distrito",
+      "publishedAt": null,
+      "url": "https://trabajaconnosotros.farmaenlace.com/job/Distrito-Metropolitano-De-Quit-GERENTE-ESTRATEGICO-CONSUMO-PICH/1339269762/",
+      "isIT": false,
+      "firstSeen": "2026-12-23",
+      "closedOn": "2026-12-30"
+    },
+    {
+      "id": "nestle-1469162233",
+      "source": "nestle",
+      "company": "Nestlé Ecuador",
+      "title": "Pasante Legal & Compliance",
+      "city": "Quito",
+      "publishedAt": "2026-12-23",
+      "url": "https://jobdetails.nestle.com/job/Quito-Pasante-Legal-&amp;-Compliance-17-03-4574/1469162233/",
+      "isIT": false,
+      "firstSeen": "2026-12-24",
+      "closedOn": "2026-12-30"
+    },
+    {
       "id": "claro-1863",
       "source": "claro",
       "company": "Claro Ecuador",
@@ -5747,6 +5749,18 @@
       "isIT": false,
       "firstSeen": "2026-12-24",
       "closedOn": "2026-12-29"
+    },
+    {
+      "id": "farmaenlace-1339242362",
+      "source": "farmaenlace",
+      "company": "Farmaenlace",
+      "title": "BIOQUIMICO ADMINISTRATIVO",
+      "city": "Distrito",
+      "publishedAt": null,
+      "url": "https://trabajaconnosotros.farmaenlace.com/job/Distrito-Metropolitano-De-Quit-BIOQUIMICO-ADMINISTRATIVO-PICH/1339242362/",
+      "isIT": false,
+      "firstSeen": "2026-12-22",
+      "closedOn": "2026-12-30"
     },
     {
       "id": "arca-1460784200",
@@ -5807,6 +5821,30 @@
       "isIT": false,
       "firstSeen": "2026-12-22",
       "closedOn": "2026-12-22"
+    },
+    {
+      "id": "pronaca-27300",
+      "source": "pronaca",
+      "company": "Pronaca",
+      "title": "PASANTE (20009286)",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27300",
+      "isIT": false,
+      "firstSeen": "2026-12-19",
+      "closedOn": "2026-12-30"
+    },
+    {
+      "id": "tigo-R136243",
+      "source": "tigo",
+      "company": "Tigo (ex Movistar)",
+      "title": "Experto IT Control Interno & ERM",
+      "city": "Quito",
+      "publishedAt": "2026-12-17",
+      "url": "https://tigo.wd103.myworkdayjobs.com/tigocareers/job/Quito/Experto-IT-Control-Interno---ERM_R136243",
+      "isIT": true,
+      "firstSeen": "2026-12-16",
+      "closedOn": "2026-12-30"
     },
     {
       "id": "farmaenlace-1339140562",
@@ -6119,6 +6157,18 @@
       "isIT": false,
       "firstSeen": "2026-11-13",
       "closedOn": "2026-12-15"
+    },
+    {
+      "id": "nestle-1465659033",
+      "source": "nestle",
+      "company": "Nestlé Ecuador",
+      "title": "Especialista de Cuentas Clave",
+      "city": "GUAYAQUIL",
+      "publishedAt": "2026-12-11",
+      "url": "https://jobdetails.nestle.com/job/GUAYAQUIL-Especialista-de-Cuentas-Clave-17-03-4574/1465659033/",
+      "isIT": false,
+      "firstSeen": "2026-12-12",
+      "closedOn": "2026-12-30"
     },
     {
       "id": "nestle-1465616233",

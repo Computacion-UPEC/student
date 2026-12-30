@@ -61,6 +61,62 @@
       "firstSeen": "2026-12-30"
     },
     {
+      "id": "pichincha-1339399062",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "PASANTE",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-30",
+      "url": "https://vacantes.pichincha.com/job/QUITO-PASANTE-QUIT-TECNOLOGIA/1339399062/",
+      "isIT": false,
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "pagueya-6b350da3d04d4367f1f01b32",
+      "source": "pagueya",
+      "institution": "Pague Ya (Grupo Pichincha)",
+      "title": "EJECUTIVO COBRANZA GESTION DE CAMPO GUAYAQUIL",
+      "city": "Guayaquil",
+      "publishedAt": null,
+      "url": "https://pagueya.hiringroom.com/jobs/get_vacancy/6b350da3d04d4367f1f01b32",
+      "isIT": false,
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "bgr-6b35502a7ae70063adc27491",
+      "source": "bgr",
+      "institution": "Banco General Rumiñahui",
+      "title": "Pasante De Operaciones - Canales",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6b35502a7ae70063adc27491",
+      "isIT": false,
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "bgr-6b354dfe7ae70063adc26ef5",
+      "source": "bgr",
+      "institution": "Banco General Rumiñahui",
+      "title": "Pasante Contable - Nómina",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6b354dfe7ae70063adc26ef5",
+      "isIT": false,
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "bgr-6b354b017ae70063adc267c6",
+      "source": "bgr",
+      "institution": "Banco General Rumiñahui",
+      "title": "Oficial Banca Salud",
+      "city": "Cuenca",
+      "publishedAt": null,
+      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6b354b017ae70063adc267c6",
+      "isIT": false,
+      "firstSeen": "2026-12-30"
+    },
+    {
       "id": "pichincha-1338656862",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -589,6 +645,18 @@
       "firstSeen": "2026-12-19"
     },
     {
+      "id": "bancoguayaquil-3435",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-MATRIZ - EDIFICIO ANEXO-SEGURIDAD INTEGRAL-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-18",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3435",
+      "isIT": false,
+      "firstSeen": "2026-12-19"
+    },
+    {
       "id": "sanfra-6b23104406c6c144d7d43cf7",
       "source": "sanfra",
       "institution": "Cooperativa San Francisco",
@@ -891,18 +959,6 @@
       "firstSeen": "2026-12-12"
     },
     {
-      "id": "pichincha-1337359262",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "OFICIAL OPERACIONES EMPRESAS - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-12-10",
-      "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-OPERACIONES-EMPRESAS-QUITO-QUIT-OPERACIONE/1337359262/",
-      "isIT": false,
-      "firstSeen": "2026-10-16"
-    },
-    {
       "id": "bolivariano-6b199ef314027b213408df02",
       "source": "bolivariano",
       "institution": "Banco Bolivariano",
@@ -910,17 +966,6 @@
       "city": "Quito",
       "publishedAt": null,
       "url": "https://bancobolivariano.hiringroom.com/jobs/get_vacancy/6b199ef314027b213408df02",
-      "isIT": false,
-      "firstSeen": "2026-12-10"
-    },
-    {
-      "id": "bgr-6b19640e03ad460de816338b",
-      "source": "bgr",
-      "institution": "Banco General Rumiñahui",
-      "title": "Pasante Diseño Grafico y Producción en Multimedia",
-      "city": "Quito",
-      "publishedAt": null,
-      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6b19640e03ad460de816338b",
       "isIT": false,
       "firstSeen": "2026-12-10"
     },
@@ -1107,17 +1152,6 @@
       "city": "QUITO",
       "publishedAt": "2026-12-03",
       "url": "https://vacantes.pichincha.com/job/QUITO-ADMINISTRADOR-DE-SERVICIOS-DE-SEGUROS-OPERACIONES-BANCARIAS-Y-BANCASEGUROS-QUIT-OPERACIONE/1338779762/",
-      "isIT": false,
-      "firstSeen": "2026-12-03"
-    },
-    {
-      "id": "bgr-6b11cbc92b5b8004de7afa49",
-      "source": "bgr",
-      "institution": "Banco General Rumiñahui",
-      "title": "PASANTE ÁREA LEGAL",
-      "city": "Quito",
-      "publishedAt": null,
-      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6b11cbc92b5b8004de7afa49",
       "isIT": false,
       "firstSeen": "2026-12-03"
     },
@@ -2284,19 +2318,6 @@
       "closedOn": "2026-12-29"
     },
     {
-      "id": "bancoguayaquil-3435",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "PASANTE-MATRIZ - EDIFICIO ANEXO-SEGURIDAD INTEGRAL-BG",
-      "city": null,
-      "province": "Guayas",
-      "publishedAt": "2026-12-18",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3435",
-      "isIT": false,
-      "firstSeen": "2026-12-19",
-      "closedOn": "2026-12-26"
-    },
-    {
       "id": "bancoguayaquil-3440",
       "source": "bancoguayaquil",
       "institution": "Banco Guayaquil",
@@ -2645,6 +2666,31 @@
       "closedOn": "2026-12-26"
     },
     {
+      "id": "pichincha-1337359262",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL OPERACIONES EMPRESAS - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-10",
+      "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-OPERACIONES-EMPRESAS-QUITO-QUIT-OPERACIONE/1337359262/",
+      "isIT": false,
+      "firstSeen": "2026-10-16",
+      "closedOn": "2026-12-30"
+    },
+    {
+      "id": "bgr-6b19640e03ad460de816338b",
+      "source": "bgr",
+      "institution": "Banco General Rumiñahui",
+      "title": "Pasante Diseño Grafico y Producción en Multimedia",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6b19640e03ad460de816338b",
+      "isIT": false,
+      "firstSeen": "2026-12-10",
+      "closedOn": "2026-12-30"
+    },
+    {
       "id": "pichincha-1338963162",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -2981,6 +3027,18 @@
       "isIT": false,
       "firstSeen": "2026-12-04",
       "closedOn": "2026-12-09"
+    },
+    {
+      "id": "bgr-6b11cbc92b5b8004de7afa49",
+      "source": "bgr",
+      "institution": "Banco General Rumiñahui",
+      "title": "PASANTE ÁREA LEGAL",
+      "city": "Quito",
+      "publishedAt": null,
+      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6b11cbc92b5b8004de7afa49",
+      "isIT": false,
+      "firstSeen": "2026-12-03",
+      "closedOn": "2026-12-30"
     },
     {
       "id": "pichincha-1338779662",

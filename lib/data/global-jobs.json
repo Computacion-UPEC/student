@@ -883,17 +883,6 @@
       "firstSeen": "2026-11-05"
     },
     {
-      "id": "greenhouse-affirm-7819447003",
-      "company": "Affirm",
-      "title": "Software Engineer II, Fullstack (App Experience)",
-      "location": "Remote Canada",
-      "route": "patrocinio",
-      "canadaLmia": 5,
-      "publishedAt": "2026-08-21",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/7819447003",
-      "firstSeen": "2026-11-05"
-    },
-    {
       "id": "greenhouse-canonical-8130859",
       "company": "Canonical",
       "title": "Software Engineer - Secure Container Images",
@@ -2575,6 +2564,18 @@
       "url": "https://stripe.com/jobs/search?gh_jid=8155002",
       "firstSeen": "2026-11-05",
       "closedOn": "2026-12-15"
+    },
+    {
+      "id": "greenhouse-affirm-7819447003",
+      "company": "Affirm",
+      "title": "Software Engineer II, Fullstack (App Experience)",
+      "location": "Remote Canada",
+      "route": "patrocinio",
+      "canadaLmia": 5,
+      "publishedAt": "2026-08-21",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/7819447003",
+      "firstSeen": "2026-11-05",
+      "closedOn": "2026-12-30"
     },
     {
       "id": "greenhouse-affirm-7819451003",
