@@ -37,6 +37,30 @@
       "firstSeen": "2026-12-31"
     },
     {
+      "id": "pichincha-1339406262",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "TECHNICAL OWNER",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-31",
+      "url": "https://vacantes.pichincha.com/job/QUITO-TECHNICAL-OWNER-QUIT-TECNOLOGIA/1339406262/",
+      "isIT": true,
+      "firstSeen": "2026-12-31"
+    },
+    {
+      "id": "pichincha-1339408862",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "INGENIERO CUMPLIMIENTO LINEA BASE CIBERSEGURIDAD - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-31",
+      "url": "https://vacantes.pichincha.com/job/QUITO-INGENIERO-CUMPLIMIENTO-LINEA-BASE-CIBERSEGURIDAD-QUITO-QUIT-GESTION-VU/1339408862/",
+      "isIT": true,
+      "firstSeen": "2026-12-31"
+    },
+    {
       "id": "pichincha-1338674862",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -265,18 +289,6 @@
       "url": "https://vacantes.pichincha.com/job/QUITO-ANALISTA-UNIDAD-ATENCION-AL-CLIENTE-QUIT-SERVICIO-A/1339377062/",
       "isIT": false,
       "firstSeen": "2026-12-30"
-    },
-    {
-      "id": "pichincha-1339332162",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "OPERADOR CENTRO MONITOREO SEGURIDAD - GUAYAQUIL",
-      "province": "GUAYAS",
-      "city": "GUAYAQUIL",
-      "publishedAt": "2026-12-28",
-      "url": "https://vacantes.pichincha.com/job/GUAYAQUIL-OPERADOR-CENTRO-MONITOREO-SEGURIDAD-GUAYAQUIL-GUAY-SEGURIDAD/1339332162/",
-      "isIT": false,
-      "firstSeen": "2026-12-29"
     },
     {
       "id": "pichincha-1339334262",
@@ -680,6 +692,18 @@
       "firstSeen": "2026-12-19"
     },
     {
+      "id": "bancoguayaquil-3442",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-SUCURSAL CUENCA-LEGAL-BG",
+      "city": null,
+      "province": "Azuay",
+      "publishedAt": "2026-12-18",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3442",
+      "isIT": false,
+      "firstSeen": "2026-12-19"
+    },
+    {
       "id": "sanfra-6b23104406c6c144d7d43cf7",
       "source": "sanfra",
       "institution": "Cooperativa San Francisco",
@@ -910,18 +934,6 @@
       "url": "https://pagueya.hiringroom.com/jobs/get_vacancy/6b1edc3ac70d84547d6cbe65",
       "isIT": false,
       "firstSeen": "2026-12-14"
-    },
-    {
-      "id": "bancoguayaquil-3408",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "PASANTE-EDIFICIO MULTIPARQUEO BG-SEGMENTO EMPRESAS-BG",
-      "city": null,
-      "province": "Guayas",
-      "publishedAt": "2026-12-14",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3408",
-      "isIT": false,
-      "firstSeen": "2026-12-15"
     },
     {
       "id": "bancoguayaquil-3419",
@@ -2251,6 +2263,19 @@
       "firstSeen": "2026-11-02"
     },
     {
+      "id": "pichincha-1339332162",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OPERADOR CENTRO MONITOREO SEGURIDAD - GUAYAQUIL",
+      "province": "GUAYAS",
+      "city": "GUAYAQUIL",
+      "publishedAt": "2026-12-28",
+      "url": "https://vacantes.pichincha.com/job/GUAYAQUIL-OPERADOR-CENTRO-MONITOREO-SEGURIDAD-GUAYAQUIL-GUAY-SEGURIDAD/1339332162/",
+      "isIT": false,
+      "firstSeen": "2026-12-29",
+      "closedOn": "2026-12-31"
+    },
+    {
       "id": "pichincha-1338605662",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -2314,19 +2339,6 @@
       "isIT": true,
       "firstSeen": "2026-12-22",
       "closedOn": "2026-12-29"
-    },
-    {
-      "id": "bancoguayaquil-3442",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "PASANTE-SUCURSAL CUENCA-LEGAL-BG",
-      "city": null,
-      "province": "Azuay",
-      "publishedAt": "2026-12-18",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3442",
-      "isIT": false,
-      "firstSeen": "2026-12-19",
-      "closedOn": "2026-12-31"
     },
     {
       "id": "pichincha-1339183262",
@@ -2572,6 +2584,19 @@
       "isIT": false,
       "firstSeen": "2026-12-15",
       "closedOn": "2026-12-16"
+    },
+    {
+      "id": "bancoguayaquil-3408",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-EDIFICIO MULTIPARQUEO BG-SEGMENTO EMPRESAS-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-14",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3408",
+      "isIT": false,
+      "firstSeen": "2026-12-15",
+      "closedOn": "2026-12-31"
     },
     {
       "id": "pichincha-1339017462",
