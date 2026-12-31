@@ -2,6 +2,50 @@
   "collectedSince": "2026-10-22",
   "jobs": [
     {
+      "id": "nestle-1462777633",
+      "source": "nestle",
+      "company": "Nestlé Ecuador",
+      "title": "Pasante de Supply DSP (Planificación de la Demanda)",
+      "city": "Quito",
+      "publishedAt": "2026-12-31",
+      "url": "https://jobdetails.nestle.com/job/Quito-Pasante-de-Supply-DSP-%28Planificaci%C3%B3n-de-la-Demanda%29-17-03-4574/1462777633/",
+      "isIT": false,
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "holcim-1381216757",
+      "source": "holcim",
+      "company": "Holcim Ecuador",
+      "title": "Gestor/a de Expansión - Guayaquil",
+      "city": "Guayaquil",
+      "publishedAt": null,
+      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Gestora-de-Expansi%C3%B3n-Guayaquil/1381216757/",
+      "isIT": false,
+      "firstSeen": "2026-12-31"
+    },
+    {
+      "id": "arca-1461987300",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "VENDEDOR SENIOR | INALECSA MACHALA",
+      "city": null,
+      "publishedAt": "2026-12-31",
+      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-VENDEDOR-SENIOR-INALECSA-MACHALA-6601/1461987300/",
+      "isIT": false,
+      "firstSeen": "2026-12-31"
+    },
+    {
+      "id": "pronaca-27303",
+      "source": "pronaca",
+      "company": "Pronaca",
+      "title": "ANALISTA INFOR. SERVICIO (COM) (20001476)",
+      "city": null,
+      "publishedAt": null,
+      "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27303",
+      "isIT": false,
+      "firstSeen": "2026-12-31"
+    },
+    {
       "id": "farmaenlace-1339376762",
       "source": "farmaenlace",
       "company": "Farmaenlace",
@@ -20,28 +64,6 @@
       "city": null,
       "publishedAt": null,
       "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27256",
-      "isIT": false,
-      "firstSeen": "2026-12-30"
-    },
-    {
-      "id": "arca-1461918400",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "VENDEDOR JUNIOR | SANTO DOMINGO",
-      "city": null,
-      "publishedAt": "2026-12-30",
-      "url": "https://careers.arcacontal.com/job/VENDEDOR-JUNIOR-SANTO-DOMINGO/1461918400/",
-      "isIT": false,
-      "firstSeen": "2026-12-30"
-    },
-    {
-      "id": "arca-1461924000",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "PREVENDEDOR A UNIVERSAL | SANTO DOMINGO",
-      "city": null,
-      "publishedAt": "2026-12-30",
-      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-A-UNIVERSAL-SANTO-DOMINGO/1461924000/",
       "isIT": false,
       "firstSeen": "2026-12-30"
     },
@@ -66,6 +88,17 @@
       "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1865",
       "isIT": false,
       "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "claro-1866",
+      "source": "claro",
+      "company": "Claro Ecuador",
+      "title": "ANALISTA DE CONTABILIDAD",
+      "city": null,
+      "publishedAt": "2026-12-30",
+      "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1866",
+      "isIT": false,
+      "firstSeen": "2026-12-31"
     },
     {
       "id": "holcim-1381092057",
@@ -810,7 +843,7 @@
       "company": "Tigo (ex Movistar)",
       "title": "Latam Contact Center Manager",
       "city": "Ubicaciones: 7",
-      "publishedAt": "2026-12-17",
+      "publishedAt": "2026-12-18",
       "url": "https://tigo.wd103.myworkdayjobs.com/tigocareers/job/Medellin-Colombia/Latam-Contact-Center-Manager_R136296-1",
       "isIT": false,
       "firstSeen": "2026-12-18"
@@ -1300,17 +1333,6 @@
       "firstSeen": "2026-12-04"
     },
     {
-      "id": "holcim-1379200957",
-      "source": "holcim",
-      "company": "Holcim Ecuador",
-      "title": "Base de Talento - Futuras Vacantes de Auxiliar de Laboratorio - Planta",
-      "city": "EC",
-      "publishedAt": null,
-      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Base-de-Talento-Futuras-Vacantes-de-Auxiliar-de-Laboratorio-Planta/1379200957/",
-      "isIT": false,
-      "firstSeen": "2026-12-03"
-    },
-    {
       "id": "novacero-6b10d47c887b4360f91d88b5",
       "source": "novacero",
       "company": "Novacero",
@@ -1527,17 +1549,6 @@
       "city": null,
       "publishedAt": "2026-12-02",
       "url": "https://careers.arcacontal.com/job/SEL-Salinas-VENDEDOR-BASE-CEDI-SALINAS-Dip-Sali/1455336500/",
-      "isIT": false,
-      "firstSeen": "2026-12-03"
-    },
-    {
-      "id": "nestle-1462777633",
-      "source": "nestle",
-      "company": "Nestlé Ecuador",
-      "title": "Pasante de Supply DSP (Planificación de la Demanda)",
-      "city": "Quito",
-      "publishedAt": "2026-12-02",
-      "url": "https://jobdetails.nestle.com/job/Quito-Pasante-de-Supply-DSP-%28Planificaci%C3%B3n-de-la-Demanda%29-17-03-4574/1462777633/",
       "isIT": false,
       "firstSeen": "2026-12-03"
     },
@@ -3502,17 +3513,6 @@
       "city": "GUAYAQUIL",
       "publishedAt": null,
       "url": "https://difare.evaluar.com/trabajo/auxiliar-de-punto-de-venta-ph-2026-guayas-sta-elena-manabi/",
-      "isIT": false,
-      "firstSeen": "2026-10-22"
-    },
-    {
-      "id": "difare-evaluacion-auxiliar-de-farmacias-manabi-5",
-      "source": "difare",
-      "company": "Difare",
-      "title": "EVALUACIÓN AUXILIAR DE FARMACIAS MANABI",
-      "city": "MANABI",
-      "publishedAt": null,
-      "url": "https://difare.evaluar.com/trabajo/evaluacion-auxiliar-de-farmacias-manabi-5/",
       "isIT": false,
       "firstSeen": "2026-10-22"
     },
@@ -5703,6 +5703,30 @@
       "firstSeen": "2026-11-02"
     },
     {
+      "id": "arca-1461918400",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "VENDEDOR JUNIOR | SANTO DOMINGO",
+      "city": null,
+      "publishedAt": "2026-12-30",
+      "url": "https://careers.arcacontal.com/job/VENDEDOR-JUNIOR-SANTO-DOMINGO/1461918400/",
+      "isIT": false,
+      "firstSeen": "2026-12-30",
+      "closedOn": "2026-12-31"
+    },
+    {
+      "id": "arca-1461924000",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "PREVENDEDOR A UNIVERSAL | SANTO DOMINGO",
+      "city": null,
+      "publishedAt": "2026-12-30",
+      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-A-UNIVERSAL-SANTO-DOMINGO/1461924000/",
+      "isIT": false,
+      "firstSeen": "2026-12-30",
+      "closedOn": "2026-12-31"
+    },
+    {
       "id": "arca-1453747000",
       "source": "arca",
       "company": "Arca Continental",
@@ -6721,6 +6745,18 @@
       "isIT": false,
       "firstSeen": "2026-11-05",
       "closedOn": "2026-12-04"
+    },
+    {
+      "id": "holcim-1379200957",
+      "source": "holcim",
+      "company": "Holcim Ecuador",
+      "title": "Base de Talento - Futuras Vacantes de Auxiliar de Laboratorio - Planta",
+      "city": "EC",
+      "publishedAt": null,
+      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Base-de-Talento-Futuras-Vacantes-de-Auxiliar-de-Laboratorio-Planta/1379200957/",
+      "isIT": false,
+      "firstSeen": "2026-12-03",
+      "closedOn": "2026-12-31"
     },
     {
       "id": "arca-1455629600",
@@ -11173,6 +11209,18 @@
       "isIT": false,
       "firstSeen": "2026-10-23",
       "closedOn": "2026-10-24"
+    },
+    {
+      "id": "difare-evaluacion-auxiliar-de-farmacias-manabi-5",
+      "source": "difare",
+      "company": "Difare",
+      "title": "EVALUACIÓN AUXILIAR DE FARMACIAS MANABI",
+      "city": "MANABI",
+      "publishedAt": null,
+      "url": "https://difare.evaluar.com/trabajo/evaluacion-auxiliar-de-farmacias-manabi-5/",
+      "isIT": false,
+      "firstSeen": "2026-10-22",
+      "closedOn": "2026-12-31"
     },
     {
       "id": "difare-asistente-de-calidad-2026-cde",

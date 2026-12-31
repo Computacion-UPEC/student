@@ -2,6 +2,41 @@
   "collectedSince": "2026-10-16",
   "jobs": [
     {
+      "id": "pichincha-1337044862",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ANALISTA UNIDAD ATENCION AL CLIENTE - EVENTUAL",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-31",
+      "url": "https://vacantes.pichincha.com/job/QUITO-ANALISTA-UNIDAD-ATENCION-AL-CLIENTE-EVENTUAL-QUIT-SERVICIO-A/1337044862/",
+      "isIT": false,
+      "firstSeen": "2026-10-29"
+    },
+    {
+      "id": "pichincha-1338574162",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "OFICIAL CREDITO MICROFINANZAS B (ANALIS DE DATOS Y CREDITO) - QUITO",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2026-12-31",
+      "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-CREDITO-MICROFINANZAS-B-%28ANALIS-DE-DATOS-Y-CREDITO%29-QUITO-QUIT-CREDITO-MI/1338574162/",
+      "isIT": true,
+      "firstSeen": "2026-11-26"
+    },
+    {
+      "id": "bgr-6b35785424691571990ccbc1",
+      "source": "bgr",
+      "institution": "Banco General Rumiñahui",
+      "title": "Experto en Comercio Exterior Banca Empresarial Gye",
+      "city": "Guayaquil",
+      "publishedAt": null,
+      "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6b35785424691571990ccbc1",
+      "isIT": false,
+      "firstSeen": "2026-12-31"
+    },
+    {
       "id": "pichincha-1338674862",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -633,18 +668,6 @@
       "firstSeen": "2026-12-19"
     },
     {
-      "id": "bancoguayaquil-3442",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "PASANTE-SUCURSAL CUENCA-LEGAL-BG",
-      "city": null,
-      "province": "Azuay",
-      "publishedAt": "2026-12-18",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3442",
-      "isIT": false,
-      "firstSeen": "2026-12-19"
-    },
-    {
       "id": "bancoguayaquil-3435",
       "source": "bancoguayaquil",
       "institution": "Banco Guayaquil",
@@ -1166,18 +1189,6 @@
       "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3413",
       "isIT": false,
       "firstSeen": "2026-12-03"
-    },
-    {
-      "id": "pichincha-1337044862",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "ANALISTA UNIDAD ATENCION AL CLIENTE - EVENTUAL",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-12-02",
-      "url": "https://vacantes.pichincha.com/job/QUITO-ANALISTA-UNIDAD-ATENCION-AL-CLIENTE-EVENTUAL-QUIT-SERVICIO-A/1337044862/",
-      "isIT": false,
-      "firstSeen": "2026-10-29"
     },
     {
       "id": "bgr-6b0eec764a1aa4333b4ec6c3",
@@ -2303,6 +2314,19 @@
       "isIT": true,
       "firstSeen": "2026-12-22",
       "closedOn": "2026-12-29"
+    },
+    {
+      "id": "bancoguayaquil-3442",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-SUCURSAL CUENCA-LEGAL-BG",
+      "city": null,
+      "province": "Azuay",
+      "publishedAt": "2026-12-18",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3442",
+      "isIT": false,
+      "firstSeen": "2026-12-19",
+      "closedOn": "2026-12-31"
     },
     {
       "id": "pichincha-1339183262",
@@ -3563,19 +3587,6 @@
       "isIT": false,
       "firstSeen": "2026-11-28",
       "closedOn": "2026-12-01"
-    },
-    {
-      "id": "pichincha-1338574162",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "OFICIAL CREDITO MICROFINANZAS B (ANALIS DE DATOS Y CREDITO) - QUITO",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-11-26",
-      "url": "https://vacantes.pichincha.com/job/QUITO-OFICIAL-CREDITO-MICROFINANZAS-B-%28ANALIS-DE-DATOS-Y-CREDITO%29-QUITO-QUIT-CREDITO-MI/1338574162/",
-      "isIT": true,
-      "firstSeen": "2026-11-26",
-      "closedOn": "2026-12-24"
     },
     {
       "id": "pichincha-1338584962",
