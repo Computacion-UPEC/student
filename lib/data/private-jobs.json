@@ -1322,17 +1322,6 @@
       "firstSeen": "2026-12-04"
     },
     {
-      "id": "holcim-1379338957",
-      "source": "holcim",
-      "company": "Holcim Ecuador",
-      "title": "Operador De Producción - Guayaquil",
-      "city": "EC",
-      "publishedAt": null,
-      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Operador-De-Producci%C3%B3n-Guayaquil/1379338957/",
-      "isIT": false,
-      "firstSeen": "2026-12-04"
-    },
-    {
       "id": "novacero-6b10d47c887b4360f91d88b5",
       "source": "novacero",
       "company": "Novacero",
@@ -1461,6 +1450,17 @@
       "city": null,
       "publishedAt": null,
       "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27243",
+      "isIT": false,
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "holcim-1379200957",
+      "source": "holcim",
+      "company": "Holcim Ecuador",
+      "title": "Base de Talento - Futuras Vacantes de Auxiliar de Laboratorio - Planta",
+      "city": "EC",
+      "publishedAt": null,
+      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Base-de-Talento-Futuras-Vacantes-de-Auxiliar-de-Laboratorio-Planta/1379200957/",
       "isIT": false,
       "firstSeen": "2026-12-03"
     },
@@ -3480,6 +3480,17 @@
       "city": "GUAYAQUIL",
       "publishedAt": null,
       "url": "https://difare.evaluar.com/trabajo/auxiliar-de-punto-de-venta-ph-2026-guayas-sta-elena-manabi/",
+      "isIT": false,
+      "firstSeen": "2026-10-22"
+    },
+    {
+      "id": "arca-1442131500",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "GERENTE DE PLANEACIÓN ESTRATÉGICA | QUITO CALDERÓN",
+      "city": null,
+      "publishedAt": "2026-10-21",
+      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-GERENTE-DE-PLANEACI%C3%93N-ESTRAT%C3%89GICA-QUITO-CALDER%C3%93N-Ton-Quit/1442131500/",
       "isIT": false,
       "firstSeen": "2026-10-22"
     },
@@ -6726,6 +6737,18 @@
       "closedOn": "2026-12-09"
     },
     {
+      "id": "holcim-1379338957",
+      "source": "holcim",
+      "company": "Holcim Ecuador",
+      "title": "Operador De Producción - Guayaquil",
+      "city": "EC",
+      "publishedAt": null,
+      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Operador-De-Producci%C3%B3n-Guayaquil/1379338957/",
+      "isIT": false,
+      "firstSeen": "2026-12-04",
+      "closedOn": "2027-01-01"
+    },
+    {
       "id": "pronaca-27222",
       "source": "pronaca",
       "company": "Pronaca",
@@ -6829,18 +6852,6 @@
       "city": null,
       "publishedAt": null,
       "url": "https://career4.successfactors.com/career?company=C0004326754P&lang=es_ES&career_ns=job_listing&career_job_req_id=27246",
-      "isIT": false,
-      "firstSeen": "2026-12-03",
-      "closedOn": "2026-12-31"
-    },
-    {
-      "id": "holcim-1379200957",
-      "source": "holcim",
-      "company": "Holcim Ecuador",
-      "title": "Base de Talento - Futuras Vacantes de Auxiliar de Laboratorio - Planta",
-      "city": "EC",
-      "publishedAt": null,
-      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Base-de-Talento-Futuras-Vacantes-de-Auxiliar-de-Laboratorio-Planta/1379200957/",
       "isIT": false,
       "firstSeen": "2026-12-03",
       "closedOn": "2026-12-31"
@@ -12688,18 +12699,6 @@
       "isIT": false,
       "firstSeen": "2026-11-04",
       "closedOn": "2026-11-07"
-    },
-    {
-      "id": "arca-1442131500",
-      "source": "arca",
-      "company": "Arca Continental",
-      "title": "GERENTE DE PLANEACIÓN ESTRATÉGICA | QUITO CALDERÓN",
-      "city": null,
-      "publishedAt": "2026-10-21",
-      "url": "https://careers.arcacontal.com/job/GUY-Guayaquil-GERENTE-DE-PLANEACI%C3%93N-ESTRAT%C3%89GICA-QUITO-CALDER%C3%93N-Ton-Quit/1442131500/",
-      "isIT": false,
-      "firstSeen": "2026-10-22",
-      "closedOn": "2026-10-28"
     },
     {
       "id": "arca-1442335800",

@@ -2,6 +2,42 @@
   "collectedSince": "2026-10-16",
   "jobs": [
     {
+      "id": "pichincha-1337984062",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ADMINISTRADOR PORTAL WEB",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2027-01-01",
+      "url": "https://vacantes.pichincha.com/job/QUITO-ADMINISTRADOR-PORTAL-WEB-QUIT-CONTENIDO/1337984062/",
+      "isIT": false,
+      "firstSeen": "2026-11-04"
+    },
+    {
+      "id": "pichincha-1338787462",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "TEAM COACH - EVENTUAL (UIO)",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2027-01-01",
+      "url": "https://vacantes.pichincha.com/job/QUITO-TEAM-COACH-EVENTUAL-%28UIO%29-QUIT-COE-LEAN-A/1338787462/",
+      "isIT": false,
+      "firstSeen": "2026-12-03"
+    },
+    {
+      "id": "pichincha-1338779762",
+      "source": "pichincha",
+      "institution": "Banco Pichincha",
+      "title": "ADMINISTRADOR DE SERVICIOS DE SEGUROS | OPERACIONES BANCARIAS Y BANCASEGUROS",
+      "province": "PICHINCHA",
+      "city": "QUITO",
+      "publishedAt": "2027-01-01",
+      "url": "https://vacantes.pichincha.com/job/QUITO-ADMINISTRADOR-DE-SERVICIOS-DE-SEGUROS-OPERACIONES-BANCARIAS-Y-BANCASEGUROS-QUIT-OPERACIONE/1338779762/",
+      "isIT": false,
+      "firstSeen": "2026-12-03"
+    },
+    {
       "id": "pichincha-1337044862",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -680,18 +716,6 @@
       "firstSeen": "2026-12-19"
     },
     {
-      "id": "bancoguayaquil-3435",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "PASANTE-MATRIZ - EDIFICIO ANEXO-SEGURIDAD INTEGRAL-BG",
-      "city": null,
-      "province": "Guayas",
-      "publishedAt": "2026-12-18",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3435",
-      "isIT": false,
-      "firstSeen": "2026-12-19"
-    },
-    {
       "id": "bancoguayaquil-3442",
       "source": "bancoguayaquil",
       "institution": "Banco Guayaquil",
@@ -840,42 +864,6 @@
       "publishedAt": null,
       "url": "https://bgr.hiringroom.com/jobs/get_vacancy/6b22fc1619736cd47dc6fd9d",
       "isIT": false,
-      "firstSeen": "2026-12-16"
-    },
-    {
-      "id": "bancoguayaquil-3424",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "TECHNICAL OWNER - HABILITADORA-MATRIZ-EDIFICIO PRINCIPAL-TECNOLOGIA-BG",
-      "city": null,
-      "province": "Guayas",
-      "publishedAt": "2026-12-16",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3424",
-      "isIT": true,
-      "firstSeen": "2026-12-16"
-    },
-    {
-      "id": "bancoguayaquil-3425",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "SW PLATFORM ENGINEER-MATRIZ-EDIFICIO PRINCIPAL-TECNOLOGIA-BG",
-      "city": null,
-      "province": "Guayas",
-      "publishedAt": "2026-12-16",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3425",
-      "isIT": true,
-      "firstSeen": "2026-12-16"
-    },
-    {
-      "id": "bancoguayaquil-3426",
-      "source": "bancoguayaquil",
-      "institution": "Banco Guayaquil",
-      "title": "DEVELOPER-EDIFICIO MULTIPARQUEO BG-TECNOLOGIA-BG",
-      "city": null,
-      "province": "Guayas",
-      "publishedAt": "2026-12-16",
-      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3426",
-      "isIT": true,
       "firstSeen": "2026-12-16"
     },
     {
@@ -1133,18 +1121,6 @@
       "firstSeen": "2026-12-04"
     },
     {
-      "id": "pichincha-1337984062",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "ADMINISTRADOR PORTAL WEB",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-12-03",
-      "url": "https://vacantes.pichincha.com/job/QUITO-ADMINISTRADOR-PORTAL-WEB-QUIT-CONTENIDO/1337984062/",
-      "isIT": false,
-      "firstSeen": "2026-11-04"
-    },
-    {
       "id": "23-de-julio-6b1090139639f4c01a344098",
       "source": "23-de-julio",
       "institution": "Cooperativa 23 de Julio",
@@ -1163,30 +1139,6 @@
       "city": "Guayaquil",
       "publishedAt": null,
       "url": "https://bancobolivariano.hiringroom.com/jobs/get_vacancy/6b107d96031ab5facf47b46f",
-      "isIT": false,
-      "firstSeen": "2026-12-03"
-    },
-    {
-      "id": "pichincha-1338787462",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "TEAM COACH - EVENTUAL (UIO)",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-12-03",
-      "url": "https://vacantes.pichincha.com/job/QUITO-TEAM-COACH-EVENTUAL-%28UIO%29-QUIT-COE-LEAN-A/1338787462/",
-      "isIT": false,
-      "firstSeen": "2026-12-03"
-    },
-    {
-      "id": "pichincha-1338779762",
-      "source": "pichincha",
-      "institution": "Banco Pichincha",
-      "title": "ADMINISTRADOR DE SERVICIOS DE SEGUROS | OPERACIONES BANCARIAS Y BANCASEGUROS",
-      "province": "PICHINCHA",
-      "city": "QUITO",
-      "publishedAt": "2026-12-03",
-      "url": "https://vacantes.pichincha.com/job/QUITO-ADMINISTRADOR-DE-SERVICIOS-DE-SEGUROS-OPERACIONES-BANCARIAS-Y-BANCASEGUROS-QUIT-OPERACIONE/1338779762/",
       "isIT": false,
       "firstSeen": "2026-12-03"
     },
@@ -2341,6 +2293,19 @@
       "closedOn": "2026-12-29"
     },
     {
+      "id": "bancoguayaquil-3435",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "PASANTE-MATRIZ - EDIFICIO ANEXO-SEGURIDAD INTEGRAL-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-18",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3435",
+      "isIT": false,
+      "firstSeen": "2026-12-19",
+      "closedOn": "2027-01-01"
+    },
+    {
       "id": "pichincha-1339183262",
       "source": "pichincha",
       "institution": "Banco Pichincha",
@@ -2417,6 +2382,45 @@
       "isIT": true,
       "firstSeen": "2026-12-17",
       "closedOn": "2026-12-23"
+    },
+    {
+      "id": "bancoguayaquil-3424",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "TECHNICAL OWNER - HABILITADORA-MATRIZ-EDIFICIO PRINCIPAL-TECNOLOGIA-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-16",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3424",
+      "isIT": true,
+      "firstSeen": "2026-12-16",
+      "closedOn": "2027-01-01"
+    },
+    {
+      "id": "bancoguayaquil-3425",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "SW PLATFORM ENGINEER-MATRIZ-EDIFICIO PRINCIPAL-TECNOLOGIA-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-16",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3425",
+      "isIT": true,
+      "firstSeen": "2026-12-16",
+      "closedOn": "2027-01-01"
+    },
+    {
+      "id": "bancoguayaquil-3426",
+      "source": "bancoguayaquil",
+      "institution": "Banco Guayaquil",
+      "title": "DEVELOPER-EDIFICIO MULTIPARQUEO BG-TECNOLOGIA-BG",
+      "city": null,
+      "province": "Guayas",
+      "publishedAt": "2026-12-16",
+      "url": "https://fa-ewnb-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/es/sites/CX_3001/job/3426",
+      "isIT": true,
+      "firstSeen": "2026-12-16",
+      "closedOn": "2027-01-01"
     },
     {
       "id": "pichincha-1336821262",
