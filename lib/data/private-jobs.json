@@ -2,13 +2,79 @@
   "collectedSince": "2026-10-22",
   "jobs": [
     {
-      "id": "arca-1462142900",
+      "id": "arca-1462145000",
       "source": "arca",
       "company": "Arca Continental",
-      "title": "VENDEDOR | CEDI GUAYAQUIL NORTE",
+      "title": "VENDEDOR | CEDI PORTOVIEJO",
       "city": null,
       "publishedAt": "2027-01-02",
-      "url": "https://careers.arcacontal.com/job/VENDEDOR-CEDI-GUAYAQUIL-NORTE/1462142900/",
+      "url": "https://careers.arcacontal.com/job/VENDEDOR-CEDI-PORTOVIEJO/1462145000/",
+      "isIT": false,
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "id": "arca-1462144600",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "VENDEDOR | CEDI PORTOVIEJO",
+      "city": null,
+      "publishedAt": "2027-01-02",
+      "url": "https://careers.arcacontal.com/job/VENDEDOR-CEDI-PORTOVIEJO/1462144600/",
+      "isIT": false,
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "id": "arca-1462144500",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "VENDEDOR | CEDI PORTOVIEJO",
+      "city": null,
+      "publishedAt": "2027-01-02",
+      "url": "https://careers.arcacontal.com/job/VENDEDOR-CEDI-PORTOVIEJO/1462144500/",
+      "isIT": false,
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "id": "arca-1462144700",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "Vendedor (12424)",
+      "city": null,
+      "publishedAt": "2027-01-02",
+      "url": "https://careers.arcacontal.com/job/Vendedor-%2812424%29/1462144700/",
+      "isIT": false,
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "id": "arca-1462145600",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "PREVENDEDOR A. UNIVERSAL | PORTOVIEJO",
+      "city": null,
+      "publishedAt": "2027-01-02",
+      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-A_-UNIVERSAL-PORTOVIEJO/1462145600/",
+      "isIT": false,
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "id": "arca-1462145500",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "PREVENDEDOR A. UNIVERSAL | PORTOVIEJO",
+      "city": null,
+      "publishedAt": "2027-01-02",
+      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-A_-UNIVERSAL-PORTOVIEJO/1462145500/",
+      "isIT": false,
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "id": "arca-1462145400",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "PREVENDEDOR A. UNIVERSAL | PORTOVIEJO",
+      "city": null,
+      "publishedAt": "2027-01-02",
+      "url": "https://careers.arcacontal.com/job/PREVENDEDOR-A_-UNIVERSAL-PORTOVIEJO/1462145400/",
       "isIT": false,
       "firstSeen": "2027-01-02"
     },
@@ -230,17 +296,6 @@
       "publishedAt": null,
       "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Guayaquil-Supervisora-de-mantenimiento-automotriz-Planta-San-Eduardo-Guayaquil-G-90616/1381103157/",
       "isIT": false,
-      "firstSeen": "2026-12-29"
-    },
-    {
-      "id": "farmaenlace-1339331662",
-      "source": "farmaenlace",
-      "company": "Farmaenlace",
-      "title": "ANALISTA DE TECNOLOGÍA E INTELIGENCIA DE NEGOCIOS",
-      "city": "Distrito",
-      "publishedAt": null,
-      "url": "https://trabajaconnosotros.farmaenlace.com/job/Distrito-Metropolitano-De-Quit-ANALISTA-DE-TECNOLOG%C3%8DA-E-INTELIGENCIA-DE-NEGOCIOS-PICH/1339331662/",
-      "isIT": true,
       "firstSeen": "2026-12-29"
     },
     {
@@ -1100,17 +1155,6 @@
       "url": "https://talentroom.ec/talent-public/portal/netlife/external/vacantes",
       "isIT": false,
       "firstSeen": "2026-12-12"
-    },
-    {
-      "id": "claro-1834",
-      "source": "claro",
-      "company": "Claro Ecuador",
-      "title": "ANALISTA DE CRÉDITO",
-      "city": null,
-      "publishedAt": "2026-12-09",
-      "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1834",
-      "isIT": false,
-      "firstSeen": "2026-11-11"
     },
     {
       "id": "novacero-6b186a49dce8a0d5f67f02ef",
@@ -2434,39 +2478,6 @@
       "url": "https://puntonet.teamtailor.com/jobs/8611001-planner-digital",
       "isIT": false,
       "firstSeen": "2026-11-03"
-    },
-    {
-      "id": "holcim-1355907257",
-      "source": "holcim",
-      "company": "Holcim Ecuador",
-      "title": "Operador/a de Mixer - Guayaquil",
-      "city": "EC",
-      "publishedAt": null,
-      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Operadora-de-Mixer-Guayaquil/1355907257/",
-      "isIT": false,
-      "firstSeen": "2026-10-22"
-    },
-    {
-      "id": "holcim-1371494157",
-      "source": "holcim",
-      "company": "Holcim Ecuador",
-      "title": "Auxiliar de Bomba - Ambato",
-      "city": "Ambato",
-      "publishedAt": null,
-      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Auxiliar-de-Bomba-Ambato/1371494157/",
-      "isIT": false,
-      "firstSeen": "2026-10-22"
-    },
-    {
-      "id": "holcim-1373386557",
-      "source": "holcim",
-      "company": "Holcim Ecuador",
-      "title": "Pasante Administrativo / Gerencia General - Quito Norte",
-      "city": "Quito • Quito",
-      "publishedAt": null,
-      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Quito-Pasante-Administrativo-Gerencia-General-Quito-Norte-P-170138/1373386557/",
-      "isIT": false,
-      "firstSeen": "2026-10-22"
     },
     {
       "id": "tuti-asistente-polifuncional",
@@ -5417,6 +5428,18 @@
       "firstSeen": "2026-11-02"
     },
     {
+      "id": "arca-1462142900",
+      "source": "arca",
+      "company": "Arca Continental",
+      "title": "VENDEDOR | CEDI GUAYAQUIL NORTE",
+      "city": null,
+      "publishedAt": "2027-01-02",
+      "url": "https://careers.arcacontal.com/job/VENDEDOR-CEDI-GUAYAQUIL-NORTE/1462142900/",
+      "isIT": false,
+      "firstSeen": "2027-01-02",
+      "closedOn": "2027-01-02"
+    },
+    {
       "id": "claro-1707",
       "source": "claro",
       "company": "Claro Ecuador",
@@ -5463,6 +5486,18 @@
       "isIT": false,
       "firstSeen": "2026-12-30",
       "closedOn": "2026-12-31"
+    },
+    {
+      "id": "farmaenlace-1339331662",
+      "source": "farmaenlace",
+      "company": "Farmaenlace",
+      "title": "ANALISTA DE TECNOLOGÍA E INTELIGENCIA DE NEGOCIOS",
+      "city": "Distrito",
+      "publishedAt": null,
+      "url": "https://trabajaconnosotros.farmaenlace.com/job/Distrito-Metropolitano-De-Quit-ANALISTA-DE-TECNOLOG%C3%8DA-E-INTELIGENCIA-DE-NEGOCIOS-PICH/1339331662/",
+      "isIT": true,
+      "firstSeen": "2026-12-29",
+      "closedOn": "2027-01-02"
     },
     {
       "id": "arca-1454466600",
@@ -6411,6 +6446,18 @@
       "isIT": false,
       "firstSeen": "2026-12-11",
       "closedOn": "2026-12-12"
+    },
+    {
+      "id": "claro-1834",
+      "source": "claro",
+      "company": "Claro Ecuador",
+      "title": "ANALISTA DE CRÉDITO",
+      "city": null,
+      "publishedAt": "2026-12-09",
+      "url": "https://career19.sapsf.com/career?company=consorcioe&site=VjItZlREOW5LOEo4alZ5cDF3N1psajF6QT09&lang=es_ES&career_ns=job_listing&career_job_req_id=1834",
+      "isIT": false,
+      "firstSeen": "2026-11-11",
+      "closedOn": "2027-01-02"
     },
     {
       "id": "arca-1445140400",
@@ -11295,6 +11342,42 @@
       "isIT": false,
       "firstSeen": "2026-10-23",
       "closedOn": "2026-10-24"
+    },
+    {
+      "id": "holcim-1355907257",
+      "source": "holcim",
+      "company": "Holcim Ecuador",
+      "title": "Operador/a de Mixer - Guayaquil",
+      "city": "EC",
+      "publishedAt": null,
+      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Operadora-de-Mixer-Guayaquil/1355907257/",
+      "isIT": false,
+      "firstSeen": "2026-10-22",
+      "closedOn": "2027-01-02"
+    },
+    {
+      "id": "holcim-1371494157",
+      "source": "holcim",
+      "company": "Holcim Ecuador",
+      "title": "Auxiliar de Bomba - Ambato",
+      "city": "Ambato",
+      "publishedAt": null,
+      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Auxiliar-de-Bomba-Ambato/1371494157/",
+      "isIT": false,
+      "firstSeen": "2026-10-22",
+      "closedOn": "2027-01-02"
+    },
+    {
+      "id": "holcim-1373386557",
+      "source": "holcim",
+      "company": "Holcim Ecuador",
+      "title": "Pasante Administrativo / Gerencia General - Quito Norte",
+      "city": "Quito • Quito",
+      "publishedAt": null,
+      "url": "https://careers.holcimgroup.com/holcim_ecuador/job/Quito-Pasante-Administrativo-Gerencia-General-Quito-Norte-P-170138/1373386557/",
+      "isIT": false,
+      "firstSeen": "2026-10-22",
+      "closedOn": "2027-01-02"
     },
     {
       "id": "holcim-804121202",
